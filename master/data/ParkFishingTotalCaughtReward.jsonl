@@ -16,3 +16,8 @@
 {"fish_unique_count":70,"data":{"fishUniqueCount":70,"rewards":[{"resourceType":"StoneTotal","quantity":100}]}}
 {"fish_unique_count":75,"data":{"fishUniqueCount":75,"rewards":[{"resourceType":"Item","resourceId":"item-live_reward_up_stamina_recover","quantity":20}]}}
 {"fish_unique_count":80,"data":{"fishUniqueCount":80,"rewards":[{"resourceType":"StoneTotal","quantity":500}]}}
+{"fish_unique_count":85,"data":{"fishUniqueCount":85,"rewards":[{"resourceType":"Item","resourceId":"item-live_reward_up_stamina_recover","quantity":20}]}}
+{"fish_unique_count":90,"data":{"fishUniqueCount":90,"rewards":[{"resourceType":"StoneTotal","quantity":100}]}}
+{"fish_unique_count":95,"data":{"fishUniqueCount":95,"rewards":[{"resourceType":"Item","resourceId":"item-live_reward_up_stamina_recover","quantity":20}]}}
+{"fish_unique_count":99,"data":{"fishUniqueCount":99,"rewards":[{"resourceType":"ParkFishingBait","resourceId":"park_fishing_bait-011","quantity":5}]}}
+{"fish_unique_count":100,"data":{"fishUniqueCount":100,"rewards":[{"resourceType":"Item","resourceId":"item-gacha_ticket-r5-01","quantity":1}]}}

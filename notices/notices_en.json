@@ -1,7 +1,7 @@
 {
  "format": "hololive-dreams-notices",
  "region": "en",
- "app_version": "1.2.101",
+ "app_version": "1.3.1",
  "categories": [
   {
    "id": "notice_category-news",
@@ -10,47 +10,135 @@
    "display_type_name": "normal",
    "notices": [
     {
-     "id": "notice-news-minigame-shogi-261124-pre",
-     "title": "[Notice] Announcing the new Minigame \"Puka Puka Fight\"!",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/734dd1ab046c65504b0957d6638672bc6fc021ce3ff8699c6f8962ed6e560c95/index.html",
-     "banner_asset_id": "img_banner_full_minigame-shogi-261125",
-     "start_time": 1795528800000,
-     "start_time_utc": "2026-11-24T14:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-content-live_tower-261124-pre",
-     "title": "[Notice] Announcing the New Live Mode \"Challenge Live\"!",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/2dcfe86fb323b098f84154450eb0a1f68773d36434a0f9756f44a5f1ed8f6b51/index.html",
-     "banner_asset_id": "img_banner_full_content-live-tower-261125",
-     "start_time": 1795528800000,
-     "start_time_utc": "2026-11-24T14:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-gacha-pickup-261126-pre",
-     "title": "[Notice] Announcing the \"First 10-Pull for free! Dancing Christmas Moments Gacha\"!",
+     "id": "notice-news-gacha-pickup-261206",
+     "title": "\"Wrapped Up Just For You♡ Gacha\" is now live!",
      "type": 1,
      "type_name": "gacha",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/1f4bdd25168d8ad0199f5fc1117820d1622f5a7840122468d37632d953c085f2/index.html",
-     "banner_asset_id": "img_banner_full_gacha-pickup-261126-free",
-     "start_time": 1795528800000,
-     "start_time_utc": "2026-11-24T14:00:00Z",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/c6a1f508f25f4de0572542368335d6b62a7956eabb0fa39491118135790f3e4c/index.html",
+     "banner_asset_id": "img_banner_full_gacha-pickup-261206",
+     "start_time": 1796522400000,
+     "start_time_utc": "2026-12-06T02:00:00Z",
      "external_url": ""
     },
     {
-     "id": "notice-marathon_event-normal-010-pre",
-     "title": "[Notice] Point Rally Event \"Joyful Twinkle Night\" now underway!",
+     "id": "notice-marathon_event-normal-011",
+     "title": "The Score Challenge Event \"Untying Snowbound Secrets\" is now underway!",
      "type": 2,
      "type_name": "event",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/eaf1be65751e8408d7ee17aa4287e79c47fe18d91806102b46bba3020dd45df4/index.html",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/127546f70ae29a7dbc8a992318f5ac2f94aced097bf9d8d0862ec1c33db5b81b/index.html",
+     "banner_asset_id": "img_banner_full_marathon_event-normal-011",
+     "start_time": 1796526000000,
+     "start_time_utc": "2026-12-06T03:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-mission-training_support-261205",
+     "title": "Training Support Missions now live!",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/ea5e47878d68eb39ac0b3db093aa8883171f7934b7494040685fca7bdb08b2f2/index.html",
+     "banner_asset_id": "img_banner_full_event-mission-training-support-261205",
+     "start_time": 1796436000000,
+     "start_time_utc": "2026-12-05T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-music-release-261201",
+     "title": "Song added: HEADSHOT",
+     "type": 5,
+     "type_name": "music_update",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/1848cc27865ecc240dabf6e67b944bea74237319f2bc21e4068eafc4da2b8710/index.html",
+     "banner_asset_id": "img_banner_full_music-release-m0726",
+     "start_time": 1796126400000,
+     "start_time_utc": "2026-12-01T12:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-minigame-shogi-261125",
+     "title": "The new Minigame \"Puka Puka Fight\" begins!",
+     "type": 3,
+     "type_name": "update",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/d77dad7a71efa4cf25818028854da7401006ccafa087712ac04f7d7774b39573/index.html",
+     "banner_asset_id": "img_banner_full_minigame-shogi-261125",
+     "start_time": 1795572000000,
+     "start_time_utc": "2026-11-25T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-content-live_tower-261125",
+     "title": "New Live Mode! \"Challenge Live\" is here!",
+     "type": 3,
+     "type_name": "update",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/1794cd199833ea098e447d7b08593fabea45db0eaca7bba7ddf25158e286a667/index.html",
+     "banner_asset_id": "img_banner_full_content-live-tower-261125",
+     "start_time": 1795572000000,
+     "start_time_utc": "2026-11-25T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-shop-missionpass-261201",
+     "title": "2026 December Mission Pass is now underway!",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/ac559ed77b32fa913da257279d76720a561b9dcbb3e12dfb44aa0d2d9296765e/index.html",
+     "banner_asset_id": "img_banner_full_shop-missionpass-261201",
+     "start_time": 1796068800000,
+     "start_time_utc": "2026-11-30T20:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-shop-membership-261201",
+     "title": "“Stickers” Added to Membership!",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/f61aa3c30faca6bf111a5b5d72978f2d4107a3ef5467b026561296dc722db11d/index.html",
+     "banner_asset_id": "img_banner_full_shop-membership-261201",
+     "start_time": 1796068800000,
+     "start_time_utc": "2026-11-30T20:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-marathon_event-normal-010",
+     "title": "The Point Rally Event \"Joyful Twinkle Night\" is now underway!",
+     "type": 2,
+     "type_name": "event",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/ed4efe75d79760a0e45ecef5e7490887463c4b7cc6cf5be700ce5a2b113d012f/index.html",
      "banner_asset_id": "img_banner_full_marathon_event-normal-010",
-     "start_time": 1795528800000,
-     "start_time_utc": "2026-11-24T14:00:00Z",
+     "start_time": 1795662000000,
+     "start_time_utc": "2026-11-26T03:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-mission-shogi_celebration-261125",
+     "title": "Puka Puka Fight Grand Opening Celebration Missions now underway!",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/e07d2a55a9424d76b74270306858a063439500dcaa3d887b4f048bd786a2b2d7/index.html",
+     "banner_asset_id": "img_banner_full_event-mission-shogi-celebration-261125",
+     "start_time": 1795572000000,
+     "start_time_utc": "2026-11-25T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-login_bonus-event-261125",
+     "title": "\"Puka Puka Fight Release Celebration Login Bonus Reward\" is now underway!",
+     "type": 6,
+     "type_name": "campaign",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/ac5aace0b48aa5fae295a86a8dbb07e6ad2c7b0a85238a07917938afcc867760/index.html",
+     "banner_asset_id": "img_banner_full_login-bonus-event-261125",
+     "start_time": 1795572000000,
+     "start_time_utc": "2026-11-25T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-update-261125",
+     "title": "Ver.1.3.0 Update",
+     "type": 3,
+     "type_name": "update",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/06607acd0b9d0d4807bcaf56601d461d0fc1c24de38c0382c14cdf282710cf09/index.html",
+     "banner_asset_id": "img_banner_full_update-info",
+     "start_time": 1795572000000,
+     "start_time_utc": "2026-11-25T02:00:00Z",
      "external_url": ""
     },
     {
@@ -65,61 +153,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-news-birthday-chr-00022-261124",
-     "title": "Happy Birthday! Shirogane Noel",
-     "type": 6,
-     "type_name": "campaign",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/742817e1cca0cc8cd20f45f10e86fc1dcebcdcb75aa1e3b1b83b6a48ae5938a7/index.html",
-     "banner_asset_id": "img_banner_full_birthday-chr-00022-261124",
-     "start_time": 1795446000000,
-     "start_time_utc": "2026-11-23T15:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-gift-gp_bestgame-261120",
-     "title": "We have won the Best Game Award in Google Play's Best of 2026!",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/8099c48d6bebcd574e3bc75e1fb49ed03ddf791e06643f64fe5e6d4ded9445d1/index.html",
-     "banner_asset_id": "img_banner_full_gift-gp-bestgame-261120",
-     "start_time": 1795147200000,
-     "start_time_utc": "2026-11-20T04:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-gacha-pickup-261114",
-     "title": "\"Bright Autumn Trip Gacha\" is now live!",
-     "type": 1,
-     "type_name": "gacha",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/2ad0ff64625a39e298c3ea0c802884f2790f412fc56a27f7d2606f5806f861d9/index.html",
-     "banner_asset_id": "img_banner_full_gacha-pickup-261114",
-     "start_time": 1794621600000,
-     "start_time_utc": "2026-11-14T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-shop-membership-261122-pre",
-     "title": "[Notice] “Stickers” Added to Membership!",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/668aecbb7a5f5f9edf732abcc91e3c79b39f32a9b861e08860aca53953e4ffe4/index.html",
-     "banner_asset_id": "img_banner_full_shop-membership-261201",
-     "start_time": 1795312800000,
-     "start_time_utc": "2026-11-22T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-marathon_event-relay-004",
-     "title": "Spotlight Event \"Whistling Wind Walk\" is now underway!",
-     "type": 2,
-     "type_name": "event",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/8952d706693dc1a1ea58cd1193be30525a058b412ecd53b759b9d6af82e304f2/index.html",
-     "banner_asset_id": "img_banner_full_marathon_event-relay-004",
-     "start_time": 1794654000000,
-     "start_time_utc": "2026-11-14T11:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-info-mv-release",
      "title": "MV additions for select songs",
      "type": 4,
@@ -131,28 +164,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-news-shop-missionpass-261101",
-     "title": "November Mission Pass now underway!",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/6604563b6e96968fd4298d3a3ebc37c18ccb44e12c31b227da2537fdba3c9e2a/index.html",
-     "banner_asset_id": "img_banner_full_shop-missionpass-261101",
-     "start_time": 1793476800000,
-     "start_time_utc": "2026-10-31T20:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-shop-membership-261101",
-     "title": "Badges Added to Membership!",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/d91459ee434c4e8e40f7db34b33982a077c020a7da5b1c7fad32ef0d8518b23e/index.html",
-     "banner_asset_id": "img_banner_full_shop-membership-261101",
-     "start_time": 1793476800000,
-     "start_time_utc": "2026-10-31T20:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-info-update-261028",
      "title": "Ver.1.2.100 Update",
      "type": 3,
@@ -161,17 +172,6 @@
      "banner_asset_id": "img_banner_full_update-info",
      "start_time": 1793163600000,
      "start_time_utc": "2026-10-28T05:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-survey-261027",
-     "title": "Regarding the items distributed as a thanks for filling out the survey",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/f3f6931ecf2f478152b845ff7b87a38f4a341924e147a8b966a15c590ccc82a8/index.html",
-     "banner_asset_id": "img_banner_full_info-survey-260828",
-     "start_time": 1793156400000,
-     "start_time_utc": "2026-10-28T03:00:00Z",
      "external_url": ""
     },
     {
@@ -348,22 +348,33 @@
    "display_type_name": "normal",
    "notices": [
     {
-     "id": "notice-mal-list-confirmed",
-     "title": "Currently confirmed issues",
+     "id": "notice-mal-list-fixed",
+     "title": "Fixed Issues",
      "type": 100,
      "type_name": "bug",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/71219d4fcfece5be9b7d6e50b49d4cd42f42b3c085a483075f1d1602b8b92a7d/index.html",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/666b7b6f2114ae61ee14a3e849891d774d1fc04379850869e3dcaeb403261d5f/index.html",
      "banner_asset_id": "",
      "start_time": 1787875200000,
      "start_time_utc": "2026-08-28T00:00:00Z",
      "external_url": ""
     },
     {
-     "id": "notice-mal-list-fixed",
-     "title": "Fixed Issues",
+     "id": "notice-mal-v1-3-0-post-update-issues",
+     "title": "Apology and Planned Response Regarding Issues Following the Ver.1.3.0 Update",
      "type": 100,
      "type_name": "bug",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/dd7d8e72a79b78cc43fd073b778ac956274e27d0819964f1da023a2c9f713a3c/index.html",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/e95817d04531bc930d0ccb2a32fe00514d7afae15dcf22d79baaebca3afa5119/index.html",
+     "banner_asset_id": "",
+     "start_time": 1795779000000,
+     "start_time_utc": "2026-11-27T11:30:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-mal-list-confirmed",
+     "title": "Currently confirmed issues",
+     "type": 100,
+     "type_name": "bug",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/24a486090678feb9f84da940e12b47b2d6b5b69a40e2ea8cbebdbee5c4d03ff7/index.html",
      "banner_asset_id": "",
      "start_time": 1787875200000,
      "start_time_utc": "2026-08-28T00:00:00Z",

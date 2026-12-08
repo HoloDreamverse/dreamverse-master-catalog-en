@@ -13,3 +13,8 @@
 {"mini_game_type":6,"consumption_rate":1,"data":{"miniGameType":"SplashBall","consumptionRate":1,"marathonScoreProvideCount":6}}
 {"mini_game_type":6,"consumption_rate":2,"data":{"miniGameType":"SplashBall","consumptionRate":2,"marathonScoreProvideCount":11}}
 {"mini_game_type":6,"consumption_rate":3,"data":{"miniGameType":"SplashBall","consumptionRate":3,"marathonScoreProvideCount":15}}
+{"mini_game_type":7,"consumption_rate":1,"data":{"miniGameType":"Shogi","consumptionRate":1,"marathonScoreProvideCount":6}}
+{"mini_game_type":7,"consumption_rate":2,"data":{"miniGameType":"Shogi","consumptionRate":2,"marathonScoreProvideCount":12}}
+{"mini_game_type":7,"consumption_rate":3,"data":{"miniGameType":"Shogi","consumptionRate":3,"marathonScoreProvideCount":17}}
+{"mini_game_type":7,"consumption_rate":4,"data":{"miniGameType":"Shogi","consumptionRate":4,"marathonScoreProvideCount":22}}
+{"mini_game_type":7,"consumption_rate":5,"data":{"miniGameType":"Shogi","consumptionRate":5,"marathonScoreProvideCount":26}}

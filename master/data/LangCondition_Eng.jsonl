@@ -1,5 +1,7 @@
+{"id":"la-cd-absolute_park_fishing_fish_unique_count_99","data":{"id":"la-cd-absolute_park_fishing_fish_unique_count_99","text":"Unlock Requirement: Catch 99 types of fish."}}
 {"id":"la-cd-cook-unlock_normal-description","data":{"id":"la-cd-cook-unlock_normal-description","text":"Unlock by beating Collect Cooking on EASY mode."}}
 {"id":"la-cd-cook-unlock_score_attack-description","data":{"id":"la-cd-cook-unlock_score_attack-description","text":"Unlock by completing on NORMAL mode and completing the Area Quest \"Refreshing Walk & Lunch.\""}}
+{"id":"la-cd-event-exchange_booth_fixed_item-item-mini_game_fishing_coin","data":{"id":"la-cd-event-exchange_booth_fixed_item-item-mini_game_fishing_coin","text":"Unlock Requirement: Complete Main Quest Chapter 3"}}
 {"id":"la-cd-exchange_booth-facility-a01-exchangebooth-facility_item-unlock","data":{"id":"la-cd-exchange_booth-facility-a01-exchangebooth-facility_item-unlock","text":"Resets monthly starting in October."}}
 {"id":"la-cd-exchange_booth-facility-a02-exchangebooth3-initial_lineup","data":{"id":"la-cd-exchange_booth-facility-a02-exchangebooth3-initial_lineup","text":"You can unlock this by completing the Mega Circuit \"Blast off, Mega Circuit!\""}}
 {"id":"la-cd-exchange_booth-facility-a02-exchangebooth3-initial_lineup-description","data":{"id":"la-cd-exchange_booth-facility-a02-exchangebooth3-initial_lineup-description","text":"You can unlock this by completing the Mega Circuit \"Blast off, Mega Circuit!\""}}
@@ -26,6 +28,7 @@
 {"id":"la-cd-park_fishing_rod-03","data":{"id":"la-cd-park_fishing_rod-03","text":"Unlock Requirement: Catch 20 types of fish."}}
 {"id":"la-cd-park_fishing_rod-04","data":{"id":"la-cd-park_fishing_rod-04","text":"Unlock Requirement: Catch 50 types of fish."}}
 {"id":"la-cd-perm-a01-chase","data":{"id":"la-cd-perm-a01-chase","text":"Shadowbound Chase"}}
+{"id":"la-cd-perm-a03-shogi","data":{"id":"la-cd-perm-a03-shogi","text":"Puka Puka Fight"}}
 {"id":"la-cd-player_level-10","data":{"id":"la-cd-player_level-10","text":"Dream Rank 10 or higher"}}
 {"id":"la-cd-player_level-15","data":{"id":"la-cd-player_level-15","text":"Dream Rank 15 or higher"}}
 {"id":"la-cd-player_level-20","data":{"id":"la-cd-player_level-20","text":"Dream Rank 20 or higher"}}
@@ -54,12 +57,16 @@
 {"id":"la-cd-quest-area-a01-28-unlock-description","data":{"id":"la-cd-quest-area-a01-28-unlock-description","text":"Play through Quests and Live."}}
 {"id":"la-cd-quest-area-a01-29","data":{"id":"la-cd-quest-area-a01-29","text":"Complete Main Quest EP 24 in Harmony Garden to unlock."}}
 {"id":"la-cd-quest-area-a01-29-description","data":{"id":"la-cd-quest-area-a01-29-description","text":"Unlock by completing Main Quest EP 24 in Harmony Garden."}}
+{"id":"la-cd-quest-area-a01-30","data":{"id":"la-cd-quest-area-a01-30","text":"Unlock by progressing through the Area Quest \"To the Stage of Dreams! Mission Start.\""}}
+{"id":"la-cd-quest-area-a01-30-description","data":{"id":"la-cd-quest-area-a01-30-description","text":"Unlock by progressing through the Area Quest \"To the Stage of Dreams! Mission Start.\""}}
 {"id":"la-cd-quest-area-a02-08-unlock","data":{"id":"la-cd-quest-area-a02-08-unlock","text":"Complete a specific Quest."}}
 {"id":"la-cd-quest-area-a02-08-unlock-description","data":{"id":"la-cd-quest-area-a02-08-unlock-description","text":"Unlock by completing the Area Quest \"Special Twosome\""}}
 {"id":"la-cd-quest-area-a02-10-unlock","data":{"id":"la-cd-quest-area-a02-10-unlock","text":"Unlock by reaching Dream Rank 34."}}
 {"id":"la-cd-quest-area-a02-10-unlock-description","data":{"id":"la-cd-quest-area-a02-10-unlock-description","text":"Play through Quests and Live."}}
 {"id":"la-cd-quest-area-a02-16-unlock","data":{"id":"la-cd-quest-area-a02-16-unlock","text":"Unlock by reaching Dream Rank 35."}}
 {"id":"la-cd-quest-area-a02-16-unlock-description","data":{"id":"la-cd-quest-area-a02-16-unlock-description","text":"Play through Quests and Live."}}
+{"id":"la-cd-quest-area-a03-20","data":{"id":"la-cd-quest-area-a03-20","text":"Complete Soda Pop Lagoon Main Quest EP 15 to unlock."}}
+{"id":"la-cd-quest-area-a03-20-description","data":{"id":"la-cd-quest-area-a03-20-description","text":"Unlocked by completing Soda Pop Lagoon Main Quest EP 15."}}
 {"id":"la-cd-quest-main-w1-01-03-unlock","data":{"id":"la-cd-quest-main-w1-01-03-unlock","text":"Complete Holomem Quests."}}
 {"id":"la-cd-quest-main-w1-01-06-unlock","data":{"id":"la-cd-quest-main-w1-01-06-unlock","text":"Complete a specific Quest."}}
 {"id":"la-cd-quest-main-w1-01-12-unlock","data":{"id":"la-cd-quest-main-w1-01-12-unlock","text":"Reach Dream Rank 12."}}

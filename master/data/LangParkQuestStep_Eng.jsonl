@@ -83,6 +83,8 @@
 {"id":"la-quest-area-a01-28-1-3","data":{"id":"la-quest-area-a01-28-1-3","text":"Ask Ina'nis and Kiara about the new product at NePoLaBo Mart."}}
 {"id":"la-quest-area-a01-29-1-1","data":{"id":"la-quest-area-a01-29-1-1","text":"holoX is acting suspicious. Go and check it out!"}}
 {"id":"la-quest-area-a01-29-1-2","data":{"id":"la-quest-area-a01-29-1-2","text":"Shadowbound Chase starts! The battle of the night begins!"}}
+{"id":"la-quest-area-a01-30-1-1","data":{"id":"la-quest-area-a01-30-1-1","text":"Head toward the Live Stage in Harmony Garden and talk to {character}!"}}
+{"id":"la-quest-area-a01-30-1-2","data":{"id":"la-quest-area-a01-30-1-2","text":"Grand Opening Live's training begins! Get ready and talk to {character}!"}}
 {"id":"la-quest-area-a02-01-1-1","data":{"id":"la-quest-area-a02-01-1-1","text":"In deep thought about something? Ask {character}."}}
 {"id":"la-quest-area-a02-01-1-2","data":{"id":"la-quest-area-a02-01-1-2","text":"Heart & Soul into music! Play 25 different Songs in Live."}}
 {"id":"la-quest-area-a02-01-1-3","data":{"id":"la-quest-area-a02-01-1-3","text":"Many show ideas have come out! Talk to {character} in the Lobby"}}
@@ -185,6 +187,8 @@
 {"id":"la-quest-area-a03-18-1-2","data":{"id":"la-quest-area-a03-18-1-2","text":"To a special seat! Upgrade the Princess Marine Ship with {character}."}}
 {"id":"la-quest-area-a03-19-1-1","data":{"id":"la-quest-area-a03-19-1-1","text":"Colorful exquisite drinks. Join {character} on the Princess Marine Ship."}}
 {"id":"la-quest-area-a03-19-1-2","data":{"id":"la-quest-area-a03-19-1-2","text":"More luxury! Upgrade the Princess Marine Ship together with {character}."}}
+{"id":"la-quest-area-a03-20-1-1","data":{"id":"la-quest-area-a03-20-1-1","text":"The holomems are gathering at the Splash Stadium?! Let's go see what's happening!"}}
+{"id":"la-quest-area-a03-20-1-2","data":{"id":"la-quest-area-a03-20-1-2","text":"Puka Puka Fight, GO! Who will claim the title of the Queen?!"}}
 {"id":"la-quest-chr-00001-1-1","data":{"id":"la-quest-chr-00001-1-1","text":"Go to the stage."}}
 {"id":"la-quest-chr-00001-1-2","data":{"id":"la-quest-chr-00001-1-2","text":"{character} is waiting inside the Park for a date."}}
 {"id":"la-quest-chr-00001-1-3","data":{"id":"la-quest-chr-00001-1-3","text":"Had your fun? Let's practice! Talk to {character} at the Live Stage."}}

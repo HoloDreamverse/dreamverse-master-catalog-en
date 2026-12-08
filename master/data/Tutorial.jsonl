@@ -10,6 +10,11 @@
 {"type":10801,"step":1,"data":{"type":"ParkFishingArea03Unlock","step":1,"unlockConditionGroupId":"cd-quest_clear-quest-main-w1-03-03-5","navigationType":"Tips","tipsId":"tips-park-fishing-area03"}}
 {"type":2107,"step":1,"data":{"type":"ParkQuestSplashBall","step":1,"navigationType":"Tips","tipsId":"tips-splash_ball-quest"}}
 {"type":1006,"step":1,"data":{"type":"SplashBall","step":1,"unlockConditionGroupId":"cd-quest_clear-quest-main-w1-03-08","navigationType":"Tips","tipsId":"tips-splash_ball"}}
+{"type":22,"step":1,"data":{"type":"LiveTower","step":1,"unlockConditionGroupId":"cd-live_tower-default-unlock","navigationType":"Tips","tipsId":"tips-live_tower"}}
+{"type":2109,"step":1,"data":{"type":"ParkQuestLiveTower","step":1,"navigationType":"Tips","tipsId":"tips-live_tower-quest"}}
+{"type":2109,"step":2,"data":{"type":"ParkQuestLiveTower","step":2,"navigationType":"SystemMessage","descriptionLangIds":["la-tutorial-park_quest_live_tower-01","la-tutorial-park_quest_live_tower-02","la-tutorial-park_quest_live_tower-03"]}}
+{"type":2108,"step":1,"data":{"type":"ParkQuestShogi","step":1,"navigationType":"Tips","tipsId":"tips-shogi-quest"}}
+{"type":1008,"step":1,"data":{"type":"Shogi","step":1,"unlockConditionGroupId":"cd-quest_clear-quest-area-a03-20","navigationType":"Tips","tipsId":"tips-shogi"}}
 {"type":1501,"step":1,"data":{"type":"MultiGameLive","step":1,"navigationType":"Tips","tipsId":"tips-multi-live"}}
 {"type":9,"step":1,"data":{"type":"Achievement","step":1,"unlockConditionGroupId":"cd-quest_clear-quest-main-w1-01-06","navigationType":"Tips","tipsId":"tips-achievement"}}
 {"type":1001,"step":1,"data":{"type":"CookingPuzzle","step":1,"unlockConditionGroupId":"cd-quest_clear-quest-main-w1-01-11","navigationType":"Tips","tipsId":"tips-cooking-puzzle"}}

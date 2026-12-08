@@ -1,5 +1,5 @@
 {
-  "appVersion": "1.2.101",
+  "appVersion": "1.3.1",
   "catalog": {
     "catalog/catalog_en_rev101.redacted.json": {
       "bytes": 12647616,
@@ -20,6 +20,10 @@
     "catalog/catalog_en_rev117.redacted.json": {
       "bytes": 13304603,
       "sha256": "753a654b19ea4dc52f18b3ff3688b715de0c438fbe05af24b7da99297bc889b3"
+    },
+    "catalog/catalog_en_rev124.redacted.json": {
+      "bytes": 13795711,
+      "sha256": "bcb83d84d593489b4a5f70bc00a83b762e171d523314d4b1683456a097a7ed80"
     },
     "catalog/catalog_en_rev69.redacted.json": {
       "bytes": 11027436,
@@ -76,8 +80,8 @@
       "sha256": "f2d6506fe686a93f7409f218e76f7c8820ed9895c99ceb212eb66a5b81f3f6f1"
     },
     "master/data/AchievementGroup.jsonl": {
-      "bytes": 19852,
-      "sha256": "cf856109f1ce4d0ee76f1e93d94a3088cb2c5006b224e613914b9db6b13c6ed1"
+      "bytes": 20364,
+      "sha256": "6e204bf5f84109c304277534c1bab2d6ce01b0ff5af92d62d09cd2935626ae51"
     },
     "master/data/AppealText.jsonl": {
       "bytes": 5463,
@@ -104,8 +108,8 @@
       "sha256": "d06c54c04414c9a7dcd9c151cd5ca5c6519be6a8fb30c1989291b081e88a8a9a"
     },
     "master/data/AreaStory.jsonl": {
-      "bytes": 8344,
-      "sha256": "c00c5d5199d9270009a7233039feab65f0bcaff2489afe32fd68e3f931e2a942"
+      "bytes": 9066,
+      "sha256": "b2f7d0ae963cde371d6e6952ae0cb8455c6aefe7eb321f82dd45c609e4d9a7de"
     },
     "master/data/AreaStoryChapter.jsonl": {
       "bytes": 579,
@@ -132,8 +136,8 @@
       "sha256": "8d4b15b3650a8d5d78a97e4e01a065188e76aa97439b971711c467f5e62adc7c"
     },
     "master/data/Card.jsonl": {
-      "bytes": 298918,
-      "sha256": "4d3cebbff49517a1af9daebb17eaf3d18ddcf159a0f4f4f4f8954455b41c3b6e"
+      "bytes": 310415,
+      "sha256": "a12584db2d807777968cd964c995924ebeba4021a2a7730c127814d8588de17a"
     },
     "master/data/CardLevel.jsonl": {
       "bytes": 323979,
@@ -172,8 +176,8 @@
       "sha256": "56c15b27f51c8e16e7ab66b612c6192864e4cf93be2e4373b9c6b4778ef2ebf4"
     },
     "master/data/CharacterLiveDialogueVoice.jsonl": {
-      "bytes": 1562656,
-      "sha256": "93eb9308b2bdef13502c2f5fbe0cdab8e91f918d69b58ca118d4d89044c5df49"
+      "bytes": 1576376,
+      "sha256": "a115e72f0cef17ae77c068047c6a8b35a8a412f29921b7d0d2a7267b0002d323"
     },
     "master/data/CharacterMotion.jsonl": {
       "bytes": 265430,
@@ -188,8 +192,8 @@
       "sha256": "f17b8f46847468d832490ee831dbe7fb23c3a44862d27f7ea2de7013409a502c"
     },
     "master/data/CharacterVoice.jsonl": {
-      "bytes": 8430839,
-      "sha256": "6ba7fc63942a25e45070725c103fbb89ac726737b4d77787e3bf32c9b47ddd3b"
+      "bytes": 8739361,
+      "sha256": "454b5034214869ca41a951a0343db3de1dc540828e8dbe584291efc91382aee1"
     },
     "master/data/CharacterVoiceCategory.jsonl": {
       "bytes": 587,
@@ -212,8 +216,8 @@
       "sha256": "6231ae78d97f88c662d72e9d9a2681b7d370387b34a3cde32e869dcf7abc21d0"
     },
     "master/data/Cheat.jsonl": {
-      "bytes": 15021,
-      "sha256": "6056b2f3420600452818d425e8e36562ab6a795568f2ced653eec53c1d8c4b72"
+      "bytes": 15164,
+      "sha256": "228b44b81168ddd4a87c7da0fd0406801fabd287c4de5323941fc08199ac7d08"
     },
     "master/data/Circuit.jsonl": {
       "bytes": 867,
@@ -268,8 +272,8 @@
       "sha256": "ca0274f40f44b7715ce0d556cf8e3a78072cc3f64881a419a043c92ea6a33a02"
     },
     "master/data/Condition.jsonl": {
-      "bytes": 805774,
-      "sha256": "b6255de667ea3949d548b0e869ccf3c0206e1d6606ef00ff474dfdb6fa45d295"
+      "bytes": 824818,
+      "sha256": "84975c3c428590a0a6a5b5f58799829c79b89947c4027d2233bad3722198d707"
     },
     "master/data/CookingPuzzle.jsonl": {
       "bytes": 2976,
@@ -304,8 +308,8 @@
       "sha256": "adfc19447fb8144cbc1d7c77faf29e487a65515e00e8998d41c2e37cf335f5b8"
     },
     "master/data/Costume.jsonl": {
-      "bytes": 73273,
-      "sha256": "dc5524fa7fe1ef92aa390688f270c9bd259d093f6fee493c70c60bebe79aba82"
+      "bytes": 81604,
+      "sha256": "7a9a5163abd4e0d3b36829dbd5e3855134c7233257946c1c22ebe867b1fe4afc"
     },
     "master/data/Country.jsonl": {
       "bytes": 7378,
@@ -320,28 +324,28 @@
       "sha256": "ca63c3013c37305cb31b41ca8bfec0354c2601a4ff9c686cd1b798ccf32409a9"
     },
     "master/data/Emblem.jsonl": {
-      "bytes": 371270,
-      "sha256": "3c786ec67fe17802b19ff7888d7c8566a1e652e2f580574c3d0c739c7432f028"
+      "bytes": 397748,
+      "sha256": "fa3a49bd6ac4c684cb2a5d3edb2b8b51317672f61facba3cacee280c12118d55"
     },
     "master/data/EventStory.jsonl": {
-      "bytes": 23758,
-      "sha256": "e13ae12273eb8beb5864bf2bd6a13b4374f1a59b72dbdc9c02d63a99b20f108a"
+      "bytes": 26182,
+      "sha256": "0269851ea27a5ac0117e44afcaa8246bf76f923189d241e39c33c26fe6db6cb5"
     },
     "master/data/EventStoryChapter.jsonl": {
-      "bytes": 7179,
-      "sha256": "22e5ebe021b429b281bc2dfc4a2588a0de03e858b7c0e0fd7c9359f6ca346db0"
+      "bytes": 7502,
+      "sha256": "cf4290aa69909a4802b0c626bb4aa616d07499359cbfa08ae0ed91c0f6a7d208"
     },
     "master/data/ExchangeBooth.jsonl": {
-      "bytes": 37206,
-      "sha256": "c56ddfcdc308c2578cf75959e377d6670931d67350b530431da7ffbd6d07a47b"
+      "bytes": 37654,
+      "sha256": "ad1a5e162c8ba744201f428f115610cd9bdb33453787e6d02e15fdbc9a68798d"
     },
     "master/data/ExchangeBoothFixedItem.jsonl": {
-      "bytes": 465641,
-      "sha256": "12360aeaf05163c6c7e3045edfa00a556626ec726a13ea9e631b8a6666609e62"
+      "bytes": 501168,
+      "sha256": "7bbf7fc974d4796ffb87ae6afe1c0c00809a103e6c3dec073d8cbb29d17be1a8"
     },
     "master/data/ExchangeBoothGroup.jsonl": {
-      "bytes": 9647,
-      "sha256": "d8175ec5acb3253d478011f43859c4945b9709289be966317d8dde517b28473e"
+      "bytes": 10099,
+      "sha256": "729b8cd3eab329008e02264f9f030517844c361acdc995a301772a1e6ea1d8fe"
     },
     "master/data/Facility.jsonl": {
       "bytes": 20254,
@@ -360,16 +364,16 @@
       "sha256": "99cfb548d7c71815e934f643172af223e3822b9ebac8c68d591bc301ce47341f"
     },
     "master/data/FeatureLock.jsonl": {
-      "bytes": 10201,
-      "sha256": "818655d6745fd38273f1897fd35eb52e1d19e32409eb7c066d4a4d0863f54df9"
+      "bytes": 10552,
+      "sha256": "f80cfc1d50c000b19f9318d2b8366e8ca1f9eaba7b9205b4db81e607a1f9e2a1"
     },
     "master/data/FeatureMaintenance.jsonl": {
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "master/data/Gacha.jsonl": {
-      "bytes": 2557,
-      "sha256": "7147ddd1322671ecd3ded20151a27a0a6f8972a87255077cb19610f5149fa8e2"
+      "bytes": 2946,
+      "sha256": "85c22bb78d566af55b4f382fd6d7ec70c0d5a7b4b25428c79916c9cb74c1937d"
     },
     "master/data/GachaAnimationFake.jsonl": {
       "bytes": 9499,
@@ -388,12 +392,12 @@
       "sha256": "e652f4df1b3ee0014a02e55091d3e9cf4f4941b0cf70eef90d4cc790746d4949"
     },
     "master/data/GachaButton.jsonl": {
-      "bytes": 12971,
-      "sha256": "4518a617cf44b3bdef110087a7114af5567357ab49810a1a4d78c52229ad0567"
+      "bytes": 14754,
+      "sha256": "31ac187fb7381fd4d813beccfcb6fca8efb4e019216ec2fba620fad13abc4c2b"
     },
     "master/data/GachaPoint.jsonl": {
-      "bytes": 3552,
-      "sha256": "7eda0ffa3e599e88105ddc9629cd2b31f76be409073237e8ba2780112fa25973"
+      "bytes": 4024,
+      "sha256": "1fa379da8deaeacf1efd1302affea0dcd560fab5f22063212cea6f4cc382296f"
     },
     "master/data/GameTitle.jsonl": {
       "bytes": 178,
@@ -404,20 +408,20 @@
       "sha256": "41ed4e75bea910979ec682427d6be64edd65755f8a7197483038034621c029df"
     },
     "master/data/HelpContent.jsonl": {
-      "bytes": 32097,
-      "sha256": "29e3e295cd625799e1095f515ba3b2ba0edcc79f9e1d6fbcb8bf12ca8be66c66"
+      "bytes": 32648,
+      "sha256": "28b834774b6a4d03016145642ddae48659b93bc382c7b0539e628243887e2a6d"
     },
     "master/data/HolograStory.jsonl": {
       "bytes": 844,
       "sha256": "ec8deefee1a6af6290d017488d3b858ba9394e5e22d1f82758b873170a4886e6"
     },
     "master/data/InstantTips.jsonl": {
-      "bytes": 5447,
-      "sha256": "be9fe593cf6b0a77b3bf4ffefb7bbb287ca9b0152088534f3195ce69b7737ed8"
+      "bytes": 6262,
+      "sha256": "cd7e98d7a08ba7092acfd0d5f559e670270cfe5dd00ff60d1b96fcee9c9aa3ed"
     },
     "master/data/Item.jsonl": {
-      "bytes": 67004,
-      "sha256": "0e3f51e58a00901b1635a6adb82b9632513b0dc2eabdede45520a38235873b3d"
+      "bytes": 68604,
+      "sha256": "f2274eb0b6feee01840a4aeb053dc0d30285cecc32819b28dd44697fb4b5d08e"
     },
     "master/data/ItemLimit.jsonl": {
       "bytes": 1363,
@@ -460,8 +464,8 @@
       "sha256": "00de2b404c3300c8cd1570f7d330dbde2c9f66b4ffe7a291d54e454b343861de"
     },
     "master/data/LangAchievementGroup_Eng.jsonl": {
-      "bytes": 7298,
-      "sha256": "58ee0a01444878e3a8f4b9431f8b22d29b1e4586b4a68d621129564e12ade156"
+      "bytes": 7525,
+      "sha256": "af4cb8f220d01a9611859c38cac22de10538f534345ef720e9e4fc1c3eff0d3d"
     },
     "master/data/LangAppealText_Eng.jsonl": {
       "bytes": 6726,
@@ -476,8 +480,8 @@
       "sha256": "93aa82046f499fed9adc02803b46f1f24557417182328b411ef7449cc9bfb855"
     },
     "master/data/LangAreaStory_Eng.jsonl": {
-      "bytes": 2861,
-      "sha256": "6ce02dae125a2adf7e3dff910c91c0a83c9204e792b3b71685383dbfd8b24134"
+      "bytes": 3136,
+      "sha256": "0bf299e5d3f31678125eb55997f083ceddcc3ed3a8d46da33a18339538bf3f4b"
     },
     "master/data/LangArea_Eng.jsonl": {
       "bytes": 1717,
@@ -488,8 +492,8 @@
       "sha256": "2697e5f1a5ae90ce4ea8be613ae9c85d315ad182d6faa10208731022ffb8f4db"
     },
     "master/data/LangCard_Eng.jsonl": {
-      "bytes": 25344,
-      "sha256": "d35f46b76e8a3f9f09bfb8284e78694746ffc5d687195d3146de563cd9af7b4b"
+      "bytes": 26144,
+      "sha256": "728ef459177456bca24e86b99c3892425e1f48f1bd4eefe92b0f18d3f60e9ae3"
     },
     "master/data/LangCharacterGrouping_Eng.jsonl": {
       "bytes": 2608,
@@ -512,8 +516,8 @@
       "sha256": "2b013a86637386df602599fa543eaccced199d678f5ca8f615966cdab55a66ad"
     },
     "master/data/LangCharacterVoice_Eng.jsonl": {
-      "bytes": 4577203,
-      "sha256": "20dd88cb323669eba78f36575d1b5237acb83a06f447bac963090ef2547a5c74"
+      "bytes": 4775968,
+      "sha256": "15916ae19da5372cd8a689825bafb41aca3462365123eb15f83dee3a363d9075"
     },
     "master/data/LangCharacter_Eng.jsonl": {
       "bytes": 56803,
@@ -528,8 +532,8 @@
       "sha256": "19b095bb9c1bee39c2b7e7b86a9284a40ff47b4cf62ffeed9a3b0a4d39fd8156"
     },
     "master/data/LangClientCommon_Eng.jsonl": {
-      "bytes": 312344,
-      "sha256": "5aa604f75ec579ba9dedf112985c7462bab2915564b34c1bd4abb8e35b309c85"
+      "bytes": 329659,
+      "sha256": "150612a2325a35205184977b5a6b995d7d6db8cae52f5b00cf2befa426e52131"
     },
     "master/data/LangComboCardGameRoleScore_Eng.jsonl": {
       "bytes": 1187,
@@ -540,8 +544,8 @@
       "sha256": "dc4e412b0a74a3e0c84e4c54e10d34c6aebe5c2adceae9d6d7463b77b65eb625"
     },
     "master/data/LangCondition_Eng.jsonl": {
-      "bytes": 14564,
-      "sha256": "8cc38bcdc62501c72b3af8ed7769a94219437680e339a93e201ac8ca9def6d9a"
+      "bytes": 15710,
+      "sha256": "eb6f56b117829a70fb696818dd8671ee2ec110127e2054de551ef83dd480d951"
     },
     "master/data/LangCookingPuzzleFoodstuff_Eng.jsonl": {
       "bytes": 2914,
@@ -556,8 +560,8 @@
       "sha256": "ea5897d4b1242d3baa9efc22544a98b3541a28ed82b98aea8f9eb803cf8ccd8a"
     },
     "master/data/LangCostume_Eng.jsonl": {
-      "bytes": 21454,
-      "sha256": "57be421a9db329cad5c0a4fba7912cd707e3610e39a828204d68c5f9761d391d"
+      "bytes": 22086,
+      "sha256": "063e88fc836d7861522dbdd486e47fb656f1ad8a2c7444f17735253da15cec5a"
     },
     "master/data/LangCountry_Eng.jsonl": {
       "bytes": 5925,
@@ -572,20 +576,20 @@
       "sha256": "cecf09d6af345beac8a5c626192cb64dc505778f28e0f66b2d7c3d8786ba4271"
     },
     "master/data/LangEmblem_Eng.jsonl": {
-      "bytes": 225931,
-      "sha256": "5f368126575855ca2aaef0c6e18bfa9c724c103f48019d6430a1fbef9ba993fe"
+      "bytes": 241077,
+      "sha256": "6f8628b4991e222cc62fdadf10dfb1d2e59dfb26e849128afaae77e2fbf7e380"
     },
     "master/data/LangEventStoryChapter_Eng.jsonl": {
-      "bytes": 3790,
-      "sha256": "6d4f5dab083c9dbbb2b93c9061977f7e172d0e8211398b1e285373a20d870575"
+      "bytes": 3965,
+      "sha256": "9f7b95bd262d919ffc71d5a085c79ce2bcdf5d31a4f39e19deb9a62f608ae182"
     },
     "master/data/LangEventStory_Eng.jsonl": {
-      "bytes": 9842,
-      "sha256": "e7fccae6ffbdc4851f09b97e9d4a5a0c08978d8dc7f30e8e328bb16585e4cea4"
+      "bytes": 10943,
+      "sha256": "13bb52c1ab7e8ad3c9c1eb68108815f3bd6c265a7ce6f0e82f20d88766a83a23"
     },
     "master/data/LangFacilityAppearance_Eng.jsonl": {
-      "bytes": 4510,
-      "sha256": "0ddc84d7da4822764dd9fde8aad6efb85e73a1aaf63297d50f150dc768d36252"
+      "bytes": 4530,
+      "sha256": "40c15336b0ed4d7ff30b40aa6a0c49fd094c1ef9fac6f061527d35b0b4abc610"
     },
     "master/data/LangFacilityLevel_Eng.jsonl": {
       "bytes": 6476,
@@ -600,48 +604,48 @@
       "sha256": "074fd7f97925a1e6b26ec3802676213ec6ec991b11ba7ec1cca37749a85c46fb"
     },
     "master/data/LangFeatureLock_Eng.jsonl": {
-      "bytes": 7879,
-      "sha256": "8c47dd95389893bb08315f39b0dd501a4a664f7dbec1f1b8e31caf1cf9f6ea6c"
+      "bytes": 8280,
+      "sha256": "076375f03eff2e5f8e814b593997972f509ebdb2e276e32813f935ec45d296a1"
     },
     "master/data/LangGachaPoint_Eng.jsonl": {
-      "bytes": 1876,
-      "sha256": "3994c1ecb103ee7a28a759401bba2a5545fcfe6d6248856ab99cc154188e9300"
+      "bytes": 2131,
+      "sha256": "76a786e27196fb0287ca6972536652d897c4439b7bada0692e9bc608818251fd"
     },
     "master/data/LangGeneratedLiveActiveSkillEffect_Eng.jsonl": {
-      "bytes": 12447,
-      "sha256": "4226b02eb8e672e1536f29da857e8ff936086b80fa7e0b7aaea10dc60aad278b"
+      "bytes": 13615,
+      "sha256": "f149c2299dae5007b5690918ea44133aa166d66682ccfc07cc6f96bad42a9c20"
     },
     "master/data/LangGeneratedLiveActiveSkillLevel_Eng.jsonl": {
-      "bytes": 118695,
-      "sha256": "3f2e8b64d648e5e180c767a0f809f1d90a8a6e983a7b96b526b5809f17b6607a"
+      "bytes": 122474,
+      "sha256": "0f8dce507b9748ef1819e96ece2027f9b851f72dea4559d47eb413da4fa04fd3"
     },
     "master/data/LangGeneratedLiveLeaderSkill_Eng.jsonl": {
-      "bytes": 49451,
-      "sha256": "3dfa866d548ea0e10e6628726c4998f61fc36c0bf9367ae5251a97cae8187ecd"
+      "bytes": 51453,
+      "sha256": "676c2ff1aeb144594ee95d37243eb99ce780435efcaf25878489fc303933be8d"
     },
     "master/data/LangGeneratedLivePassiveSkillEffect_Eng.jsonl": {
-      "bytes": 71802,
-      "sha256": "7d6a5151592e76dc8031d6971687529e81e4dcb16d1a11a806e5c916f59d9d62"
+      "bytes": 78383,
+      "sha256": "f0655a2057e5d35a2f222fc52ee8cad276a0e0057fd53f2f6755d436c55087ea"
     },
     "master/data/LangGeneratedLivePassiveSkillLevel_Eng.jsonl": {
-      "bytes": 118786,
-      "sha256": "f97e28a5f946f681fb09095ff8c32f75809ae97e8d63d07956c55c98cc0c5a6b"
+      "bytes": 122735,
+      "sha256": "66be3d109866ce414c1b589186b92df016d0233e76df2849ca4f1285faec3e07"
     },
     "master/data/LangGeneratedLiveSkillEffectTarget_Eng.jsonl": {
       "bytes": 18103,
       "sha256": "5bbe3a6424c9a8a8c6d9e382b46e98af35731874a348b960840e2ff6d611f0ee"
     },
     "master/data/LangGeneratedLiveSkillTrigger_Eng.jsonl": {
-      "bytes": 49557,
-      "sha256": "ee64d8575eb2cfffdf097decf0fa90733f5c28399bc39984ca2ae8794a2c8dad"
+      "bytes": 49493,
+      "sha256": "acc679ab08522882f9159b486785fa3253bdf37a097040c30ed4135d5ca3a937"
     },
     "master/data/LangGeneratedLiveSpecialSkillLevel_Eng.jsonl": {
-      "bytes": 109318,
-      "sha256": "bc019d115378fe4042cc78b1865b6538c852e79c9150af354c50d716c4c82cb7"
+      "bytes": 112902,
+      "sha256": "62f7f4e0d4ab29ffb3e4148f9a88550bade5b1212f551cd79ca47514b6d94e68"
     },
     "master/data/LangGeneratedSkillTreeConnectEffect_Eng.jsonl": {
-      "bytes": 14553,
-      "sha256": "098878c83e67af901dc0a8399cf58b5dc7604735a07c2c5769fe417a66b4ccb4"
+      "bytes": 16719,
+      "sha256": "3912d3c9e1b871587092378fcc444f66f2f722ea72d83d13cd5c909c09cf00e8"
     },
     "master/data/LangGeneratedSkillTreeEffectPassiveTrigger_Eng.jsonl": {
       "bytes": 20727,
@@ -652,32 +656,32 @@
       "sha256": "44e043abd498c154705a68f84567b4fa0172a4654be9e495eff75a503ffd6860"
     },
     "master/data/LangGeneratedSkillTreeEffect_Eng.jsonl": {
-      "bytes": 45400,
-      "sha256": "6f7492b665e17a8d0dee30b02ae0d6162f6c9fcabf54c95b1e5ed942c4b5a308"
+      "bytes": 46140,
+      "sha256": "7eaccde557e49045bdd43ca31dc5700c8e83f03c1f8561b8f823bd20dede6909"
     },
     "master/data/LangHelpCategory_Eng.jsonl": {
       "bytes": 2485,
       "sha256": "8e751ee23268da656b575d455ac502171ae452b41faf49ab87384489b3dfb3b3"
     },
     "master/data/LangHelpContent_Eng.jsonl": {
-      "bytes": 91597,
-      "sha256": "0084e7c49e98fa19654fb5cdebc98aa2579fe92140a92114e935190d3b376679"
+      "bytes": 93793,
+      "sha256": "b72a25b26db2c84da9279d3b4e6b3b62a6db82cfd95324c8238ce2ae674307e4"
     },
     "master/data/LangHolograStory_Eng.jsonl": {
       "bytes": 421,
       "sha256": "1a03e0b05eb5b5f4e6aa9007ac975a9a1369cdc8b6ab240c90ea16c4dd1bf923"
     },
     "master/data/LangInstantTips_Eng.jsonl": {
-      "bytes": 2495,
-      "sha256": "f0f6bdaf4e7bc2b073ff9fb7003af1a49fcd168712bc60eb0fa7c0d9187b1af2"
+      "bytes": 2777,
+      "sha256": "eb848273e703715e53c4ac18d4625497a69fcb68199d24a7c74dc32f3791efc1"
     },
     "master/data/LangItemTypeDetail_Eng.jsonl": {
       "bytes": 2211,
       "sha256": "8f0efbb883122a96fae7fe0f84daaccff1d6fbb7ea19e8b63adc04a26dccd71f"
     },
     "master/data/LangItem_Eng.jsonl": {
-      "bytes": 50994,
-      "sha256": "111337384ab50294cba075163fcdff4af546ecb4081c86ccd746d88a83166203"
+      "bytes": 52183,
+      "sha256": "ab1c6617dcf80b81ba1c38d39efd1231bc0644839421a79811bfff871f767f1d"
     },
     "master/data/LangJumpRopePhase_Eng.jsonl": {
       "bytes": 546,
@@ -696,8 +700,8 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "master/data/LangLiveDialogueVoice_Eng.jsonl": {
-      "bytes": 596739,
-      "sha256": "a99b013d4d402beaac14554df53234e1e2deb1247bf63d9b770c94cb4f54a4c1"
+      "bytes": 603914,
+      "sha256": "c98edc775cc9e3afc1c8278fdedc4b9d177dad6e3d3227ea8ee370033621553e"
     },
     "master/data/LangLiveLeaderSkill_Eng.jsonl": {
       "bytes": 0,
@@ -743,9 +747,13 @@
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
+    "master/data/LangLiveTower_Eng.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
     "master/data/LangLoadingDisplay_Eng.jsonl": {
-      "bytes": 16064,
-      "sha256": "7c6025a2beb91f0ee330b81c41cf75b5b2ee6d5f484bce193db2929effca2ec1"
+      "bytes": 16399,
+      "sha256": "b09ae7ff203e3169fa5a94ddd59f8225ed99f2e5dba9ab0a883ef87ff3067481"
     },
     "master/data/LangMainStoryChapter_Eng.jsonl": {
       "bytes": 755,
@@ -764,16 +772,16 @@
       "sha256": "a8822fb7ba3fcb31ada0f4774e4a414e22833660d3cdeaec9e31b65be96f220f"
     },
     "master/data/LangMiniGame_Eng.jsonl": {
-      "bytes": 3457,
-      "sha256": "75ca9cf889ff3e240735c92e38ebdac0b2a17589498a7a08924bb5d985212e01"
+      "bytes": 3690,
+      "sha256": "708807fd537384970789eb0e500c04f88f11536b9e56a6252e70dde230ff218a"
     },
     "master/data/LangMissionGroup_Eng.jsonl": {
-      "bytes": 5823,
-      "sha256": "db1784a989839571b2072e1b46a355371caf53de6961310ea12c2f440b3fe454"
+      "bytes": 6516,
+      "sha256": "8e7aaa8c1f1527be7ed60ca8e440f41fc73b5e3c378e1f414864714051d1430f"
     },
     "master/data/LangMission_Eng.jsonl": {
-      "bytes": 410748,
-      "sha256": "99a615a0cc855e8e4a9cc7ac6712b8f79088124104f62c20eca3f8f799045a34"
+      "bytes": 424571,
+      "sha256": "9fc1a33c78aeec2920d1a6f3c64068dc7d775a00db0920c6901792e6e4b7960c"
     },
     "master/data/LangMusicCreativeChartTag_Eng.jsonl": {
       "bytes": 812,
@@ -784,12 +792,12 @@
       "sha256": "0ae3b0e84dee112822c25ee48ea30cb36186edddb3079a601e59da1e347b8a9c"
     },
     "master/data/LangMusicMv_Eng.jsonl": {
-      "bytes": 18096,
-      "sha256": "1e3bc5d00472bee8c36a584cb3319c296b69d5c29ca8a7473a3b86f62f396dc5"
+      "bytes": 19066,
+      "sha256": "2aba3c9fddabf499b674f81bab7dbff6106af9107b6637db00775fb62784de92"
     },
     "master/data/LangMusic_Eng.jsonl": {
-      "bytes": 243693,
-      "sha256": "901beba88a8b4478165d0a6241d4420931d9a3a04b7c37a748ac3745ca7deb9b"
+      "bytes": 254723,
+      "sha256": "02389850a9f775b160c0c565d3bee4d014b2507e64dae99673fc3663ed95bfb2"
     },
     "master/data/LangParkAccessory_Eng.jsonl": {
       "bytes": 22714,
@@ -800,16 +808,16 @@
       "sha256": "41ea5d28add4e3c15d7bf43fdb2d10e1d7585cd22b493f65a4235d9e2d705dc8"
     },
     "master/data/LangParkFishingBait_Eng.jsonl": {
-      "bytes": 2055,
-      "sha256": "3d4b2151fc60c6593c629a92b250c5d4317dbe3f6c203428ca285e7f1da9a822"
+      "bytes": 2806,
+      "sha256": "9873a3c84d002c7053ee4a945ec57c73d9c69f14fda99e2aa85b7c7793f15aa3"
     },
     "master/data/LangParkFishingFishSpecies_Eng.jsonl": {
       "bytes": 479,
       "sha256": "b850611f8ca99f622112698fd3486046c424e6a282d2b8e9c988034f772da3c6"
     },
     "master/data/LangParkFishingFish_Eng.jsonl": {
-      "bytes": 34763,
-      "sha256": "bfefd5d38ca7249e9f1b97e32191417c8fb0efb9d0a62ed7114f989c0eca934c"
+      "bytes": 43232,
+      "sha256": "ccb57ea6cf4cae8441bbd024f02a2f684b138be1cdcc699e26638ea865ea3a99"
     },
     "master/data/LangParkFishingRod_Eng.jsonl": {
       "bytes": 1024,
@@ -820,8 +828,8 @@
       "sha256": "28ebf197e71d9db5bf425e0f0682bd4adc99f09bab80859362cf7eec89f3db4b"
     },
     "master/data/LangParkPermanenceAction_Eng.jsonl": {
-      "bytes": 1021,
-      "sha256": "d180f0b6b502002da1c5f54b0b83f9fa2fd1cbe305d6d9d93a755ee8ead37093"
+      "bytes": 1777,
+      "sha256": "75f0aad6234f98e2ca8c53c9c81c427e28448b63115e52e8bdbfca61296f0128"
     },
     "master/data/LangParkPermanence_Eng.jsonl": {
       "bytes": 0,
@@ -840,36 +848,36 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "master/data/LangParkQuestStep_Eng.jsonl": {
-      "bytes": 138988,
-      "sha256": "1524d141f909190bb393feb933df9474060fbcfed97af7eabd84d747f16afa6e"
+      "bytes": 139610,
+      "sha256": "34ccc50b032daa2f4a122b8c51fab6b06f015f48186754b060bf8a60890742ba"
     },
     "master/data/LangParkQuest_Eng.jsonl": {
-      "bytes": 36460,
-      "sha256": "782065d20e6daddf685d8349633ef1ac7df30dc8c49aac637643c17a92770936"
+      "bytes": 36907,
+      "sha256": "76739876d114e4e05ad33e065024ff29a18e7b9a116cca2d20c58fcbb45e3c84"
     },
     "master/data/LangParkTalk_Eng.jsonl": {
-      "bytes": 923380,
-      "sha256": "d07b83909d497d378fc1df5bc46111cac2168125f6399338c0373de1357d244a"
+      "bytes": 924545,
+      "sha256": "b24029e0e2052c2f9828850d6465e8af296e3ce7f1a9cd8edf526c9111c9c3b1"
     },
     "master/data/LangParkTargetMapping_Eng.jsonl": {
-      "bytes": 4972,
-      "sha256": "ea7a1875be598dba238cfc86d1c96eedfe34f8741a7f2d58d01471365225737e"
+      "bytes": 5292,
+      "sha256": "3d964a1f31fd18b2ec6c5e96abd721f5ee34402db0b5b7b69f480436ad0c538c"
     },
     "master/data/LangParkTimeTransition_Eng.jsonl": {
       "bytes": 1876,
       "sha256": "ff5b0f5e200b4fd35305945bded8f4fd6d524213ee7d45f9de1c0c90033677cb"
     },
     "master/data/LangPoster_Eng.jsonl": {
-      "bytes": 6762,
-      "sha256": "201ccddcd8263ab16f966d57d5a2cbbbecf9e6f4bc922d566c3c92264afc74ec"
+      "bytes": 7065,
+      "sha256": "27515272e67fe3e31a4208cb1545b0e3c5c0b793b9be20f6bf2db9acc66bf58c"
     },
     "master/data/LangPreferenceCapacityLimit_Eng.jsonl": {
       "bytes": 490,
       "sha256": "47ad9803c4c1b25894485dd9cf02c074cbef8a86e98fce7ef4a522b2180e110a"
     },
     "master/data/LangResourceObtainmentRoute_Eng.jsonl": {
-      "bytes": 10480,
-      "sha256": "e75df5baed865e108790ca4c608d04a3eacbf042016463418f0ff7b47b41e57f"
+      "bytes": 11159,
+      "sha256": "e1b46af1b22767e2ad7000652870c83c6a9aacc1de9c614a9b0cae295cc1e2b4"
     },
     "master/data/LangResourceTypeDetail_Eng.jsonl": {
       "bytes": 7329,
@@ -880,16 +888,24 @@
       "sha256": "6244dba1b18b6dd794c0ed94ddf0bc0967179a4609eb77e9105e9baf742ad9ad"
     },
     "master/data/LangSdCostumeHairAccessory_Eng.jsonl": {
-      "bytes": 65718,
-      "sha256": "9c37c58e076a7dbed709e44c3993c2a99e124d0b8a260fa76263f6e149924519"
+      "bytes": 75006,
+      "sha256": "be305e60eda664a453a83471db240ff86df3a9d83128f6be0881daffb553b3eb"
     },
     "master/data/LangSdCostume_Eng.jsonl": {
-      "bytes": 34094,
-      "sha256": "3388610fc2c2f8b3506c1f5c3b54578e42bb8f587b05172a6b23d69f4f9870e4"
+      "bytes": 34750,
+      "sha256": "230526bb4492bd6e757de10a45e0a932a75bdd4703d924d42bc7d4aedecb5d77"
     },
     "master/data/LangSemiResourceTypeDetail_Eng.jsonl": {
       "bytes": 1119,
       "sha256": "e7129eb83775aefd9b5320d9eca1f6eb5ae337bc34a9a87c68eca09ced8915fd"
+    },
+    "master/data/LangShogiCharacterVoice_Eng.jsonl": {
+      "bytes": 40415,
+      "sha256": "8bd0dc8e52494cab5463c122f4d252c656162de0b52158f97a99566052731a67"
+    },
+    "master/data/LangShogi_Eng.jsonl": {
+      "bytes": 1053,
+      "sha256": "f60484d1918582d64862499c4c9d1018340435629e4686a833fdb8a9e3be7e23"
     },
     "master/data/LangSkillTreeConnectEffect_Eng.jsonl": {
       "bytes": 0,
@@ -920,20 +936,20 @@
       "sha256": "9cd81868407f3fc8210d0e1120b35cbe7e3be6de0bdb8aa0a64b01034804c89e"
     },
     "master/data/LangStamp_Eng.jsonl": {
-      "bytes": 46515,
-      "sha256": "9ddb0a623aa6d0541553c9715beb221ff9bd4dc59fc1c09dd6f5b8aa7bdac010"
+      "bytes": 53814,
+      "sha256": "ada54f3fe93b6075bf5dc4c63ab605ad76c6a9d58ec760b974a6aca1b4f20763"
     },
     "master/data/LangTipsDetail_Eng.jsonl": {
-      "bytes": 105649,
-      "sha256": "e1118e9ec2f1ef1f4348e63f1eb930db9a81b478ba2d2334faf64451116ebf7f"
+      "bytes": 115493,
+      "sha256": "e3814ba3ac1722d628d49f187e4c850271991ddd17cc9f45e82ab1a5158dec08"
     },
     "master/data/LangTips_Eng.jsonl": {
-      "bytes": 21802,
-      "sha256": "27f37c7e03c17886314cc8ac372810e0d25cda247b6c3fed250d9727d3308700"
+      "bytes": 23926,
+      "sha256": "257269f43d616a8bf6482c149bc63a47861ffe458985d36e7252797dcca1d7ce"
     },
     "master/data/LangTutorial_Eng.jsonl": {
-      "bytes": 1451,
-      "sha256": "0fd0832db1656c4edd127db8ed3f2d7fc866516aa3d4b47439b3045efb28278c"
+      "bytes": 1919,
+      "sha256": "37b1e059cafc7fcbc32cef3a03cfeedc597c03b7e25078c579f3d65247e4d665"
     },
     "master/data/LangWallpaper_Eng.jsonl": {
       "bytes": 1332,
@@ -948,16 +964,16 @@
       "sha256": "c5e4a6adf7f5ec21fac903160ab9460b1c7cf01b85eb102fe087a1963140c885"
     },
     "master/data/LiveActiveSkill.jsonl": {
-      "bytes": 23847,
-      "sha256": "d6c7ffaf756d998020e4ab1f2418af3aa3c93ce82856f59969796592a5552768"
+      "bytes": 24525,
+      "sha256": "80ccf7d95957be6ea527764e16fba8a4b8149cb8df5145f855b5d05033cd7f4d"
     },
     "master/data/LiveActiveSkillEffect.jsonl": {
-      "bytes": 17551,
-      "sha256": "8091bb6abfdea5115a2113c269b5e6015dcc4e6e8de5f6338d779f9d41f97a36"
+      "bytes": 19157,
+      "sha256": "233f69e4652624beeaab1ff45c3bda6ac76cc35e4d7f614aca64f306610c4cd9"
     },
     "master/data/LiveActiveSkillLevel.jsonl": {
-      "bytes": 214085,
-      "sha256": "73b8f37a3070308a2f958c90b123fad2cbe3458be34aeb1eeda7e20fa9031615"
+      "bytes": 221162,
+      "sha256": "d2dd019bf169bd05e89af95d0dd24d328dd49b56581c366f1de7362400287cec"
     },
     "master/data/LiveCombo.jsonl": {
       "bytes": 1336,
@@ -980,16 +996,16 @@
       "sha256": "9bc6a18911b86a18bd6aa17ba48decdf4a174bca35b1df5bd3d8bc767a4ae037"
     },
     "master/data/LiveDialogueVoice.jsonl": {
-      "bytes": 1144486,
-      "sha256": "8a559b2f64c3497b2c3f3851fd09f3a59f6d3199f9fb8d5cc7f6abc074e3a431"
+      "bytes": 1156826,
+      "sha256": "ec5f5c51e3fbbbc61d79c6acdde3b3a53df931ec9ddc6d4d3dd4c3f529695b72"
     },
     "master/data/LiveDialogueVoiceCharacter.jsonl": {
-      "bytes": 1607763,
-      "sha256": "3c834c0cbe62cbe6abafbf945ab96f3e57f83c4820d79cab2fb24d1651adcf37"
+      "bytes": 1622857,
+      "sha256": "a04fae8bf67cf34ff804fcf259058655fa60029bbf760f84a77ba79e38337f66"
     },
     "master/data/LiveLeaderSkill.jsonl": {
-      "bytes": 80167,
-      "sha256": "90d36bf8462d518adab8f7213b9e8fcd6f5d8d13279a4e4250503fa53403a571"
+      "bytes": 83529,
+      "sha256": "e0e988c96574e30620330d0fb4069307024e3e12c9011c48ccb5a0e107020084"
     },
     "master/data/LiveMultiFever.jsonl": {
       "bytes": 431,
@@ -1020,16 +1036,16 @@
       "sha256": "e9121e49fdf8bb16d220c92c08555f1e6a40dc979e6a31228c1890ca1076f624"
     },
     "master/data/LivePassiveSkill.jsonl": {
-      "bytes": 24035,
-      "sha256": "769d9f4dbda4d5bb3f63b18fd85063706c86e7d8482901779f1c17ef0140509f"
+      "bytes": 24725,
+      "sha256": "2f8eb074ceeba1627a8623b656a07ba44118bff5a9ac9a35387498089104f72e"
     },
     "master/data/LivePassiveSkillEffect.jsonl": {
-      "bytes": 109493,
-      "sha256": "c67ac5d2303dbdcc9b412f1d02957c7f5be22356e68f8c72f5e7a221362553e7"
+      "bytes": 119403,
+      "sha256": "c76286b078ee87da0df1e59b66bed7cd3e5a68ec4781c6431c378b9c2476b47e"
     },
     "master/data/LivePassiveSkillLevel.jsonl": {
-      "bytes": 188559,
-      "sha256": "9e47610cd5525f4752e288603888fe655969ee5493a1ef3a9ccbb0b84642aab1"
+      "bytes": 194853,
+      "sha256": "135e59df6b19bfff61bd09637807549fb83966e5cd66eef47cb2b93d964ce8e1"
     },
     "master/data/LiveRewardUpStaminaEffect.jsonl": {
       "bytes": 611,
@@ -1040,8 +1056,8 @@
       "sha256": "1131f83a70927dfd968ef1f44db6d915534033f1d9252ec44c1410048f151aae"
     },
     "master/data/LiveSkillEffectFilterCategory.jsonl": {
-      "bytes": 2277,
-      "sha256": "dc83f2e71dbceb040f62737d280f15edd0fe384eb771e5c324022b9fc554be11"
+      "bytes": 2415,
+      "sha256": "8aa2bb3bae14942b917fab74865a7be91749b061a69317a5a9eaf5df49f6fa99"
     },
     "master/data/LiveSkillEffectTarget.jsonl": {
       "bytes": 26101,
@@ -1068,24 +1084,32 @@
       "sha256": "16f087bebd856cd9668cc06fabb22e38a7e02f844824d5dfa3e6f0f053a4005e"
     },
     "master/data/LiveSpecialCardDialogue.jsonl": {
-      "bytes": 100547,
-      "sha256": "3d4c9d5151dab26057f2a6761cffcd37747d8451f00d0743ef4e07dca8140555"
+      "bytes": 105159,
+      "sha256": "f299358652861b2ec7689003a7ce5c8c87ab1cce76c7c206d3b657004e90e32b"
     },
     "master/data/LiveSpecialCostumeDialogue.jsonl": {
-      "bytes": 98807,
-      "sha256": "ee9e8e8a6d4231829085d4efbc5ddf4583f17a6381782026bd93527ac35999d1"
+      "bytes": 103339,
+      "sha256": "19c0519d08473fd214110145a47b8db466372d45434ab9fa07376dd3a2f93cdc"
     },
     "master/data/LiveSpecialSkill.jsonl": {
-      "bytes": 24035,
-      "sha256": "bb9da4cc3b6b240534e0a1b1c6069293eeda6432bae1a6155dd3a8a66ddd9379"
+      "bytes": 24725,
+      "sha256": "2e8e20c26a895f3d578d6e34e4862ca6d55582c093e0dc3f008508728de64678"
     },
     "master/data/LiveSpecialSkillLevel.jsonl": {
-      "bytes": 190988,
-      "sha256": "e65dffeb3cd4fb2e6b8c7a027411cc99b3a0bccbe232c4d8da64a46d29867edd"
+      "bytes": 197305,
+      "sha256": "1fac2f37466b7e98fd7c2ca1d62367ba10beee71250db38a9a834b3a9fe99691"
+    },
+    "master/data/LiveTower.jsonl": {
+      "bytes": 131,
+      "sha256": "64e87cec553f169c043ba49e4b135bf41f4dec455c6440c9f47e6e7f422546ad"
+    },
+    "master/data/LiveTowerStage.jsonl": {
+      "bytes": 62771,
+      "sha256": "227b3a11285dedfb4d518cf8a0ad4bd9c152b21ba7ee80574f1a9c0ce5a31649"
     },
     "master/data/LoadingDisplay.jsonl": {
-      "bytes": 23496,
-      "sha256": "3701cca74faf959a7ce49cb9f54f779cf3767596de0bed1223620cad16c16f0d"
+      "bytes": 23830,
+      "sha256": "c57466146dc99293dcb540137577d6877fe18da3ee6ac159a9d104c843abf728"
     },
     "master/data/MainStory.jsonl": {
       "bytes": 18816,
@@ -1100,8 +1124,8 @@
       "sha256": "2042f80db634e5aec5910afe3037284b99dffc65a6ff6a89f9eb6f217db3c863"
     },
     "master/data/MarathonMiniGameRewardUpStaminaEffect.jsonl": {
-      "bytes": 1928,
-      "sha256": "8e1612224d87318348144e37ef19a3f96eb5ffe624835d43cd1300b18a8a3ca1"
+      "bytes": 2552,
+      "sha256": "e19814f0aedc1da71da9b92cf069e0c7c8e1ebf7c33c08ed28b663cc199bc5c7"
     },
     "master/data/MarathonRankingGrade.jsonl": {
       "bytes": 1014,
@@ -1112,76 +1136,76 @@
       "sha256": "a43a01f848646dcfedb95a2e061c91881bee5d87b5f1e6cb4cd270a51ad5902a"
     },
     "master/data/MiniGame.jsonl": {
-      "bytes": 3785,
-      "sha256": "4b11ad46202e3754f109a23f7fb1e944d1dacb2fca52be863a85d3f7256990a9"
+      "bytes": 4173,
+      "sha256": "8ee6e71e362271ff02d5d410853fc4984cc0a4786266a0ad720041dae541d86a"
     },
     "master/data/MiniGameBetCoinConsumption.jsonl": {
       "bytes": 821,
       "sha256": "ecbdaecc3acae68cdf11f624f5951685aee6a199ebde4ff92e7cb94b66bc4ac4"
     },
     "master/data/MiniGameMultiGame.jsonl": {
-      "bytes": 2090,
-      "sha256": "76f2048462f47dcc8617e4db36857c308e4f4811ca51190031214b8a9e223cd5"
+      "bytes": 2495,
+      "sha256": "e1d2f739234ea32f1bbf94cffe4ccd6285b5a2c48aed8b1ea7467be34d4a2c93"
     },
     "master/data/MiniGameNpc.jsonl": {
       "bytes": 7130,
       "sha256": "e32c5f22a7e47a26a258d5cf2d108f375b9b2ac455f4b22ae0c1d9e478ef12c5"
     },
     "master/data/MiniGameNpcLotteryPeriod.jsonl": {
-      "bytes": 11175,
-      "sha256": "8227fba4d7cb06bde3ae51fb6ab658e6b7f027d217edfce0612e150dd37dd3ee"
+      "bytes": 13406,
+      "sha256": "4f87cacace83d9d99327ad72405c9fc2d41388f08f857b5c598d6d9482426b40"
     },
     "master/data/MiniGameRewardUpStaminaConversion.jsonl": {
       "bytes": 538,
       "sha256": "4f30cf5ca8674b704f55c4a972c3193e7c7f452a97ec5ee8ebc85bbe6f4d5ca2"
     },
     "master/data/MiniGameRewardUpStaminaEffect.jsonl": {
-      "bytes": 2960,
-      "sha256": "337264e845dd328650c2134c66ff0e16ab8c5a668afed0cbb89dc495c7a745ab"
+      "bytes": 3901,
+      "sha256": "cb2bc2b6495400cbffd0f668db52bb0f0b77b87c9926e6b21059c084f99ad332"
     },
     "master/data/Mission.jsonl": {
-      "bytes": 1010963,
-      "sha256": "687384674575e3d718afb97c58c6dbc376af3e2a212d645422729f0fa91cf4a3"
+      "bytes": 1051347,
+      "sha256": "4dc26a3df4888102679835939a2ea77fc6b16dbcfb1178efa6b7bcbb4af27811"
     },
     "master/data/MissionGroup.jsonl": {
-      "bytes": 8215,
-      "sha256": "5d5886f9a4641ce89877523e80e8facf308c66d350c5773b080ad6d3b5097160"
+      "bytes": 9324,
+      "sha256": "d6443eee16e9644c58e3f22499559511fb607fdbbd41cd4903f5dc78db36f691"
     },
     "master/data/MissionPass.jsonl": {
-      "bytes": 30945,
-      "sha256": "2dee702cd086bee1beb0376e8369d8f0cc783120d811025b9a846d3086cf0623"
+      "bytes": 38894,
+      "sha256": "f415efc86745c600d01358c0c766aeea5ba35d6899bc9510b92808bae17e68c6"
     },
     "master/data/MissionPassLevel.jsonl": {
-      "bytes": 92894,
-      "sha256": "2bea766768caeaa0131cc09fd7f284ac96410040a2b7c3deafedfaccfb89a9c3"
+      "bytes": 116324,
+      "sha256": "d09299bfb3e2c44a04461e1b6eacb1fb0f43c8a136dcc27d9ccc81b6c4af537a"
     },
     "master/data/MissionPassPoint.jsonl": {
-      "bytes": 518,
-      "sha256": "e8e90273e1b9ac12772b5bd5f1ee07034e5154078bd4945e3d608ea4a7ee06fa"
+      "bytes": 648,
+      "sha256": "ae99c237e2fcb692336a535a2e1195b71f982097a19875d6731392256b8cf673"
     },
     "master/data/MissionProgress.jsonl": {
-      "bytes": 3840278,
-      "sha256": "ab5b38064eebe380b999f76de5e1f9bc33446f03b3cb55ee3436c1b8fc457c98"
+      "bytes": 3915720,
+      "sha256": "514110d44b0c42a4aadc685e35bb45bbae64d148dfece4992bbb39c550cb4d3a"
     },
     "master/data/MissionTypeDefaultNavigation.jsonl": {
-      "bytes": 13013,
-      "sha256": "fa6ba917ed58848c2fec2bacb27e3d4763285ac15e0bdc605729bf5c240b3d7e"
+      "bytes": 13829,
+      "sha256": "e15d87bf053708c4cd1e4ba9b703eff0cb1fa6ffa465331c806dc6ae6f399aa3"
     },
     "master/data/Music.jsonl": {
-      "bytes": 270128,
-      "sha256": "1e5fa367643e94b11a6c29aedb09754d5de9df95e58878e1dc970ccafb349d33"
+      "bytes": 282487,
+      "sha256": "ee539d7d05a3fb76a3c19a648ad2f2f74e55a2b98fc1202c3d3133132c42ff5a"
     },
     "master/data/MusicCreativeChartTag.jsonl": {
       "bytes": 1080,
       "sha256": "cc4eab5f48b1a21925d997ceef1893bb1fa56b16d746ccbc5c504e6188d6464a"
     },
     "master/data/MusicDifficulty.jsonl": {
-      "bytes": 142763,
-      "sha256": "5401234822104aa9d251970461c2872cbacbf4793fa7767f89c980ebfa8fd58f"
+      "bytes": 149306,
+      "sha256": "e74dacade07ceac34222f47e58e3ba276342cbe4e3200656cada6a3aca9285c0"
     },
     "master/data/MusicDifficultyChart.jsonl": {
-      "bytes": 147020,
-      "sha256": "72d788d5b5307450a3459bf4f40a2fd3623249628ed62574009688963d8692a9"
+      "bytes": 195919,
+      "sha256": "dae05adbf756484740760503938db59580a0789e61b61e0256d0a8f2b8e9fc65"
     },
     "master/data/MusicDifficultyConfiguration.jsonl": {
       "bytes": 252,
@@ -1192,16 +1216,16 @@
       "sha256": "3702a5b5232113b015624a2ed747ce77dd9652ef5aeb5cc75c6cf7fcdadc54ec"
     },
     "master/data/MusicMv.jsonl": {
-      "bytes": 105208,
-      "sha256": "d8e78dd97afeb9d18fe81270b73b0fbe3ca01ae1ac2549fd7a4030fd403f0629"
+      "bytes": 111188,
+      "sha256": "25af8f2d618294a94b061b195cb2d69c3ceb5fd8fdde79e8294e42b7e7f8675d"
     },
     "master/data/MusicMvCategory.jsonl": {
       "bytes": 687,
       "sha256": "b88722454d25a99bede96a351a74bcc26c1dc4d25619f3e9ce75ac39c4279106"
     },
     "master/data/MusicStartupNotification.jsonl": {
-      "bytes": 18218,
-      "sha256": "e5b897e79348b138e8b86b15a3f16d6fad626855338a091eee429d7810b45734"
+      "bytes": 20330,
+      "sha256": "3f8db1b010be65576958144c6618308c738297c52991733c5673fb6bb01e7eac"
     },
     "master/data/OctoSetting.jsonl": {
       "bytes": 190,
@@ -1220,16 +1244,16 @@
       "sha256": "f44d632c1df011ad6213285b72664152fb18eb383826de18fec39fccc672608a"
     },
     "master/data/ParkEmotion.jsonl": {
-      "bytes": 360612,
-      "sha256": "c42e89e6f50c8e99779d2e01454c56773a18a711bf477d8c2682585957c47d68"
+      "bytes": 392688,
+      "sha256": "2a03e260548ac610ab7e770d15b11155da334e9b67b58488a4b36e0c6a6baa3d"
     },
     "master/data/ParkFishingBait.jsonl": {
-      "bytes": 2923,
-      "sha256": "3ca61a9670b0f178d03cd55a90679b1b1c5251eb1caf9c297c9e375c766d6e68"
+      "bytes": 4014,
+      "sha256": "2f223fe0889e94ec60c82692de49098691a7f8e152bb689fb95575613c9ed837"
     },
     "master/data/ParkFishingFish.jsonl": {
-      "bytes": 89689,
-      "sha256": "6466322f2b7518093d152798f98a40428115034ca392f3f70f35e36f5d659108"
+      "bytes": 112616,
+      "sha256": "af2b975c4050306f0f3b347f633c47041fe74f54994733ba3e8df1021b7b35bc"
     },
     "master/data/ParkFishingFishBook.jsonl": {
       "bytes": 312,
@@ -1240,8 +1264,8 @@
       "sha256": "8139e511b4b2dba36f3de4fc68b668e4665a6b194bcdd6cd6f40837d12ccc3f9"
     },
     "master/data/ParkFishingFishLottery.jsonl": {
-      "bytes": 1317130,
-      "sha256": "bfbe64f94f3abd397cd1eef2314c1c32ba58c400d15e21cdbdc51c5c6157b49c"
+      "bytes": 2005743,
+      "sha256": "33f2d32ba376a90cbc11b076a61a0e9b8c60979a8fbdc5e53411cc74a958adbe"
     },
     "master/data/ParkFishingFishSpecies.jsonl": {
       "bytes": 580,
@@ -1264,8 +1288,8 @@
       "sha256": "a0a098f30e04a9ae547b636bf0f577c677403e4fadd9befd10f7e4b200b59fd9"
     },
     "master/data/ParkFishingTotalCaughtReward.jsonl": {
-      "bytes": 2398,
-      "sha256": "a1b61349e0d98389c7d0c91a6ef10c8d8794187deff35d34bebaa8e3c480d65b"
+      "bytes": 3119,
+      "sha256": "d64c7ace8c171a5eff851d763de38a05bcd4d49820ab67811eea973ed12dd2d6"
     },
     "master/data/ParkFixedSymbol.jsonl": {
       "bytes": 17991,
@@ -1288,16 +1312,16 @@
       "sha256": "5adec7d2d0ec9973d7acc0f2bdcc6ac0a3a3d91f0c649aabc9487453b35df13b"
     },
     "master/data/ParkNotice.jsonl": {
-      "bytes": 2686,
-      "sha256": "a972dbd843bdf5f2a363e1e60e69da6e587110b4d9c71b02e02ed57c754fce73"
+      "bytes": 3044,
+      "sha256": "2c9c8686e3bf9aa839956ac097ec0e7ef514ae94a5ffe5d71363ead42fba892f"
     },
     "master/data/ParkNpc.jsonl": {
-      "bytes": 3342516,
-      "sha256": "64e29380ce185ae0b463ad15490ceb707c3caf6ff3d2f9ec468cff1cc1ad52e3"
+      "bytes": 3343816,
+      "sha256": "b7729c0d6958925e49741b1d9abb7a41656831582991b869cdf16bbe41d9c307"
     },
     "master/data/ParkNpcGroup.jsonl": {
-      "bytes": 5070613,
-      "sha256": "ed00798058faa653619903054027cb80cb9bc988dafb618ab5c71c632c4dec99"
+      "bytes": 5072069,
+      "sha256": "97729d8e9a8ff024f6dc68ed4e25e615ea81046ef2a6d7254e34fc1d8ad3176d"
     },
     "master/data/ParkNpcQuality.jsonl": {
       "bytes": 1954,
@@ -1308,8 +1332,8 @@
       "sha256": "1a3adbe96c886f58e6c91cf862c3ae7868972e843b5e2e30b5099a948d4c4793"
     },
     "master/data/ParkPermanenceAction.jsonl": {
-      "bytes": 41066,
-      "sha256": "7ea38760f7d80e26a0ec16dba3e8ef01b9fcc8f9bea7152d916e01d749797282"
+      "bytes": 46967,
+      "sha256": "35232b75a98406308ae36996cd0f00506584be4c492514076bd03e02bfe9e8c2"
     },
     "master/data/ParkPosition.jsonl": {
       "bytes": 199606,
@@ -1332,8 +1356,8 @@
       "sha256": "c379af2edc0ffb570a1b47ab43ab85613ca0057be12f53ef5b7d3d8aebb47824"
     },
     "master/data/ParkQuest.jsonl": {
-      "bytes": 98237,
-      "sha256": "7d67d3d6c540b3f096bc2640048ebff2d5fd1cae97cfdd46ab0df2e293493ccf"
+      "bytes": 108919,
+      "sha256": "2fb212f7a7394790ee7bc9179963875e7d982eee6ad24eddcf0352fb02e2b54a"
     },
     "master/data/ParkQuestChapter.jsonl": {
       "bytes": 11319,
@@ -1371,29 +1395,33 @@
       "bytes": 92856,
       "sha256": "ba94e64ee90dd91bb7aa18a170b5220b79a7f8ab88ca1d8e9d0fdb3bcc7722e8"
     },
+    "master/data/ParkQuestShogi.jsonl": {
+      "bytes": 134,
+      "sha256": "98875e44d1e84a1b7bd1768efb7d17b9da3dcee4fc8f3485e6cffc3772b41ee4"
+    },
     "master/data/ParkQuestSplashBall.jsonl": {
       "bytes": 270,
       "sha256": "fe0ebced52faf60b4b794802fff39721230b0102ee83767a60d719f3d5b0ab8b"
     },
     "master/data/ParkQuestStep.jsonl": {
-      "bytes": 316112,
-      "sha256": "3e06892fdd67d7eaee6c575cca2ed77cf1961994b523efe895b7f3124799ff96"
+      "bytes": 317722,
+      "sha256": "094fcf941bd8a8d4fa861c82db1ac159450f905560ef539ec0f5a8ac6892a145"
     },
     "master/data/ParkQuestStepAction.jsonl": {
-      "bytes": 362279,
-      "sha256": "783638203daf81ccec45bb7ac5437bafe3293075982ab6b597d2a65638edd419"
+      "bytes": 363917,
+      "sha256": "0a9849900964302403e0691dedd622aa433998a3867ac595041018560034f4cf"
     },
     "master/data/ParkQuestStepGroup.jsonl": {
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     "master/data/ParkRandomSymbol.jsonl": {
-      "bytes": 68091,
-      "sha256": "d57a470e9e79daa95b03c989409d474246b14c41d751688f1c01dc565ff558af"
+      "bytes": 66749,
+      "sha256": "a2dc89a14f558fab29d79f01f37e1a75e1ddbb17f2a6ca17e7b65907acf4dfeb"
     },
     "master/data/ParkTalk.jsonl": {
-      "bytes": 2322539,
-      "sha256": "7fdffcd1c322badad52b0991b04ba8067219d9f75d6f53dd36b657cc30dbb1f6"
+      "bytes": 2326490,
+      "sha256": "5c2e18e965457a44d15ee98a1996b1e7efca5941a7535c918186f79f0b6b6455"
     },
     "master/data/ParkTalkFree.jsonl": {
       "bytes": 4217804,
@@ -1404,8 +1432,8 @@
       "sha256": "fa6c681f7eb2e045d5725e3cc46fad76e612740f9a5a1513e4e0fbdb8c911132"
     },
     "master/data/ParkTargetMapping.jsonl": {
-      "bytes": 4015358,
-      "sha256": "6ca445862ffbd7877bf38f20c757c4184ada04bcff05f4e060b3f7a5aba59e7c"
+      "bytes": 4016440,
+      "sha256": "001505ab403d74f35f6e08ded21b12e34d4d60a02d577d330054af5da157069b"
     },
     "master/data/ParkTimePeriod.jsonl": {
       "bytes": 266,
@@ -1424,20 +1452,20 @@
       "sha256": "8209de6481a7796d7acde7d0167821913890abc3dd54f13eff79191db68cbdbd"
     },
     "master/data/Poster.jsonl": {
-      "bytes": 9970,
-      "sha256": "67d8fa728d885ec042e5ee9f79654f073bc38a801a64202a91b02639943c7dfc"
+      "bytes": 10418,
+      "sha256": "e6b49175b977d276c33f461ac60792e68980f04f2f25dfe784170b653a613a81"
     },
     "master/data/PosterCollectEffect.jsonl": {
-      "bytes": 3828,
-      "sha256": "fa1e0f0d4e599e3c0ae34e512925ee2ce9f177e7015ce54d0cf927fb34632410"
+      "bytes": 13311,
+      "sha256": "cc8edac81d48dde9f5485ac899cb5deb3fa67bbbaa91df88473f487c1e83d00b"
     },
     "master/data/PreferenceCapacityLimit.jsonl": {
       "bytes": 701,
       "sha256": "7f07df9dc7126240a457602b4e39d9e81077d80d447441a1efdf0c99ffa73a75"
     },
     "master/data/ResourceObtainmentRoute.jsonl": {
-      "bytes": 55402,
-      "sha256": "3d7fa33bafd8e32db9f1ccbfb17bbd0d761d69dee1d60f8ab7aa3d4d41ca3e16"
+      "bytes": 57246,
+      "sha256": "cd6cfd20740ebf3e52a3cfd8a1e91428a1d91a3c064a44b17dd891682cca03d8"
     },
     "master/data/ResourceTypeDetail.jsonl": {
       "bytes": 8695,
@@ -1448,36 +1476,68 @@
       "sha256": "4e896cae3e197a4eafa0601a47271f214d813803856dec2e862514fa347cde08"
     },
     "master/data/SdCostume.jsonl": {
-      "bytes": 106942,
-      "sha256": "603f500eca22fe433365c4e165f7474b554007259be294dffc3d338a74c6f2c4"
+      "bytes": 117859,
+      "sha256": "ae0ed1291618f9e58377eeae08d3bf613d9cfd6368aedf99ed9459cc8570223b"
     },
     "master/data/SdCostumeHairAccessory.jsonl": {
-      "bytes": 133326,
-      "sha256": "c3d48ed10baa420b0e64b34e2399ab1814b4dc497c4df3cffae0591c4549e62b"
+      "bytes": 164646,
+      "sha256": "46109f87c992532c1c08f9133ac2b3e8adac3bd0b04a3dd7d8015d6f86e701e2"
     },
     "master/data/SemiResourceTypeDetail.jsonl": {
       "bytes": 956,
       "sha256": "6375dedac6e528e65db397e53e48a1d8228524d78d7931b67e6d86954f7c6157"
     },
     "master/data/Setting.jsonl": {
-      "bytes": 6612,
-      "sha256": "958a23d7eaa62364e75fcad087dba1c812b9bcf82b7ae00d44a8d015f6ea6557"
+      "bytes": 6996,
+      "sha256": "183fdddc7c770371c73a3ac474f32d5c952ca3ecc1d1ed716aacd0d77cc2b811"
+    },
+    "master/data/Shogi.jsonl": {
+      "bytes": 561008,
+      "sha256": "108d39f9577c0e447139b617b5c2f9199fc5a952918086ccf0683ef8b04f65ae"
+    },
+    "master/data/ShogiCharacterPersonality.jsonl": {
+      "bytes": 11967,
+      "sha256": "a8f9f9a4c3c330265af7976abdee885aa4fc53fd078316e83dc376e860f69882"
+    },
+    "master/data/ShogiCharacterPersonalityParameter.jsonl": {
+      "bytes": 7886,
+      "sha256": "64834c56b4d8f887cf03e9c4a69a12c96ef1d5fff3aaefc5297c9aa14925e1f4"
+    },
+    "master/data/ShogiCharacterVoice.jsonl": {
+      "bytes": 152928,
+      "sha256": "10afa52f0e173b54bfdf2d2d7cdf4ee9223df084aad457a1ec96621eff615b11"
+    },
+    "master/data/ShogiMultiMatchingRule.jsonl": {
+      "bytes": 396,
+      "sha256": "58955c26bba7aa108b3e87d01680105ba77cc4550a4449df682367a0ea68507e"
+    },
+    "master/data/ShogiNpcLevel.jsonl": {
+      "bytes": 2181,
+      "sha256": "ec7bd493edf265703cd0d7e11010710ebdb9f956708db610f09f05aa6105ef39"
+    },
+    "master/data/ShogiPiecePosition.jsonl": {
+      "bytes": 126048,
+      "sha256": "b3a304617c9a5874990555374f0eb39a0ae3aab052c58726efee9469738130a6"
+    },
+    "master/data/ShogiSetting.jsonl": {
+      "bytes": 520,
+      "sha256": "1302468713de99ebe58ea3015dcaa17ba7fb38f0d61a3e24b7044ab30117a641"
     },
     "master/data/ShopChargeItemProduct.jsonl": {
-      "bytes": 56362,
-      "sha256": "92f679bd54ed5be62e53d9f9a316359816dc228548c9d5713ccc4fff4c553a12"
+      "bytes": 57356,
+      "sha256": "dbf441bbd0baff8d1384317adbdbca13542ed99e5ea658be839cdaca195e53f2"
     },
     "master/data/SkillTreeConnectEffect.jsonl": {
-      "bytes": 22189,
-      "sha256": "786468ecd61ac0dfbb3b02347f97a41ea62cb2b08dab40e47a06627437272798"
+      "bytes": 25576,
+      "sha256": "a5cb8dafddd5d06aece91cf0d33859af7915bf610b474b6cc88f69dc90c71754"
     },
     "master/data/SkillTreeConnectEffectExtent.jsonl": {
-      "bytes": 16408,
-      "sha256": "7c60dce4fc180c87a496668141e4adb29ce3c146e64a13a54764abac67e67105"
+      "bytes": 19824,
+      "sha256": "9f2edd3d38808838ae5bb587e42ce4c1fb0b404936d780aa870509a1fffbb17f"
     },
     "master/data/SkillTreeEffect.jsonl": {
-      "bytes": 80209,
-      "sha256": "a6a779ab1b4db9e8738dcc16eefa64943c26bae60175ca9afd7781eedecba844"
+      "bytes": 81680,
+      "sha256": "e3d21c7a81b68d360ff5abc8b856ec4f1103e75e632c949e0e996a4577a0f7d2"
     },
     "master/data/SkillTreeEffectPassiveTrigger.jsonl": {
       "bytes": 28640,
@@ -1492,16 +1552,16 @@
       "sha256": "069372cf34e88d30f473dd5e32f7ca1f0e4a5f136d317696e7588f942137814d"
     },
     "master/data/SkillTreeNode.jsonl": {
-      "bytes": 155999,
-      "sha256": "ef060e335c66414f26b3ba04f5568bf0f52811197efbb6224b3c7c169320ee0c"
+      "bytes": 156949,
+      "sha256": "0648ccb4fa3262d9a3873b825c90b2d35427f4c1fc09892eec10d27e81b4a400"
     },
     "master/data/SkillTreeNodeAutoSelection.jsonl": {
       "bytes": 1682,
       "sha256": "5dc7f82f2507032eaec66266e52555fbdd3d443ed68d71d01291980af36b674e"
     },
     "master/data/SkillTreeNodePosition.jsonl": {
-      "bytes": 96670,
-      "sha256": "e40442f36e2ce5028eba43885f5138dbd324f9bda20212b40dd9d886fbba277f"
+      "bytes": 97910,
+      "sha256": "95addac11a56a2efc0e6904aa0d1bd9502860537ed66c00aaf1a43470b6990ba"
     },
     "master/data/SkillTreePoint.jsonl": {
       "bytes": 8100,
@@ -1536,40 +1596,44 @@
       "sha256": "22c76e23c61b2413354888fa31ea94a80fe64d22c1b7063c5a1aadc829718410"
     },
     "master/data/Stamp.jsonl": {
-      "bytes": 68659,
-      "sha256": "7d18f8a1e182deb55bdf1e74afa85599846f2ddcd62e3eb12d71856d3cce0c74"
+      "bytes": 79462,
+      "sha256": "f6a73a490bc44af47603850635d1af81bdc77461a0b76bc09456f2ab4cf2ea32"
+    },
+    "master/data/StartupNotification.jsonl": {
+      "bytes": 13494,
+      "sha256": "4b661c9b46064a53132acf1bce9fb45bbf1643a48ff445d3e98d382fbf0bd307"
     },
     "master/data/Story.jsonl": {
-      "bytes": 38137,
-      "sha256": "3ea6ad53af07c713acf030a6c8711a0f0cbf5f9293c3492bd402c2353ca02f81"
+      "bytes": 39358,
+      "sha256": "8c1efcb50ffb6ac0a87b76ce5101d4a12ad937dae767799a36a18a9eff14805d"
     },
     "master/data/SystemSound.jsonl": {
-      "bytes": 40123,
-      "sha256": "3407d0f438da56c700d22d98431d1e1ea6a2ad444b173ce0bb97bdf5eb044adc"
+      "bytes": 43122,
+      "sha256": "9ab5309fc034bb3addd4ac36b4711956028c393bb843d5f51dd0ee32520dd6ec"
     },
     "master/data/SystemVoice.jsonl": {
-      "bytes": 1582524,
-      "sha256": "29e76f549a55dbf40fc6ebcdac1f711ca802da6f1e52f69fccb407ef7c110c44"
+      "bytes": 2123172,
+      "sha256": "120dd794a1c131757bd5ad3688a464632be947ba862c40b75f7394bd77195e73"
     },
     "master/data/Tips.jsonl": {
-      "bytes": 33818,
-      "sha256": "fc7dd6458b0a0a31674f374ecce220c9419b00f983a990263a32e5e46ff06183"
+      "bytes": 37012,
+      "sha256": "2a6dccc800e5ed7d70dbb74bfb157af9305001636ec1b3c8dd05c19bfb80ef3b"
     },
     "master/data/TipsDetail.jsonl": {
-      "bytes": 83950,
-      "sha256": "0a9a3d9022f410490b3b354afeac1c7e43aff598af0aced15e54f60fd36de418"
+      "bytes": 94347,
+      "sha256": "8c13ddf48f814da445c41a7b12d14fd15d1331683c6be6791cc8fd854ebd1b2f"
     },
     "master/data/Tutorial.jsonl": {
-      "bytes": 11448,
-      "sha256": "4da704f77156d022a0bf854d62f9824ffe51954baaff0c38a14de729796e74b1"
+      "bytes": 12260,
+      "sha256": "18b7ad33215ad763306ac498d145c071c9e3c31fe4af82eea007ea52fe1469a6"
     },
     "master/data/Wallpaper.jsonl": {
       "bytes": 2500,
       "sha256": "e5da1a228c1597d1f470a8a17f85a11e619c68ca24a8b34dea09b8de5a4bbdd6"
     },
     "master/data/Work.jsonl": {
-      "bytes": 1789815,
-      "sha256": "1626c9920cabbe438103bded0928726cae8d0eacef469f10a023830b60eb3a3a"
+      "bytes": 1987665,
+      "sha256": "99a7ce215a70e955552ff85779a0dd916da5961336c186bd7701a227aa4dd1d0"
     },
     "master/data/WorkDisplay.jsonl": {
       "bytes": 468,
@@ -1589,11 +1653,11 @@
     }
   },
   "generatedBy": "dreamverse-master-updater",
-  "masterVersion": "1e7e0e9790e0d2e27712c5eb3f71470230fa977f9b75d7c8fa7b2a7dad3c292d",
+  "masterVersion": "92db6503322b911e6941052ec66d4a10bcc753f3cdb11889c7c7efc90989c78c",
   "notices": {
     "notices/notices_en.json": {
-      "bytes": 18798,
-      "sha256": "bd8e326afabc06772d7ec4b63827e67859124d82b584532b0f55ced873b1f422"
+      "bytes": 19229,
+      "sha256": "19c0776a5de9007c2979ad678fb4a4681b1000c8c2a78b0f2b09e1daf22964aa"
     }
   },
   "region": "en",

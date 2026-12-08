@@ -31,8 +31,6 @@
 {"type":102,"severity_type":1,"parameter_type":1021,"data":{"type":"MultiLiveContinuousAllPerfect","severityType":"Yellow","parameterType":"MultiLiveContinuousAllPerfectMusicDifficultyLevel","threshold":28}}
 {"type":1,"severity_type":1,"parameter_type":3,"data":{"type":"SingleLiveFinishBeforeMusicTimeLength","severityType":"Yellow","parameterType":"SingleLiveFinishBeforeMusicTimeLengthDetectRetentionHour","threshold":1}}
 {"type":1200,"severity_type":1,"parameter_type":102000,"data":{"type":"CircuitPerAreaPass","severityType":"Yellow","parameterType":"CircuitPerAreaPassTimeMilliseconds","threshold":4000}}
-{"type":101,"severity_type":2,"parameter_type":1011,"data":{"type":"MultiLiveScoreTampering","severityType":"Red","parameterType":"MultiLiveScoreTamperingLiveDeckEvaluationValueCoefficientPermilMultiply","threshold":10000}}
-{"type":101,"severity_type":2,"parameter_type":1010,"data":{"type":"MultiLiveScoreTampering","severityType":"Red","parameterType":"MultiLiveScoreTamperingScore","threshold":2000000}}
 {"type":101,"severity_type":1,"parameter_type":1011,"data":{"type":"MultiLiveScoreTampering","severityType":"Yellow","parameterType":"MultiLiveScoreTamperingLiveDeckEvaluationValueCoefficientPermilMultiply","threshold":5000}}
 {"type":101,"severity_type":1,"parameter_type":1010,"data":{"type":"MultiLiveScoreTampering","severityType":"Yellow","parameterType":"MultiLiveScoreTamperingScore","threshold":1000000}}
 {"type":1400,"severity_type":2,"parameter_type":104000,"data":{"type":"ComboCardGameMismatch","severityType":"Red","parameterType":"ComboCardGameMismatchCount","threshold":10}}
@@ -75,3 +73,6 @@
 {"type":1600,"severity_type":1,"parameter_type":106002,"data":{"type":"SplashBallMismatch","severityType":"Yellow","parameterType":"SplashBallMismatchMoveSpeedMaxPermil","threshold":50000}}
 {"type":1600,"severity_type":1,"parameter_type":106001,"data":{"type":"SplashBallMismatch","severityType":"Yellow","parameterType":"SplashBallMismatchPositionCount","threshold":5}}
 {"type":1600,"severity_type":1,"parameter_type":106000,"data":{"type":"SplashBallMismatch","severityType":"Yellow","parameterType":"SplashBallMismatchPositionDistancePermil","threshold":25000}}
+{"type":1700,"severity_type":1,"parameter_type":107000,"data":{"type":1700,"severityType":"Yellow","parameterType":107000,"threshold":10000}}
+{"type":101,"severity_type":2,"parameter_type":1011,"data":{"type":"MultiLiveScoreTampering","severityType":"Red","parameterType":"MultiLiveScoreTamperingLiveDeckEvaluationValueCoefficientPermilMultiply","threshold":10000}}
+{"type":101,"severity_type":2,"parameter_type":1010,"data":{"type":"MultiLiveScoreTampering","severityType":"Red","parameterType":"MultiLiveScoreTamperingScore","threshold":10000000}}
