@@ -1,0 +1,96 @@
+{
+  "currentVersion": "f3183ebf3941",
+  "files": {
+    "added": [],
+    "changed": [
+      {
+        "added": [
+          {
+            "data": {
+              "arrangerLangId": "la-music_arranger-m0530",
+              "arrangerRubyLangId": "la-music_arranger_ruby-m0530",
+              "assetId": "m0530",
+              "categoryType": "Original",
+              "characterGroupDisplayNameLangId": "la-singer_name-m0530",
+              "characterGroupDisplayNameRubyLangId": "la-singer_name_ruby-m0530",
+              "characterIds": [
+                "chr-00037"
+              ],
+              "chorusEndMillisecond": 72450,
+              "chorusStartMillisecond": 45498,
+              "composerLangId": "la-music_composer-m0530",
+              "composerRubyLangId": "la-music_composer_ruby-m0530",
+              "id": "m0530",
+              "isHighestScoreRatingTarget": true,
+              "jacketAssetId": "m0530",
+              "liveComboGroupId": "live_combo-1",
+              "liveScoreCoefficientPermil": 5,
+              "lyricistLangId": "la-music_lyricist-m0530",
+              "lyricistRubyLangId": "la-music_lyricist_ruby-m0530",
+              "multiLiveScoreEvaluationRankGroupId": "live_score_rank-m001",
+              "musicSingerType": "Solo",
+              "mvThumbnailAssetId": "m0530-mv-01",
+              "mvUrl": "https://www.youtube.com/watch?v=kvmDTbmal64",
+              "order": 20310530,
+              "playingSeconds": 143,
+              "releaseType": "Preset",
+              "singleLiveScoreEvaluationRankGroupId": "live_score_rank-s001",
+              "startTime": 1796526000000,
+              "titleLangId": "la-music_title-m0530",
+              "titleRubyLangId": "la-music_title_ruby-m0530"
+            },
+            "id": "m0530"
+          }
+        ],
+        "path": "master/data/Music.jsonl",
+        "removed": [
+          {
+            "data": {
+              "arrangerLangId": "la-music_arranger-m0530",
+              "arrangerRubyLangId": "la-music_arranger_ruby-m0530",
+              "assetId": "m0530",
+              "categoryType": "Original",
+              "characterGroupDisplayNameLangId": "la-singer_name-m0530",
+              "characterGroupDisplayNameRubyLangId": "la-singer_name_ruby-m0530",
+              "characterIds": [
+                "chr-00037"
+              ],
+              "chorusEndMillisecond": 67295,
+              "chorusStartMillisecond": 40343,
+              "composerLangId": "la-music_composer-m0530",
+              "composerRubyLangId": "la-music_composer_ruby-m0530",
+              "id": "m0530",
+              "isHighestScoreRatingTarget": true,
+              "jacketAssetId": "m0530",
+              "liveComboGroupId": "live_combo-1",
+              "liveScoreCoefficientPermil": 5,
+              "lyricistLangId": "la-music_lyricist-m0530",
+              "lyricistRubyLangId": "la-music_lyricist_ruby-m0530",
+              "multiLiveScoreEvaluationRankGroupId": "live_score_rank-m001",
+              "musicSingerType": "Solo",
+              "mvThumbnailAssetId": "m0530-mv-01",
+              "mvUrl": "https://www.youtube.com/watch?v=kvmDTbmal64",
+              "order": 20310530,
+              "playingSeconds": 143,
+              "releaseType": "Preset",
+              "singleLiveScoreEvaluationRankGroupId": "live_score_rank-s001",
+              "startTime": 1796526000000,
+              "titleLangId": "la-music_title-m0530",
+              "titleRubyLangId": "la-music_title_ruby-m0530"
+            },
+            "id": "m0530"
+          }
+        ]
+      },
+      {
+        "path": "master/export-manifest.json"
+      },
+      {
+        "path": "master/manifest.redacted.json"
+      }
+    ],
+    "removed": []
+  },
+  "previousVersion": "92db6503322b",
+  "schemaVersion": 2
+}
