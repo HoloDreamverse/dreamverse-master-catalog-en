@@ -98,17 +98,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-marathon_event-normal-010",
-     "title": "The Point Rally Event \"Joyful Twinkle Night\" is now underway!",
-     "type": 2,
-     "type_name": "event",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/ed4efe75d79760a0e45ecef5e7490887463c4b7cc6cf5be700ce5a2b113d012f/index.html",
-     "banner_asset_id": "img_banner_full_marathon_event-normal-010",
-     "start_time": 1795662000000,
-     "start_time_utc": "2026-11-26T03:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-mission-shogi_celebration-261125",
      "title": "Puka Puka Fight Grand Opening Celebration Missions now underway!",
      "type": 4,
