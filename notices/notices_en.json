@@ -10,6 +10,17 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-birthday-chr-00010-261213",
+     "title": "Happy Birthday! Nakiri Ayame",
+     "type": 6,
+     "type_name": "campaign",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/8695efd02d2b4a9714a51d668d656954a21d92ee9c296d5793473a38a524d3af/index.html",
+     "banner_asset_id": "img_banner_full_birthday-chr-00010-261213",
+     "start_time": 1797087600000,
+     "start_time_utc": "2026-12-12T15:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-birthday-chr-03009-261212",
      "title": "Happy Birthday! Kobo Kanaeru",
      "type": 6,
@@ -326,17 +337,6 @@
      "banner_asset_id": "img_banner_full_hololive-pass-release",
      "start_time": 1784772000000,
      "start_time_utc": "2026-07-23T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-gacha-common-001",
-     "title": "holodori Gacha now live!",
-     "type": 1,
-     "type_name": "gacha",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/7e52a969977800840c67cbb758bdac9b6cbc866afb1880bf2b08cf5e4b489a80/index.html",
-     "banner_asset_id": "img_banner_full_gacha-common-001",
-     "start_time": 1784685600000,
-     "start_time_utc": "2026-07-22T02:00:00Z",
      "external_url": ""
     }
    ]
