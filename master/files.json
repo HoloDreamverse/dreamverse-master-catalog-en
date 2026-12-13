@@ -1656,8 +1656,8 @@
   "masterVersion": "f3183ebf39419e79f16f3aed9b85300922023160b207dc90f12c39e8a4314f99",
   "notices": {
     "notices/notices_en.json": {
-      "bytes": 19220,
-      "sha256": "af2373e581859665590d2885e053f906ecba6881004fa597b984bc39b8065702"
+      "bytes": 19195,
+      "sha256": "3de0cb4c5a66914b1e49f54d158bcafa79a7e7a42d3c918651c9d39e1c09011c"
     }
   },
   "region": "en",
