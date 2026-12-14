@@ -10,17 +10,6 @@
    "display_type_name": "normal",
    "notices": [
     {
-     "id": "notice-news-birthday-chr-00010-261213",
-     "title": "Happy Birthday! Nakiri Ayame",
-     "type": 6,
-     "type_name": "campaign",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/8695efd02d2b4a9714a51d668d656954a21d92ee9c296d5793473a38a524d3af/index.html",
-     "banner_asset_id": "img_banner_full_birthday-chr-00010-261213",
-     "start_time": 1797087600000,
-     "start_time_utc": "2026-12-12T15:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-gacha-pickup-261206",
      "title": "\"Wrapped Up Just For You♡ Gacha\" is now live!",
      "type": 1,
