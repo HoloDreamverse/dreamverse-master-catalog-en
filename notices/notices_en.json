@@ -43,17 +43,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-news-music-release-261201",
-     "title": "Song added: HEADSHOT",
-     "type": 5,
-     "type_name": "music_update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/1848cc27865ecc240dabf6e67b944bea74237319f2bc21e4068eafc4da2b8710/index.html",
-     "banner_asset_id": "img_banner_full_music-release-m0726",
-     "start_time": 1796126400000,
-     "start_time_utc": "2026-12-01T12:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-minigame-shogi-261125",
      "title": "The new Minigame \"Puka Puka Fight\" begins!",
      "type": 3,
