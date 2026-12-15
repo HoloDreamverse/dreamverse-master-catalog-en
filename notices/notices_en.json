@@ -10,6 +10,28 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-gacha-pickup-261216-pre",
+     "title": "[Notice] Announcing the \"Radiant Illuminated Night Gacha\"!",
+     "type": 1,
+     "type_name": "gacha",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/38b122d7cb64c6d12ed1e07eb8836ce73d25a491f6bb4892a05671f66502e669/index.html",
+     "banner_asset_id": "img_banner_full_gacha-pickup-261216",
+     "start_time": 1797328800000,
+     "start_time_utc": "2026-12-15T10:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-marathon_event-relay-005-pre",
+     "title": "[Notice] Announcing Spotlight Event \"Frosty Breaths, Winter Dreams\".",
+     "type": 2,
+     "type_name": "event",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/37a228a1c4a66c71f743d8d6e78f4f0b0d7a5acac73f79544eecf671f7f5aa86/index.html",
+     "banner_asset_id": "img_banner_full_marathon_event-relay-005",
+     "start_time": 1797328800000,
+     "start_time_utc": "2026-12-15T10:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-gacha-pickup-261206",
      "title": "\"Wrapped Up Just For You♡ Gacha\" is now live!",
      "type": 1,
