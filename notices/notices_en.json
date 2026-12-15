@@ -54,17 +54,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-news-mission-training_support-261205",
-     "title": "Training Support Missions now live!",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/ea5e47878d68eb39ac0b3db093aa8883171f7934b7494040685fca7bdb08b2f2/index.html",
-     "banner_asset_id": "img_banner_full_event-mission-training-support-261205",
-     "start_time": 1796436000000,
-     "start_time_utc": "2026-12-05T02:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-minigame-shogi-261125",
      "title": "The new Minigame \"Puka Puka Fight\" begins!",
      "type": 3,
@@ -106,17 +95,6 @@
      "banner_asset_id": "img_banner_full_shop-membership-261201",
      "start_time": 1796068800000,
      "start_time_utc": "2026-11-30T20:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-mission-shogi_celebration-261125",
-     "title": "Puka Puka Fight Grand Opening Celebration Missions now underway!",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/e07d2a55a9424d76b74270306858a063439500dcaa3d887b4f048bd786a2b2d7/index.html",
-     "banner_asset_id": "img_banner_full_event-mission-shogi-celebration-261125",
-     "start_time": 1795572000000,
-     "start_time_utc": "2026-11-25T02:00:00Z",
      "external_url": ""
     },
     {
