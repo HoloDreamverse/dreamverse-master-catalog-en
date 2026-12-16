@@ -29,6 +29,10 @@
       "bytes": 13973050,
       "sha256": "c6cf136bddf0a7d9320294d1354ee2b9a81b676a54f3797321cf350c11e96d11"
     },
+    "catalog/catalog_en_rev128.redacted.json": {
+      "bytes": 13982314,
+      "sha256": "498087cc5c3e472e79619b124e52fcbfee9cf561471f2d52b54374549c695baa"
+    },
     "catalog/catalog_en_rev69.redacted.json": {
       "bytes": 11027436,
       "sha256": "d0bfa7a33993912f9555484b5391ccb9a7bdf93eec36b336078fa75726302c71"
@@ -520,8 +524,8 @@
       "sha256": "2b013a86637386df602599fa543eaccced199d678f5ca8f615966cdab55a66ad"
     },
     "master/data/LangCharacterVoice_Eng.jsonl": {
-      "bytes": 4823004,
-      "sha256": "719d9b927c5ae842a5269c98958d02d9cfc966ab3891a09c5dbb0c2f97d5d46a"
+      "bytes": 4822995,
+      "sha256": "c08bb1f39327d64cd099ac8187140d1c37fe04a13d3413134f1cdebdf53f1e88"
     },
     "master/data/LangCharacter_Eng.jsonl": {
       "bytes": 56803,
@@ -537,7 +541,7 @@
     },
     "master/data/LangClientCommon_Eng.jsonl": {
       "bytes": 329659,
-      "sha256": "150612a2325a35205184977b5a6b995d7d6db8cae52f5b00cf2befa426e52131"
+      "sha256": "315120609a26dea4fd870dff110ebc6abf7e6459f0314e70a43d57380beeebb2"
     },
     "master/data/LangComboCardGameRoleScore_Eng.jsonl": {
       "bytes": 1187,
@@ -796,12 +800,12 @@
       "sha256": "0ae3b0e84dee112822c25ee48ea30cb36186edddb3079a601e59da1e347b8a9c"
     },
     "master/data/LangMusicMv_Eng.jsonl": {
-      "bytes": 19454,
-      "sha256": "23a370b71bbe6e6e3785c0941991497617e62eb5811dc5d3052b057bbc7ea10d"
+      "bytes": 19551,
+      "sha256": "60427ba0ada195dc1112f2c3adde88886d40f158ee7153e26a1877f41b759e9c"
     },
     "master/data/LangMusic_Eng.jsonl": {
-      "bytes": 258734,
-      "sha256": "b273a67be627aea7bd74aa97d65db1b6e5b864e2b5387efb96ab108cba71f137"
+      "bytes": 259671,
+      "sha256": "feb37bd30d50ca0aecbeed0dc83838efbff6078bfbc1f178e6e6473169b5ea56"
     },
     "master/data/LangParkAccessory_Eng.jsonl": {
       "bytes": 22714,
@@ -860,8 +864,8 @@
       "sha256": "76739876d114e4e05ad33e065024ff29a18e7b9a116cca2d20c58fcbb45e3c84"
     },
     "master/data/LangParkTalk_Eng.jsonl": {
-      "bytes": 924545,
-      "sha256": "b24029e0e2052c2f9828850d6465e8af296e3ce7f1a9cd8edf526c9111c9c3b1"
+      "bytes": 924546,
+      "sha256": "820fccab4e203498d308b42ffae3857c45a1e8ffcaf2c65cd458f6cbc8550a4d"
     },
     "master/data/LangParkTargetMapping_Eng.jsonl": {
       "bytes": 5292,
@@ -944,8 +948,8 @@
       "sha256": "ada54f3fe93b6075bf5dc4c63ab605ad76c6a9d58ec760b974a6aca1b4f20763"
     },
     "master/data/LangTipsDetail_Eng.jsonl": {
-      "bytes": 115493,
-      "sha256": "e3814ba3ac1722d628d49f187e4c850271991ddd17cc9f45e82ab1a5158dec08"
+      "bytes": 115538,
+      "sha256": "60da3d90139e48dcacc18300c2af704cd3ee0e5c362c8533d7850fff2cc02a07"
     },
     "master/data/LangTips_Eng.jsonl": {
       "bytes": 23926,
@@ -1196,20 +1200,20 @@
       "sha256": "e15d87bf053708c4cd1e4ba9b703eff0cb1fa6ffa465331c806dc6ae6f399aa3"
     },
     "master/data/Music.jsonl": {
-      "bytes": 286703,
-      "sha256": "1628be6167b9218cf201c304e846c0df4cde7d33d66cac054cbe9b8b9c0fadff"
+      "bytes": 287919,
+      "sha256": "8d669f9f4e39a97fdd0df31c2204ef32d55d9f2a803bd3711c02382a169410f4"
     },
     "master/data/MusicCreativeChartTag.jsonl": {
       "bytes": 1080,
       "sha256": "cc4eab5f48b1a21925d997ceef1893bb1fa56b16d746ccbc5c504e6188d6464a"
     },
     "master/data/MusicDifficulty.jsonl": {
-      "bytes": 151686,
-      "sha256": "2b620efcbedb9c15abd9f4ebe4b427ae8cf53562cfe84c12fb04a818a8e362c9"
+      "bytes": 152281,
+      "sha256": "26b9885a330017191bf8b160702d133db12958edccf196b2555a15c69e8425a3"
     },
     "master/data/MusicDifficultyChart.jsonl": {
-      "bytes": 199038,
-      "sha256": "9c66222e50e587a1e692805d701aafb4f9bdec7b814fe0520dcaa345c6ae014c"
+      "bytes": 199819,
+      "sha256": "c72bffcefd6330601de984db97a32e689648db19e2f7bff87b94f65e25e22446"
     },
     "master/data/MusicDifficultyConfiguration.jsonl": {
       "bytes": 252,
@@ -1220,16 +1224,16 @@
       "sha256": "3702a5b5232113b015624a2ed747ce77dd9652ef5aeb5cc75c6cf7fcdadc54ec"
     },
     "master/data/MusicMv.jsonl": {
-      "bytes": 113580,
-      "sha256": "6fcbbdd2169257b97db67ebb7ea5bbed3e14da541e48052b2b9a5b5e26f0fd1c"
+      "bytes": 114178,
+      "sha256": "33885975e7eeb021d400479acdcf3001a5b2cb3bb2ef261c480982f9eb0defbe"
     },
     "master/data/MusicMvCategory.jsonl": {
       "bytes": 687,
       "sha256": "b88722454d25a99bede96a351a74bcc26c1dc4d25619f3e9ce75ac39c4279106"
     },
     "master/data/MusicStartupNotification.jsonl": {
-      "bytes": 21098,
-      "sha256": "786071187bb58db3da6d9c9bc2328fad2e60a870dbe863e78886c90ce0888bc9"
+      "bytes": 21290,
+      "sha256": "f4128f6ab0b27449c9510825a5571fbe60df89d276f2e15015eaaa9a8afaaf9f"
     },
     "master/data/OctoSetting.jsonl": {
       "bytes": 190,
@@ -1657,11 +1661,11 @@
     }
   },
   "generatedBy": "dreamverse-master-updater",
-  "masterVersion": "c5d099e9ef3e2d213b4bce52dd1f9d7deeb148055fb4ee60f1da6606687b0589",
+  "masterVersion": "8e0305397f9ad3acf888aa1507b623efd9c64204d126e9fe6e8f8f7697f6e7d1",
   "notices": {
     "notices/notices_en.json": {
-      "bytes": 17181,
-      "sha256": "5f7a9ca743b53b1c6f634dded3bab93f79dfebf33b9a1bce3705e23fcfd034cd"
+      "bytes": 18147,
+      "sha256": "4c4a0613e97d19f96297b7a435d90c333587e7588027bd947122ae5736d1a48e"
     }
   },
   "region": "en",

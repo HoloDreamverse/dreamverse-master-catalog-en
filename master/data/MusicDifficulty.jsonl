@@ -952,6 +952,10 @@
 {"music_id":"m0418","difficulty_type":4,"data":{"musicId":"m0418","difficultyType":"Expert","difficultyLevel":28,"chartAssetId":"chart_m0418_expert"}}
 {"music_id":"m0418","difficulty_type":3,"data":{"musicId":"m0418","difficultyType":"Hard","difficultyLevel":23,"chartAssetId":"chart_m0418_hard"}}
 {"music_id":"m0418","difficulty_type":2,"data":{"musicId":"m0418","difficultyType":"Normal","difficultyLevel":15,"chartAssetId":"chart_m0418_normal"}}
+{"music_id":"m0553","difficulty_type":1,"data":{"musicId":"m0553","difficultyType":"Easy","difficultyLevel":5,"chartAssetId":"chart_m0553_easy"}}
+{"music_id":"m0553","difficulty_type":4,"data":{"musicId":"m0553","difficultyType":"Expert","difficultyLevel":26,"chartAssetId":"chart_m0553_expert"}}
+{"music_id":"m0553","difficulty_type":3,"data":{"musicId":"m0553","difficultyType":"Hard","difficultyLevel":19,"chartAssetId":"chart_m0553_hard"}}
+{"music_id":"m0553","difficulty_type":2,"data":{"musicId":"m0553","difficultyType":"Normal","difficultyLevel":12,"chartAssetId":"chart_m0553_normal"}}
 {"music_id":"m0053","difficulty_type":4,"data":{"musicId":"m0053","difficultyType":"Expert","difficultyLevel":26,"chartAssetId":"chart_m0053_expert"}}
 {"music_id":"m0098","difficulty_type":2,"data":{"musicId":"m0098","difficultyType":"Normal","difficultyLevel":11,"chartAssetId":"chart_m0098_normal"}}
 {"music_id":"m0114","difficulty_type":4,"data":{"musicId":"m0114","difficultyType":"Expert","difficultyLevel":26,"chartAssetId":"chart_m0114_expert"}}

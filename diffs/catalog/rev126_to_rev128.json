@@ -1,0 +1,441 @@
+{
+  "currentVersion": "rev128",
+  "files": {
+    "added": [
+      {
+        "asset_bundles": {
+          "added": [
+            {
+              "addresses": [
+                "img_banner_full_music-release-m0553"
+              ],
+              "crc": 2306281923,
+              "dependencies": [],
+              "id": 49431,
+              "md5": "b5b01de28f2b2ac8374723467d6ec75c",
+              "name": "img_banner_full_music-release-m0553",
+              "object_name": "KzHiHJ",
+              "size": 634638
+            },
+            {
+              "addresses": [
+                "img_banner_full_music-release-m0553_lang-chs"
+              ],
+              "crc": 772093665,
+              "dependencies": [],
+              "id": 49432,
+              "md5": "0e358849b79c2f3a81665902e7b1f06c",
+              "name": "img_banner_full_music-release-m0553_lang-chs",
+              "object_name": "GSrn27",
+              "size": 636830
+            },
+            {
+              "addresses": [
+                "img_banner_full_music-release-m0553_lang-cht"
+              ],
+              "crc": 388326780,
+              "dependencies": [],
+              "id": 49433,
+              "md5": "eb55aacc81e9a87d2eda76f6f59b046f",
+              "name": "img_banner_full_music-release-m0553_lang-cht",
+              "object_name": "xT21uI",
+              "size": 637348
+            },
+            {
+              "addresses": [
+                "img_banner_full_music-release-m0553_lang-eng"
+              ],
+              "crc": 158449623,
+              "dependencies": [],
+              "id": 49434,
+              "md5": "a0697bac46a2cc69748eadbe115f4cec",
+              "name": "img_banner_full_music-release-m0553_lang-eng",
+              "object_name": "GzWruy",
+              "size": 638839
+            },
+            {
+              "addresses": [
+                "img_banner_full_music-release-m0553_lang-ind"
+              ],
+              "crc": 2112786250,
+              "dependencies": [],
+              "id": 49435,
+              "md5": "ba81dd64332afa5530e4b25df985fd4a",
+              "name": "img_banner_full_music-release-m0553_lang-ind",
+              "object_name": "xikkyV",
+              "size": 635875
+            },
+            {
+              "addresses": [
+                "img_banner_full_music-release-m0553_lang-kor"
+              ],
+              "crc": 1684188293,
+              "dependencies": [],
+              "id": 49436,
+              "md5": "e27a760b330e7b33276b86d0b4b83102",
+              "name": "img_banner_full_music-release-m0553_lang-kor",
+              "object_name": "6BckxH",
+              "size": 629850
+            },
+            {
+              "addresses": [
+                "img_music_jacket_m0553"
+              ],
+              "crc": 792903907,
+              "dependencies": [],
+              "id": 49437,
+              "md5": "642eb537a71a4c237e268e60f11166e4",
+              "name": "img_music_jacket_m0553",
+              "object_name": "XesHcL",
+              "size": 777258
+            },
+            {
+              "addresses": [
+                "img_mv_slide_m0553-mv-01_001"
+              ],
+              "crc": 2824307832,
+              "dependencies": [],
+              "id": 49438,
+              "md5": "521a272c91d70d861cdabcbbc6e371b1",
+              "name": "img_mv_slide_m0553-mv-01_001",
+              "object_name": "s4O39U",
+              "size": 964293
+            },
+            {
+              "addresses": [
+                "img_mv_slide_m0553-mv-01_002"
+              ],
+              "crc": 1841272043,
+              "dependencies": [],
+              "id": 49439,
+              "md5": "40baec4eda1e1cc1efb696736193fe6a",
+              "name": "img_mv_slide_m0553-mv-01_002",
+              "object_name": "G1JLiC",
+              "size": 1096360
+            },
+            {
+              "addresses": [
+                "img_mv_slide_m0553-mv-01_003"
+              ],
+              "crc": 2478364128,
+              "dependencies": [],
+              "id": 49440,
+              "md5": "c22cd92b5f3818eead26a8ee36e78c22",
+              "name": "img_mv_slide_m0553-mv-01_003",
+              "object_name": "1BwjUW",
+              "size": 1218831
+            },
+            {
+              "addresses": [
+                "img_mv_slide_m0553-mv-01_004"
+              ],
+              "crc": 3457702081,
+              "dependencies": [],
+              "id": 49441,
+              "md5": "cc6084edd44baa5222e8f83c51beb913",
+              "name": "img_mv_slide_m0553-mv-01_004",
+              "object_name": "tIPlEp",
+              "size": 1223583
+            },
+            {
+              "addresses": [
+                "img_mv_slide_m0553-mv-01_005"
+              ],
+              "crc": 2215040757,
+              "dependencies": [],
+              "id": 49442,
+              "md5": "11aa952e043ed5f69a675c84ae2ac2d3",
+              "name": "img_mv_slide_m0553-mv-01_005",
+              "object_name": "EOpcfG",
+              "size": 1242714
+            },
+            {
+              "addresses": [
+                "img_mv_slide_m0553-mv-01_006"
+              ],
+              "crc": 1626112011,
+              "dependencies": [],
+              "id": 49443,
+              "md5": "c60ee5dacea3168feae0f0c0aaa928b4",
+              "name": "img_mv_slide_m0553-mv-01_006",
+              "object_name": "ASOI4j",
+              "size": 1229042
+            },
+            {
+              "addresses": [
+                "img_mv_slide_m0553-mv-01_007"
+              ],
+              "crc": 1730728187,
+              "dependencies": [],
+              "id": 49444,
+              "md5": "a2814557a88e93cf67849be79df70d36",
+              "name": "img_mv_slide_m0553-mv-01_007",
+              "object_name": "5okc3h",
+              "size": 1206654
+            },
+            {
+              "addresses": [
+                "img_mv_slide_m0553-mv-01_008"
+              ],
+              "crc": 2318975930,
+              "dependencies": [],
+              "id": 49445,
+              "md5": "27ee8768574f25c72b01015c170a4eb3",
+              "name": "img_mv_slide_m0553-mv-01_008",
+              "object_name": "l2yjKK",
+              "size": 525106
+            },
+            {
+              "addresses": [
+                "img_mv_slide_m0553-mv-01_009"
+              ],
+              "crc": 3295464588,
+              "dependencies": [],
+              "id": 49446,
+              "md5": "61f27b6408ddbbd5cebb4f09726f6e86",
+              "name": "img_mv_slide_m0553-mv-01_009",
+              "object_name": "szbuBy",
+              "size": 1247609
+            },
+            {
+              "addresses": [
+                "img_mv_slide_m0553-mv-01_010"
+              ],
+              "crc": 1852110294,
+              "dependencies": [],
+              "id": 49447,
+              "md5": "8a291724cef9116e0de549e8f3e4f3d2",
+              "name": "img_mv_slide_m0553-mv-01_010",
+              "object_name": "5JjiDm",
+              "size": 590049
+            },
+            {
+              "addresses": [
+                "img_mv_slide_m0553-mv-01_011"
+              ],
+              "crc": 3567212102,
+              "dependencies": [],
+              "id": 49448,
+              "md5": "0398a6260cf19ab7aea2b8adc8abbeb5",
+              "name": "img_mv_slide_m0553-mv-01_011",
+              "object_name": "luYBiM",
+              "size": 1138919
+            },
+            {
+              "addresses": [
+                "img_mv_slide_m0553-mv-01_012"
+              ],
+              "crc": 1408900251,
+              "dependencies": [],
+              "id": 49449,
+              "md5": "12355c878bce7f402c03dae17927b8db",
+              "name": "img_mv_slide_m0553-mv-01_012",
+              "object_name": "efyFwJ",
+              "size": 1247958
+            },
+            {
+              "addresses": [
+                "img_mv_slide_m0553-mv-01_013"
+              ],
+              "crc": 2217300417,
+              "dependencies": [],
+              "id": 49450,
+              "md5": "a35573529f3bf3a40ca1890a5d0b0d14",
+              "name": "img_mv_slide_m0553-mv-01_013",
+              "object_name": "Avz0bR",
+              "size": 1150866
+            },
+            {
+              "addresses": [
+                "img_mv_slide_m0553-mv-01_014"
+              ],
+              "crc": 3667283695,
+              "dependencies": [],
+              "id": 49451,
+              "md5": "ace2c475d77fe19707064c0e9a964bee",
+              "name": "img_mv_slide_m0553-mv-01_014",
+              "object_name": "COMRRq",
+              "size": 1182388
+            },
+            {
+              "addresses": [
+                "img_mv_slide_m0553-mv-01_015"
+              ],
+              "crc": 3495479287,
+              "dependencies": [],
+              "id": 49452,
+              "md5": "4231f4dec960b35bc800eb0b1cd40ce7",
+              "name": "img_mv_slide_m0553-mv-01_015",
+              "object_name": "UZCqsv",
+              "size": 1215663
+            },
+            {
+              "addresses": [
+                "img_mv_slide_m0553-mv-01_016"
+              ],
+              "crc": 302408820,
+              "dependencies": [],
+              "id": 49453,
+              "md5": "fde1dd4f7228f85db0a63173f2a84a25",
+              "name": "img_mv_slide_m0553-mv-01_016",
+              "object_name": "kcPKCs",
+              "size": 1224584
+            },
+            {
+              "addresses": [
+                "img_mv_slide_m0553-mv-01_017"
+              ],
+              "crc": 2997148024,
+              "dependencies": [],
+              "id": 49454,
+              "md5": "062496ec7f51591dc00f3b6218a04cba",
+              "name": "img_mv_slide_m0553-mv-01_017",
+              "object_name": "I0oyir",
+              "size": 1242667
+            },
+            {
+              "addresses": [
+                "img_mv_slide_m0553-mv-01_018"
+              ],
+              "crc": 2086590833,
+              "dependencies": [],
+              "id": 49455,
+              "md5": "6c510c35be3369ac69ed88c3d7e9964f",
+              "name": "img_mv_slide_m0553-mv-01_018",
+              "object_name": "DfZpKI",
+              "size": 1152469
+            },
+            {
+              "addresses": [
+                "img_mv_slide_m0553-mv-01_019"
+              ],
+              "crc": 864444134,
+              "dependencies": [],
+              "id": 49456,
+              "md5": "e16173526d27c03675134db6f730d972",
+              "name": "img_mv_slide_m0553-mv-01_019",
+              "object_name": "mHDOVV",
+              "size": 569364
+            },
+            {
+              "addresses": [
+                "img_mv_slide_m0553-mv-01_020"
+              ],
+              "crc": 3009164733,
+              "dependencies": [],
+              "id": 49457,
+              "md5": "3d2f9df86e5a06f66637b57504113501",
+              "name": "img_mv_slide_m0553-mv-01_020",
+              "object_name": "aJeBIe",
+              "size": 1234446
+            },
+            {
+              "addresses": [
+                "img_mv_thumb_m0553-mv-01"
+              ],
+              "crc": 1784432481,
+              "dependencies": [],
+              "id": 49458,
+              "md5": "80ce8642aea486d9855d4963f5f667a8",
+              "name": "img_mv_thumb_m0553-mv-01",
+              "object_name": "V49wMr",
+              "size": 304401
+            }
+          ],
+          "removed": []
+        },
+        "path": "catalog/catalog_en_rev128.redacted.json",
+        "previousPath": "catalog/catalog_en_rev126.redacted.json",
+        "resources": {
+          "added": [
+            {
+              "addresses": [],
+              "crc": null,
+              "dependencies": [],
+              "id": 49423,
+              "md5": "31e6c5d053a842d63f2919eddbee3856",
+              "name": "chart_m0553_easy.sus",
+              "object_name": "HVMjbz",
+              "size": 4298
+            },
+            {
+              "addresses": [],
+              "crc": null,
+              "dependencies": [],
+              "id": 49424,
+              "md5": "70c403c6ab41fa8ab2c6eca8f3c78f53",
+              "name": "chart_m0553_expert.sus",
+              "object_name": "nISD6X",
+              "size": 36267
+            },
+            {
+              "addresses": [],
+              "crc": null,
+              "dependencies": [],
+              "id": 49425,
+              "md5": "c82411c1543d1554c913511fc51ec998",
+              "name": "chart_m0553_hard.sus",
+              "object_name": "OKNVbi",
+              "size": 13412
+            },
+            {
+              "addresses": [],
+              "crc": null,
+              "dependencies": [],
+              "id": 49426,
+              "md5": "e0df2ff610cab0839ed8906a2eb1b874",
+              "name": "chart_m0553_normal.sus",
+              "object_name": "qyh4jb",
+              "size": 6719
+            },
+            {
+              "addresses": [],
+              "crc": null,
+              "dependencies": [],
+              "id": 49427,
+              "md5": "c6934dc2c899d11f56acbf2ae0998947",
+              "name": "mov_music_mv_m0553-mv-01.usm",
+              "object_name": "g7TPnt",
+              "size": 47875721
+            },
+            {
+              "addresses": [],
+              "crc": null,
+              "dependencies": [],
+              "id": 49428,
+              "md5": "926e41090f16c85c351f932cf6ef7a27",
+              "name": "mov_music_thumb_m0553-mv-01.usm",
+              "object_name": "HrBUxT",
+              "size": 474985
+            },
+            {
+              "addresses": [],
+              "crc": null,
+              "dependencies": [],
+              "id": 49429,
+              "md5": "a98094eae9b986c6b066c46a459931a5",
+              "name": "music_short_m0553.acb",
+              "object_name": "ERvata",
+              "size": 7209
+            },
+            {
+              "addresses": [],
+              "crc": null,
+              "dependencies": [],
+              "id": 49430,
+              "md5": "ba92c09c584651040bbc343ae990b8fc",
+              "name": "music_short_m0553.awb",
+              "object_name": "pbxu5k",
+              "size": 4140559
+            }
+          ],
+          "removed": []
+        }
+      }
+    ],
+    "changed": [],
+    "removed": []
+  },
+  "previousVersion": "rev126",
+  "schemaVersion": 2
+}
