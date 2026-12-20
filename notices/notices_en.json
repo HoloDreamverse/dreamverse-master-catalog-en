@@ -43,17 +43,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-marathon_event-normal-011",
-     "title": "The Score Challenge Event \"Untying Snowbound Secrets\" is now underway!",
-     "type": 2,
-     "type_name": "event",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/127546f70ae29a7dbc8a992318f5ac2f94aced097bf9d8d0862ec1c33db5b81b/index.html",
-     "banner_asset_id": "img_banner_full_marathon_event-normal-011",
-     "start_time": 1796526000000,
-     "start_time_utc": "2026-12-06T03:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-minigame-shogi-261125",
      "title": "The new Minigame \"Puka Puka Fight\" begins!",
      "type": 3,
