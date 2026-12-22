@@ -1,7 +1,7 @@
 {
   "region": "en",
   "appVersion": "1.3.1",
-  "version": "8e0305397f9ad3acf888aa1507b623efd9c64204d126e9fe6e8f8f7697f6e7d1",
+  "version": "7597b3a1a8d52c1fd64f2e68f1a24f4ca671a14455ce5f6cd1d260685648cf02",
   "packCount": 394,
   "packs": [
     {
@@ -3054,10 +3054,10 @@
     },
     {
       "type": "StartupNotification",
-      "fileName": "f662e0a81182725cb934d1d1a2f926ae7600238647260e558c66b8e83bfcd8d6",
+      "fileName": "ad9afe78f94548192b11f77d8c353b17cadc267f642b721a08afd36972155e91",
       "fileSize": 20480,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/StartupNotification/f662e0a81182725cb934d1d1a2f926ae7600238647260e558c66b8e83bfcd8d6",
-      "cryptoKeySha256": "fdf4796a11dcc506d303c3a86547fe414b0d57462c40e58144d85668de463ca8",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/StartupNotification/ad9afe78f94548192b11f77d8c353b17cadc267f642b721a08afd36972155e91",
+      "cryptoKeySha256": "2f2d1f79383581eb36d91ea43a4912d19ec50798bde613b8b9612699ec31d20b",
       "cryptoKeyLength": 64
     },
     {

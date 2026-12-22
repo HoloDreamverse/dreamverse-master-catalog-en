@@ -1,0 +1,92 @@
+{
+  "currentVersion": "rev129",
+  "files": {
+    "added": [
+      {
+        "asset_bundles": {
+          "added": [
+            {
+              "addresses": [
+                "img_banner_full_info-stream-152"
+              ],
+              "crc": 2219400881,
+              "dependencies": [],
+              "id": 49459,
+              "md5": "414fd8bed88ba0fa8ffa69678f91cf03",
+              "name": "img_banner_full_info-stream-152",
+              "object_name": "0nBBrM",
+              "size": 1011053
+            },
+            {
+              "addresses": [
+                "img_banner_full_info-stream-152_lang-chs"
+              ],
+              "crc": 1731497249,
+              "dependencies": [],
+              "id": 49460,
+              "md5": "e450a36b2751300d0a96985d0869331b",
+              "name": "img_banner_full_info-stream-152_lang-chs",
+              "object_name": "p7iCtu",
+              "size": 1008497
+            },
+            {
+              "addresses": [
+                "img_banner_full_info-stream-152_lang-cht"
+              ],
+              "crc": 3979533198,
+              "dependencies": [],
+              "id": 49461,
+              "md5": "f8599a3228ec46074ca3a21ffea69e87",
+              "name": "img_banner_full_info-stream-152_lang-cht",
+              "object_name": "j86Yw4",
+              "size": 1011329
+            },
+            {
+              "addresses": [
+                "img_banner_full_info-stream-152_lang-eng"
+              ],
+              "crc": 3158123301,
+              "dependencies": [],
+              "id": 49462,
+              "md5": "4be1c53a36fbe7b8b86bdb778313f39c",
+              "name": "img_banner_full_info-stream-152_lang-eng",
+              "object_name": "GCMC55",
+              "size": 979096
+            },
+            {
+              "addresses": [
+                "img_banner_full_info-stream-152_lang-ind"
+              ],
+              "crc": 144846329,
+              "dependencies": [],
+              "id": 49463,
+              "md5": "2065cd990b4dcaafa40e55faf8a80b2b",
+              "name": "img_banner_full_info-stream-152_lang-ind",
+              "object_name": "QdhLzg",
+              "size": 960239
+            },
+            {
+              "addresses": [
+                "img_banner_full_info-stream-152_lang-kor"
+              ],
+              "crc": 1656415091,
+              "dependencies": [],
+              "id": 49464,
+              "md5": "ac5399a4cece17156b0156a1342524b9",
+              "name": "img_banner_full_info-stream-152_lang-kor",
+              "object_name": "p5xoKd",
+              "size": 984671
+            }
+          ],
+          "removed": []
+        },
+        "path": "catalog/catalog_en_rev129.redacted.json",
+        "previousPath": "catalog/catalog_en_rev128.redacted.json"
+      }
+    ],
+    "changed": [],
+    "removed": []
+  },
+  "previousVersion": "rev128",
+  "schemaVersion": 2
+}
