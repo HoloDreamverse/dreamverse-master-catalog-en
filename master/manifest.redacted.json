@@ -1,7 +1,7 @@
 {
   "region": "en",
   "appVersion": "1.3.1",
-  "version": "7597b3a1a8d52c1fd64f2e68f1a24f4ca671a14455ce5f6cd1d260685648cf02",
+  "version": "5e878cc3395e61b5778342c1a9bbf5c740e1159a64b245b0e921ac08577675e1",
   "packCount": 394,
   "packs": [
     {
@@ -1446,10 +1446,10 @@
     },
     {
       "type": "LangMusic_Eng",
-      "fileName": "0951a80033f5a432b2f6626cf1edf8165b676c14ee59e9208f5313a6a07ef3fb",
+      "fileName": "8f3e9b0d263abacb5734c3f57d2dcb46e7f1f4ef5f684d6bd9a26ba52f5834bc",
       "fileSize": 307200,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangMusic_Eng/0951a80033f5a432b2f6626cf1edf8165b676c14ee59e9208f5313a6a07ef3fb",
-      "cryptoKeySha256": "06da2b501082ead2842cc927c43e62d55ef0af0557b089d2dd56f6cdb9a021f6",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangMusic_Eng/8f3e9b0d263abacb5734c3f57d2dcb46e7f1f4ef5f684d6bd9a26ba52f5834bc",
+      "cryptoKeySha256": "75c943741d55605efb317bb0df84709e20c8b271ffdd0a66745f2959fcac0569",
       "cryptoKeyLength": 64
     },
     {
@@ -2238,10 +2238,10 @@
     },
     {
       "type": "Music",
-      "fileName": "ccfc8d11dc925dd96710b9170d18ba4acc7a35ce24bfb7406962f7a7af0b624f",
-      "fileSize": 147456,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/Music/ccfc8d11dc925dd96710b9170d18ba4acc7a35ce24bfb7406962f7a7af0b624f",
-      "cryptoKeySha256": "f8052c14dd16ed27d93008f2a63d5b468825411132c483dbc7adae5dd92cc450",
+      "fileName": "2eb9ed4e2148456871a01f26ab2330dd120ab7b1e9d1bf1f94ca5c9edc71c6fa",
+      "fileSize": 151552,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/Music/2eb9ed4e2148456871a01f26ab2330dd120ab7b1e9d1bf1f94ca5c9edc71c6fa",
+      "cryptoKeySha256": "eb76f14ad8bc84c0ffa18ce1b6debb99331a146acaddc5662c8427a308ed6c8f",
       "cryptoKeyLength": 64
     },
     {
@@ -2254,18 +2254,18 @@
     },
     {
       "type": "MusicDifficulty",
-      "fileName": "0edbd6d81160ca3906956916486f32578b36788bd2beca88db786046b585658b",
+      "fileName": "cf6584fe7bb63b186409b919925e46a1fd77ba97f7522fad07b819aef8029bde",
       "fileSize": 77824,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/MusicDifficulty/0edbd6d81160ca3906956916486f32578b36788bd2beca88db786046b585658b",
-      "cryptoKeySha256": "6d6fae61c7021ff9bc78f6a981016c4f35545a203348e1c720ddc2dbc74dcf28",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/MusicDifficulty/cf6584fe7bb63b186409b919925e46a1fd77ba97f7522fad07b819aef8029bde",
+      "cryptoKeySha256": "31dd1bbaa32db8e8f7392fe424de477a17e1e8842bce3c171b273c5f9b316751",
       "cryptoKeyLength": 64
     },
     {
       "type": "MusicDifficultyChart",
-      "fileName": "2a0706fc1922e8cb87c2f4b373c674e578b6d05f77262b1b8134277788d5d8e7",
+      "fileName": "fc89ddbf72d60d1864dc57c7edb36132615f123a7aa50bd305948225ad3bfbbe",
       "fileSize": 65536,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/MusicDifficultyChart/2a0706fc1922e8cb87c2f4b373c674e578b6d05f77262b1b8134277788d5d8e7",
-      "cryptoKeySha256": "d699044c2542011df334655479c9388cb254017cc2c6674db5a57cb8e1695cbc",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/MusicDifficultyChart/fc89ddbf72d60d1864dc57c7edb36132615f123a7aa50bd305948225ad3bfbbe",
+      "cryptoKeySha256": "675f70ee626831ea8b1eada0c95659ece5991c44f39417c6a47ae09e1c73810a",
       "cryptoKeyLength": 64
     },
     {
@@ -2302,10 +2302,10 @@
     },
     {
       "type": "MusicStartupNotification",
-      "fileName": "4a44997f7bc29f8cd7262e1ad97ef59073b517863532df842d0458e5abec90fd",
+      "fileName": "c646f875dba87ef38c843245afcf11e01d77ab72fc9f08bfea758a8cedc26481",
       "fileSize": 32768,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/MusicStartupNotification/4a44997f7bc29f8cd7262e1ad97ef59073b517863532df842d0458e5abec90fd",
-      "cryptoKeySha256": "f933d0671bfa9a21af9fada53294378bb292f84fb74aa0a83002bd66f090bbcd",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/MusicStartupNotification/c646f875dba87ef38c843245afcf11e01d77ab72fc9f08bfea758a8cedc26481",
+      "cryptoKeySha256": "8aa5ccb33c4dee9f8ebdb10f11a659c2fa8ae9fe627327c26055523e1a8483c1",
       "cryptoKeyLength": 64
     },
     {

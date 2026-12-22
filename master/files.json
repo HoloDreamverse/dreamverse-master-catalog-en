@@ -37,6 +37,10 @@
       "bytes": 13984026,
       "sha256": "175f70a7ad2b38d5ab6a21073f7bbb6cce37d7c273d4af5a964f6a4ce4ee9284"
     },
+    "catalog/catalog_en_rev131.redacted.json": {
+      "bytes": 13987301,
+      "sha256": "a7035351a793efd6964f227fa8386ac0ba2726b3ed769513047425fc07b0f5b8"
+    },
     "catalog/catalog_en_rev69.redacted.json": {
       "bytes": 11027436,
       "sha256": "d0bfa7a33993912f9555484b5391ccb9a7bdf93eec36b336078fa75726302c71"
@@ -808,8 +812,8 @@
       "sha256": "60427ba0ada195dc1112f2c3adde88886d40f158ee7153e26a1877f41b759e9c"
     },
     "master/data/LangMusic_Eng.jsonl": {
-      "bytes": 259671,
-      "sha256": "feb37bd30d50ca0aecbeed0dc83838efbff6078bfbc1f178e6e6473169b5ea56"
+      "bytes": 260652,
+      "sha256": "3254647cba250e1f84b8cc12ae1fdff1971905543b5a3cf9cbc3820586571e9b"
     },
     "master/data/LangParkAccessory_Eng.jsonl": {
       "bytes": 22714,
@@ -1204,20 +1208,20 @@
       "sha256": "e15d87bf053708c4cd1e4ba9b703eff0cb1fa6ffa465331c806dc6ae6f399aa3"
     },
     "master/data/Music.jsonl": {
-      "bytes": 287919,
-      "sha256": "8d669f9f4e39a97fdd0df31c2204ef32d55d9f2a803bd3711c02382a169410f4"
+      "bytes": 288938,
+      "sha256": "ffb5d68a081b3f0d04804d349ccdb06dddc37f24a74e3cead0b3ad63dab2c119"
     },
     "master/data/MusicCreativeChartTag.jsonl": {
       "bytes": 1080,
       "sha256": "cc4eab5f48b1a21925d997ceef1893bb1fa56b16d746ccbc5c504e6188d6464a"
     },
     "master/data/MusicDifficulty.jsonl": {
-      "bytes": 152281,
-      "sha256": "26b9885a330017191bf8b160702d133db12958edccf196b2555a15c69e8425a3"
+      "bytes": 152876,
+      "sha256": "9818329d1913cc4af11599ffa5bf0911c4fe7672791f18d261a291a684e4b59c"
     },
     "master/data/MusicDifficultyChart.jsonl": {
-      "bytes": 199819,
-      "sha256": "c72bffcefd6330601de984db97a32e689648db19e2f7bff87b94f65e25e22446"
+      "bytes": 200600,
+      "sha256": "3f466cdf27e67ff33e57d7a35af41c4b376842fc8bb44bdf08cb0b3b60d4b965"
     },
     "master/data/MusicDifficultyConfiguration.jsonl": {
       "bytes": 252,
@@ -1236,8 +1240,8 @@
       "sha256": "b88722454d25a99bede96a351a74bcc26c1dc4d25619f3e9ce75ac39c4279106"
     },
     "master/data/MusicStartupNotification.jsonl": {
-      "bytes": 21290,
-      "sha256": "f4128f6ab0b27449c9510825a5571fbe60df89d276f2e15015eaaa9a8afaaf9f"
+      "bytes": 21482,
+      "sha256": "5cadaea38d825c791bed703cf97c16788c697c9ecc25270a4b41d95c79cc1956"
     },
     "master/data/OctoSetting.jsonl": {
       "bytes": 190,
@@ -1665,11 +1669,11 @@
     }
   },
   "generatedBy": "dreamverse-master-updater",
-  "masterVersion": "7597b3a1a8d52c1fd64f2e68f1a24f4ca671a14455ce5f6cd1d260685648cf02",
+  "masterVersion": "5e878cc3395e61b5778342c1a9bbf5c740e1159a64b245b0e921ac08577675e1",
   "notices": {
     "notices/notices_en.json": {
-      "bytes": 18594,
-      "sha256": "9c610ad55f197c974195b4b0de051bb2a002e18999463b9c4b91a78dde6e5803"
+      "bytes": 19057,
+      "sha256": "e6036ab94ab2f88567f2c27323ed84fcd554fe66a3665a328c6ec2428aa64fe9"
     }
   },
   "region": "en",

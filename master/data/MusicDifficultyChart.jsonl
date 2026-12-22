@@ -47,6 +47,10 @@
 {"music_id":"m0553","difficulty_type":4,"data":{"musicId":"m0553","difficultyType":"Expert","fullComboNoteCount":1216,"maxComboCountRewardThreshold":950,"scoreCoefficientPermyriadMultiply":10601}}
 {"music_id":"m0553","difficulty_type":3,"data":{"musicId":"m0553","difficultyType":"Hard","fullComboNoteCount":806,"maxComboCountRewardThreshold":650,"scoreCoefficientPermyriadMultiply":10601}}
 {"music_id":"m0553","difficulty_type":2,"data":{"musicId":"m0553","difficultyType":"Normal","fullComboNoteCount":560,"maxComboCountRewardThreshold":450,"scoreCoefficientPermyriadMultiply":10601}}
+{"music_id":"m0727","difficulty_type":1,"data":{"musicId":"m0727","difficultyType":"Easy","fullComboNoteCount":254,"maxComboCountRewardThreshold":200,"scoreCoefficientPermyriadMultiply":10446}}
+{"music_id":"m0727","difficulty_type":4,"data":{"musicId":"m0727","difficultyType":"Expert","fullComboNoteCount":1054,"maxComboCountRewardThreshold":850,"scoreCoefficientPermyriadMultiply":10446}}
+{"music_id":"m0727","difficulty_type":3,"data":{"musicId":"m0727","difficultyType":"Hard","fullComboNoteCount":754,"maxComboCountRewardThreshold":600,"scoreCoefficientPermyriadMultiply":10446}}
+{"music_id":"m0727","difficulty_type":2,"data":{"musicId":"m0727","difficultyType":"Normal","fullComboNoteCount":454,"maxComboCountRewardThreshold":350,"scoreCoefficientPermyriadMultiply":10446}}
 {"music_id":"m0034","difficulty_type":1,"data":{"musicId":"m0034","difficultyType":"Easy","fullComboNoteCount":237,"maxComboCountRewardThreshold":200,"scoreCoefficientPermyriadMultiply":10000}}
 {"music_id":"m0095","difficulty_type":3,"data":{"musicId":"m0095","difficultyType":"Hard","fullComboNoteCount":882,"maxComboCountRewardThreshold":700,"scoreCoefficientPermyriadMultiply":10000}}
 {"music_id":"m0095","difficulty_type":2,"data":{"musicId":"m0095","difficultyType":"Normal","fullComboNoteCount":703,"maxComboCountRewardThreshold":550,"scoreCoefficientPermyriadMultiply":10000}}

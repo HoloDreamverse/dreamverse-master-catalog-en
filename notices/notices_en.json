@@ -10,6 +10,17 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-music-release-261222",
+     "title": "Song added: VOICE",
+     "type": 5,
+     "type_name": "music_update",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/d50d4269c6e2f7cbd645e27bf73cd1632a3ec9c16eefc493e5148fc5eb6c79a1/index.html",
+     "banner_asset_id": "img_banner_full_music-release-m0727",
+     "start_time": 1797940800000,
+     "start_time_utc": "2026-12-22T12:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-info-stream-152",
      "title": "Official holodori SP Announcement!",
      "type": 4,

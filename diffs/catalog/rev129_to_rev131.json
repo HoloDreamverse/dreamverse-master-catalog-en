@@ -1,0 +1,169 @@
+{
+  "currentVersion": "rev131",
+  "files": {
+    "added": [
+      {
+        "asset_bundles": {
+          "added": [
+            {
+              "addresses": [
+                "img_banner_full_music-release-m0727"
+              ],
+              "crc": 682306215,
+              "dependencies": [],
+              "id": 49471,
+              "md5": "245671365d4cb818b0bb871062deffa0",
+              "name": "img_banner_full_music-release-m0727",
+              "object_name": "a8ifGz",
+              "size": 755640
+            },
+            {
+              "addresses": [
+                "img_banner_full_music-release-m0727_lang-chs"
+              ],
+              "crc": 1530002951,
+              "dependencies": [],
+              "id": 49472,
+              "md5": "0db867c7cd6c673b9e98afd7a01e7b63",
+              "name": "img_banner_full_music-release-m0727_lang-chs",
+              "object_name": "FnQ2T7",
+              "size": 757905
+            },
+            {
+              "addresses": [
+                "img_banner_full_music-release-m0727_lang-cht"
+              ],
+              "crc": 3710867359,
+              "dependencies": [],
+              "id": 49473,
+              "md5": "b57e5de67e33fb57e2058da5f43304da",
+              "name": "img_banner_full_music-release-m0727_lang-cht",
+              "object_name": "o7cHsq",
+              "size": 758464
+            },
+            {
+              "addresses": [
+                "img_banner_full_music-release-m0727_lang-eng"
+              ],
+              "crc": 1625991736,
+              "dependencies": [],
+              "id": 49474,
+              "md5": "27a8ef785efcb21e99a4b798dc937ce0",
+              "name": "img_banner_full_music-release-m0727_lang-eng",
+              "object_name": "vEeyJW",
+              "size": 759917
+            },
+            {
+              "addresses": [
+                "img_banner_full_music-release-m0727_lang-ind"
+              ],
+              "crc": 126980014,
+              "dependencies": [],
+              "id": 49475,
+              "md5": "286d05b0b0ba169be121fb544aa0fce0",
+              "name": "img_banner_full_music-release-m0727_lang-ind",
+              "object_name": "LpqOpG",
+              "size": 756928
+            },
+            {
+              "addresses": [
+                "img_banner_full_music-release-m0727_lang-kor"
+              ],
+              "crc": 4024276489,
+              "dependencies": [],
+              "id": 49476,
+              "md5": "e969090bdf3c578323c1fb778f49b6b1",
+              "name": "img_banner_full_music-release-m0727_lang-kor",
+              "object_name": "xFvZDW",
+              "size": 750948
+            },
+            {
+              "addresses": [
+                "img_music_jacket_m0727"
+              ],
+              "crc": 4065757436,
+              "dependencies": [],
+              "id": 49477,
+              "md5": "a781e63dd081492fe59bbda30bedddee",
+              "name": "img_music_jacket_m0727",
+              "object_name": "gtldPU",
+              "size": 2040987
+            }
+          ],
+          "removed": []
+        },
+        "path": "catalog/catalog_en_rev131.redacted.json",
+        "previousPath": "catalog/catalog_en_rev129.redacted.json",
+        "resources": {
+          "added": [
+            {
+              "addresses": [],
+              "crc": null,
+              "dependencies": [],
+              "id": 49465,
+              "md5": "3413e1365e8e6d3fd771596f2a5e8816",
+              "name": "chart_m0727_easy.sus",
+              "object_name": "RTIF8Q",
+              "size": 9261
+            },
+            {
+              "addresses": [],
+              "crc": null,
+              "dependencies": [],
+              "id": 49466,
+              "md5": "fa176ba7c6997dfeec393531023ccbcf",
+              "name": "chart_m0727_expert.sus",
+              "object_name": "6rkxct",
+              "size": 28537
+            },
+            {
+              "addresses": [],
+              "crc": null,
+              "dependencies": [],
+              "id": 49467,
+              "md5": "500dfb03c85721a92c5dcccd8baf77ef",
+              "name": "chart_m0727_hard.sus",
+              "object_name": "LKiZXE",
+              "size": 17986
+            },
+            {
+              "addresses": [],
+              "crc": null,
+              "dependencies": [],
+              "id": 49468,
+              "md5": "ed65e5354ab45a4fde879470ec440493",
+              "name": "chart_m0727_normal.sus",
+              "object_name": "0H2CHn",
+              "size": 12112
+            },
+            {
+              "addresses": [],
+              "crc": null,
+              "dependencies": [],
+              "id": 49469,
+              "md5": "7b317c3c017caf917f721cf83202871b",
+              "name": "music_short_m0727.acb",
+              "object_name": "1Rpgbi",
+              "size": 7209
+            },
+            {
+              "addresses": [],
+              "crc": null,
+              "dependencies": [],
+              "id": 49470,
+              "md5": "efba510a1dc73ae4347026c5e2dbd8c5",
+              "name": "music_short_m0727.awb",
+              "object_name": "bl8bTH",
+              "size": 4043033
+            }
+          ],
+          "removed": []
+        }
+      }
+    ],
+    "changed": [],
+    "removed": []
+  },
+  "previousVersion": "rev129",
+  "schemaVersion": 2
+}
