@@ -1,0 +1,48 @@
+{
+  "currentVersion": "9577810ac913",
+  "files": {
+    "added": [],
+    "changed": [
+      {
+        "added": [
+          {
+            "data": {
+              "assetId": "img_banner_full_info-stream-152",
+              "contentStartupNotificationImageType": "Banner",
+              "endTime": 1798030799000,
+              "id": "startup_noti-info-stream-152",
+              "priority": 261222010,
+              "startTime": 1797937200000,
+              "type": "Content"
+            },
+            "id": "startup_noti-info-stream-152"
+          }
+        ],
+        "path": "master/data/StartupNotification.jsonl",
+        "removed": [
+          {
+            "data": {
+              "assetId": "img_banner_full_info-stream-152",
+              "contentStartupNotificationImageType": "Banner",
+              "endTime": 1798034399000,
+              "id": "startup_noti-info-stream-152",
+              "priority": 261222010,
+              "startTime": 1797937200000,
+              "type": "Content"
+            },
+            "id": "startup_noti-info-stream-152"
+          }
+        ]
+      },
+      {
+        "path": "master/export-manifest.json"
+      },
+      {
+        "path": "master/manifest.redacted.json"
+      }
+    ],
+    "removed": []
+  },
+  "previousVersion": "5e878cc3395e",
+  "schemaVersion": 2
+}

@@ -1,12 +1,12 @@
 {
   "appVersion": "1.3.1",
-  "catalogRevision": 131,
+  "catalogRevision": 132,
   "filesManifest": {
-    "bytes": 66228,
+    "bytes": 66392,
     "path": "master/files.json",
-    "sha256": "e7f2e3163e381617ab1d2f2a99c7256a3f993435797bd8c3cd508ec16450cde8"
+    "sha256": "3789b9c07cfbf05fe060d0cd38c738603fab675800c9bcb0a37f743940efd24f"
   },
-  "masterVersion": "5e878cc3395e61b5778342c1a9bbf5c740e1159a64b245b0e921ac08577675e1",
+  "masterVersion": "9577810ac9131efe50030d579448e5ace34a99868db5fb075d6dffa41361c250",
   "package": null,
   "region": "en"
 }

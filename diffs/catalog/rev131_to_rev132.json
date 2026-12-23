@@ -1,0 +1,236 @@
+{
+  "currentVersion": "rev132",
+  "files": {
+    "added": [
+      {
+        "asset_bundles": {
+          "added": [
+            {
+              "addresses": [
+                "img_banner_full_gacha-pickup-261226"
+              ],
+              "crc": 3088980836,
+              "dependencies": [],
+              "id": 49478,
+              "md5": "f22cbd4746d894c761edf8395c17d198",
+              "name": "img_banner_full_gacha-pickup-261226",
+              "object_name": "wq9rBa",
+              "size": 1140845
+            },
+            {
+              "addresses": [
+                "img_banner_full_gacha-pickup-261226_lang-chs"
+              ],
+              "crc": 2522840467,
+              "dependencies": [],
+              "id": 49479,
+              "md5": "a2d904c75cc413ccfcb0f3ce4eaa8bff",
+              "name": "img_banner_full_gacha-pickup-261226_lang-chs",
+              "object_name": "YCaIG5",
+              "size": 1137019
+            },
+            {
+              "addresses": [
+                "img_banner_full_gacha-pickup-261226_lang-cht"
+              ],
+              "crc": 3548027037,
+              "dependencies": [],
+              "id": 49480,
+              "md5": "ac34901e5707905d33e22ef194912a29",
+              "name": "img_banner_full_gacha-pickup-261226_lang-cht",
+              "object_name": "WbIACz",
+              "size": 1140136
+            },
+            {
+              "addresses": [
+                "img_banner_full_gacha-pickup-261226_lang-eng"
+              ],
+              "crc": 3921359610,
+              "dependencies": [],
+              "id": 49481,
+              "md5": "3a4bd521eff3aab3378fa32064a1c391",
+              "name": "img_banner_full_gacha-pickup-261226_lang-eng",
+              "object_name": "2QN5po",
+              "size": 1131142
+            },
+            {
+              "addresses": [
+                "img_banner_full_gacha-pickup-261226_lang-ind"
+              ],
+              "crc": 2862720011,
+              "dependencies": [],
+              "id": 49482,
+              "md5": "74d2d077174672a360c488f2e039c065",
+              "name": "img_banner_full_gacha-pickup-261226_lang-ind",
+              "object_name": "1VjHzT",
+              "size": 1115748
+            },
+            {
+              "addresses": [
+                "img_banner_full_gacha-pickup-261226_lang-kor"
+              ],
+              "crc": 1972579325,
+              "dependencies": [],
+              "id": 49483,
+              "md5": "1f5cfb061d9380f13b95a2df5fdb0664",
+              "name": "img_banner_full_gacha-pickup-261226_lang-kor",
+              "object_name": "y1wcRF",
+              "size": 1134833
+            },
+            {
+              "addresses": [
+                "img_banner_full_info-live-update-261225"
+              ],
+              "crc": 2380375930,
+              "dependencies": [],
+              "id": 49484,
+              "md5": "90fcbfda7e50598d27be95189ba22b0e",
+              "name": "img_banner_full_info-live-update-261225",
+              "object_name": "lI5oGG",
+              "size": 620135
+            },
+            {
+              "addresses": [
+                "img_banner_full_info-live-update-261225_lang-chs"
+              ],
+              "crc": 2667880294,
+              "dependencies": [],
+              "id": 49485,
+              "md5": "952f5530731a3ba8ccc4f470a9bc37ff",
+              "name": "img_banner_full_info-live-update-261225_lang-chs",
+              "object_name": "N2Xq8Q",
+              "size": 615704
+            },
+            {
+              "addresses": [
+                "img_banner_full_info-live-update-261225_lang-cht"
+              ],
+              "crc": 2962974126,
+              "dependencies": [],
+              "id": 49486,
+              "md5": "e7e9a26dd679f949a46a415226393372",
+              "name": "img_banner_full_info-live-update-261225_lang-cht",
+              "object_name": "HscalL",
+              "size": 616393
+            },
+            {
+              "addresses": [
+                "img_banner_full_info-live-update-261225_lang-eng"
+              ],
+              "crc": 2371876258,
+              "dependencies": [],
+              "id": 49487,
+              "md5": "f894302ea66bdf4bdc54c4a61d7fb4ff",
+              "name": "img_banner_full_info-live-update-261225_lang-eng",
+              "object_name": "tK1Ree",
+              "size": 623048
+            },
+            {
+              "addresses": [
+                "img_banner_full_info-live-update-261225_lang-ind"
+              ],
+              "crc": 3679782384,
+              "dependencies": [],
+              "id": 49488,
+              "md5": "569cd495b79a9c5464e3fb9b8ec81d96",
+              "name": "img_banner_full_info-live-update-261225_lang-ind",
+              "object_name": "HHtEF8",
+              "size": 624799
+            },
+            {
+              "addresses": [
+                "img_banner_full_info-live-update-261225_lang-kor"
+              ],
+              "crc": 3262645560,
+              "dependencies": [],
+              "id": 49489,
+              "md5": "68b6909798c3bf970bee49d9646a212a",
+              "name": "img_banner_full_info-live-update-261225_lang-kor",
+              "object_name": "4I8F1R",
+              "size": 615335
+            },
+            {
+              "addresses": [
+                "img_banner_full_marathon_event-normal-012"
+              ],
+              "crc": 3608716528,
+              "dependencies": [],
+              "id": 49490,
+              "md5": "3cad1e21112b4d0cc5a83de6e3a653cf",
+              "name": "img_banner_full_marathon_event-normal-012",
+              "object_name": "g0Kscs",
+              "size": 1189162
+            },
+            {
+              "addresses": [
+                "img_banner_full_marathon_event-normal-012_lang-chs"
+              ],
+              "crc": 3020800394,
+              "dependencies": [],
+              "id": 49491,
+              "md5": "0c42aabaed858cd6d43a5f38a4da7552",
+              "name": "img_banner_full_marathon_event-normal-012_lang-chs",
+              "object_name": "9mvvDG",
+              "size": 1189536
+            },
+            {
+              "addresses": [
+                "img_banner_full_marathon_event-normal-012_lang-cht"
+              ],
+              "crc": 2034204891,
+              "dependencies": [],
+              "id": 49492,
+              "md5": "d24d2cb198d614a19f0947aeda86c640",
+              "name": "img_banner_full_marathon_event-normal-012_lang-cht",
+              "object_name": "8NTia5",
+              "size": 1190267
+            },
+            {
+              "addresses": [
+                "img_banner_full_marathon_event-normal-012_lang-eng"
+              ],
+              "crc": 1441561591,
+              "dependencies": [],
+              "id": 49493,
+              "md5": "e381847e3d72f67ee97dc382f5f93ec5",
+              "name": "img_banner_full_marathon_event-normal-012_lang-eng",
+              "object_name": "I9gkWY",
+              "size": 1189712
+            },
+            {
+              "addresses": [
+                "img_banner_full_marathon_event-normal-012_lang-ind"
+              ],
+              "crc": 2153095324,
+              "dependencies": [],
+              "id": 49494,
+              "md5": "bc3325f4698ae4bc7df6ed68af4dc3b4",
+              "name": "img_banner_full_marathon_event-normal-012_lang-ind",
+              "object_name": "wVWbyV",
+              "size": 1189255
+            },
+            {
+              "addresses": [
+                "img_banner_full_marathon_event-normal-012_lang-kor"
+              ],
+              "crc": 145400792,
+              "dependencies": [],
+              "id": 49495,
+              "md5": "7a89ea8d1fd8827c37f5215a073314c6",
+              "name": "img_banner_full_marathon_event-normal-012_lang-kor",
+              "object_name": "iqEcga",
+              "size": 1185163
+            }
+          ],
+          "removed": []
+        },
+        "path": "catalog/catalog_en_rev132.redacted.json",
+        "previousPath": "catalog/catalog_en_rev131.redacted.json"
+      }
+    ],
+    "changed": [],
+    "removed": []
+  },
+  "previousVersion": "rev131",
+  "schemaVersion": 2
+}

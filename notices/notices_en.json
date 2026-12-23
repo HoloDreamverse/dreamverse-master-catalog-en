@@ -10,6 +10,50 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-gacha-pickup-261226-pre",
+     "title": "[Notice] Announcing the \"Starlet's Idol Dreams Gacha\"!",
+     "type": 1,
+     "type_name": "gacha",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/19b8e110bbf98cfdd2ff05db2acc07476a83e0ddcd7cf8d5b94ebe3fbbc57a3a/index.html",
+     "banner_asset_id": "img_banner_full_gacha-pickup-261226",
+     "start_time": 1798030800000,
+     "start_time_utc": "2026-12-23T13:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-marathon_event-normal-012-pre",
+     "title": "[Notice] Announcing the Score Challenge Event \"Endless Cheers, A World in Bloom\"!",
+     "type": 2,
+     "type_name": "event",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/c3ea79f95e9d0352d3a209582e144a5917eec26e65a4d514aef2cd8c47efb6ce/index.html",
+     "banner_asset_id": "img_banner_full_marathon_event-normal-012",
+     "start_time": 1798030800000,
+     "start_time_utc": "2026-12-23T13:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-live-update-261223-pre",
+     "title": "[Notice] Major Rhythm Game Update!",
+     "type": 3,
+     "type_name": "update",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/979c2326756f01c05f03ccc31711ae3a0eded5f44213ac6d04c42688e87bc546/index.html",
+     "banner_asset_id": "img_banner_full_info-live-update-261225",
+     "start_time": 1798030800000,
+     "start_time_utc": "2026-12-23T13:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-maintenance-261223",
+     "title": "Maintenance Notice",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/f837b891962f33312c1c836b28773ab3a87fb6e2e680c4ebd3830887db39700e/index.html",
+     "banner_asset_id": "img_banner_full_maintenance-info",
+     "start_time": 1798030800000,
+     "start_time_utc": "2026-12-23T13:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-music-release-261222",
      "title": "Song added: VOICE",
      "type": 5,
@@ -18,17 +62,6 @@
      "banner_asset_id": "img_banner_full_music-release-m0727",
      "start_time": 1797940800000,
      "start_time_utc": "2026-12-22T12:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-stream-152",
-     "title": "Official holodori SP Announcement!",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/4f04c2e63595138f040fb87aa76f68dff19ee3eefc827323fee56775b3e5cc33/index.html",
-     "banner_asset_id": "img_banner_full_info-stream-152",
-     "start_time": 1797937200000,
-     "start_time_utc": "2026-12-22T11:00:00Z",
      "external_url": ""
     },
     {
@@ -302,28 +335,6 @@
      "type_name": "information",
      "detail_url": "https://static.game-hololive-dreams.com/html/notice/bc355e1e8b108e662c02e41fc3d168d78291e364993420592803fb0ac6db63cf/index.html",
      "banner_asset_id": "img_banner_full_shop-startdash-release",
-     "start_time": 1784685600000,
-     "start_time_utc": "2026-07-22T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-shop_pass-release",
-     "title": "Great-value items such as the \"HoloPassport\" now live!",
-     "type": 4,
-     "type_name": "information",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/ef2acecce0722b99a035d67889ed801bf47f77aa9113195fa1e88dc942a7a713/index.html",
-     "banner_asset_id": "img_banner_full_hololive-pass-release",
-     "start_time": 1784772000000,
-     "start_time_utc": "2026-07-23T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-gacha-common-001",
-     "title": "holodori Gacha now live!",
-     "type": 1,
-     "type_name": "gacha",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/7e52a969977800840c67cbb758bdac9b6cbc866afb1880bf2b08cf5e4b489a80/index.html",
-     "banner_asset_id": "img_banner_full_gacha-common-001",
      "start_time": 1784685600000,
      "start_time_utc": "2026-07-22T02:00:00Z",
      "external_url": ""
