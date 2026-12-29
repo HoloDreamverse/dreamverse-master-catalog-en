@@ -1,8 +1,8 @@
 {
   "region": "en",
-  "appVersion": "1.3.1",
-  "version": "9577810ac9131efe50030d579448e5ace34a99868db5fb075d6dffa41361c250",
-  "packCount": 394,
+  "appVersion": "1.3.100",
+  "version": "e1f7d7f19a6cc36e13041897ce84db12594d1fb9647231d0dad466cbd3f37975",
+  "packCount": 395,
   "packs": [
     {
       "type": "AchievementCategory",
@@ -14,10 +14,10 @@
     },
     {
       "type": "AchievementGroup",
-      "fileName": "a9c0a861f9f1866eabe0ba097cf123448e13062abdd5d88cb75425332c6b4700",
+      "fileName": "5188ed7567b147f7423f7697df919bc8caff1849695dc64da9f484781e6812bc",
       "fileSize": 28672,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/AchievementGroup/a9c0a861f9f1866eabe0ba097cf123448e13062abdd5d88cb75425332c6b4700",
-      "cryptoKeySha256": "03525cfc16f657a28235152188e2e78644a01b2ef99505c87d4d2ffb062999a9",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/AchievementGroup/5188ed7567b147f7423f7697df919bc8caff1849695dc64da9f484781e6812bc",
+      "cryptoKeySha256": "9593c7fea1e2d6f648d17287a76204b8a1763ec156c4656da3e4314b026fc437",
       "cryptoKeyLength": 64
     },
     {
@@ -110,10 +110,10 @@
     },
     {
       "type": "AssetStreamingMute",
-      "fileName": "c7d45af2faa172d6895f74a61eca706d9f436e6a37da7a237bb5031002c51736",
+      "fileName": "9c61cb2903e466f583c609119d5dca2e418141e2cee6f6aadbe2b4410ba20639",
       "fileSize": 12288,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/AssetStreamingMute/c7d45af2faa172d6895f74a61eca706d9f436e6a37da7a237bb5031002c51736",
-      "cryptoKeySha256": "c1865c36a126d22e6767385d228be7fcb5434ca5c05fba69f6a56d4fdad2f184",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/AssetStreamingMute/9c61cb2903e466f583c609119d5dca2e418141e2cee6f6aadbe2b4410ba20639",
+      "cryptoKeySha256": "1b654f4f212ef82de786777cecf0f453b4761672c3930c3896ed1e2a2ffb3d87",
       "cryptoKeyLength": 64
     },
     {
@@ -126,10 +126,10 @@
     },
     {
       "type": "Card",
-      "fileName": "e89fb5e3b7e2b607133b80b20a43c5d078bc29140e9f1792033d2c4bb0d9ee31",
-      "fileSize": 229376,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/Card/e89fb5e3b7e2b607133b80b20a43c5d078bc29140e9f1792033d2c4bb0d9ee31",
-      "cryptoKeySha256": "6c313fb37dd2848a0d6021070b360864a9b19baf59ea0843bf3c14322e0d0bbc",
+      "fileName": "259c367342bdde23701d98a0d762d3088bfff6bc2032718448576c8773845a9e",
+      "fileSize": 233472,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/Card/259c367342bdde23701d98a0d762d3088bfff6bc2032718448576c8773845a9e",
+      "cryptoKeySha256": "d71c5af6e3f4cf2fb9cd137425e5e41c31e6c6d77d8161e3dd31cbaa12e66aad",
       "cryptoKeyLength": 64
     },
     {
@@ -206,10 +206,10 @@
     },
     {
       "type": "CharacterLiveDialogueVoice",
-      "fileName": "c39e8998d89f45f6c916b7cc86c4229b1799482d4a4a36b1bd10e116b6c79402",
-      "fileSize": 1486848,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/CharacterLiveDialogueVoice/c39e8998d89f45f6c916b7cc86c4229b1799482d4a4a36b1bd10e116b6c79402",
-      "cryptoKeySha256": "2e77d5851c0aa8921d7e805d47ffedac687b836f050bd68b359f9120a7b21760",
+      "fileName": "6d78eee6fbaec0be82651193534efd124caea5ba68b4e6c51df76c31fcd13eee",
+      "fileSize": 1495040,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/CharacterLiveDialogueVoice/6d78eee6fbaec0be82651193534efd124caea5ba68b4e6c51df76c31fcd13eee",
+      "cryptoKeySha256": "55666dea9e1e75028527d34b3770bb45e69006763c3342d2028e81ab4ddabed8",
       "cryptoKeyLength": 64
     },
     {
@@ -238,10 +238,10 @@
     },
     {
       "type": "CharacterVoice",
-      "fileName": "39434494d60d365819b74731e780faea6385bc60eeac782c0fec6903b16c8ebc",
-      "fileSize": 7286784,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/CharacterVoice/39434494d60d365819b74731e780faea6385bc60eeac782c0fec6903b16c8ebc",
-      "cryptoKeySha256": "84d5269e42f07d34af0e2d6964b578ef0203d60ae5b5ebab893fe0e126fa06e6",
+      "fileName": "0cad3fe632f86a34fe7f2000989f5c72898b5d3ee717c32502e0ab3a041ca711",
+      "fileSize": 7319552,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/CharacterVoice/0cad3fe632f86a34fe7f2000989f5c72898b5d3ee717c32502e0ab3a041ca711",
+      "cryptoKeySha256": "fbe9a75deb8750f5a7eca49a428d2b4745ae635c8ff7c27cd9868ffeacc846e4",
       "cryptoKeyLength": 64
     },
     {
@@ -286,10 +286,10 @@
     },
     {
       "type": "Cheat",
-      "fileName": "6c702fffe6135e5dd49ae4e292281deb950f1d2eb96dee2b0f96a771ba2bfd0f",
+      "fileName": "89f0e979f3ac1ca83895c81f02780a4a3c7c2e4a04b0a35e80f45f01e0855fe9",
       "fileSize": 12288,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/Cheat/6c702fffe6135e5dd49ae4e292281deb950f1d2eb96dee2b0f96a771ba2bfd0f",
-      "cryptoKeySha256": "87c7e5e4a2ce9265a6aa03e9fb2f183bd17c2ee04a89864b4c010b7e7fb20b36",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/Cheat/89f0e979f3ac1ca83895c81f02780a4a3c7c2e4a04b0a35e80f45f01e0855fe9",
+      "cryptoKeySha256": "293d70a2ac7e7cffd079cef2553db19f1f76aacff46769b8d0345287952499a8",
       "cryptoKeyLength": 64
     },
     {
@@ -398,10 +398,10 @@
     },
     {
       "type": "Condition",
-      "fileName": "168cd41eebfe0b00637f0c174e02df575e464f39d1e6ead3cc379726dfce2cd4",
-      "fileSize": 753664,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/Condition/168cd41eebfe0b00637f0c174e02df575e464f39d1e6ead3cc379726dfce2cd4",
-      "cryptoKeySha256": "af498129e8213c257ba08d3ba2172b8b0caa5615d40e59b37061622c0c3fd65b",
+      "fileName": "3c731baeba2f0ebbd2cdc444473475d2ea71f4db311917d0e96bb1fa68d49f36",
+      "fileSize": 794624,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/Condition/3c731baeba2f0ebbd2cdc444473475d2ea71f4db311917d0e96bb1fa68d49f36",
+      "cryptoKeySha256": "36d7dfff82d634cc863b1e3f092b2ae65eaca773a2e33199ba8953e195b59441",
       "cryptoKeyLength": 64
     },
     {
@@ -470,10 +470,10 @@
     },
     {
       "type": "Costume",
-      "fileName": "0e67c3e9d1391973b5504a05601911b9bb4f55ec9134f4c02f1877469c11b400",
+      "fileName": "2c1261a35c7e466701a05d3758defa504727625f57c2883b74428b9fcae38907",
       "fileSize": 77824,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/Costume/0e67c3e9d1391973b5504a05601911b9bb4f55ec9134f4c02f1877469c11b400",
-      "cryptoKeySha256": "1f737ffa8164ac66cdcdabccfdc72fc509e4fb2ca2f6ccc98e50a98c7f897b4d",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/Costume/2c1261a35c7e466701a05d3758defa504727625f57c2883b74428b9fcae38907",
+      "cryptoKeySha256": "59c014fa6bb4d3ee60510277ed7415e4dd952ed1125cea04a8987267f94295fe",
       "cryptoKeyLength": 64
     },
     {
@@ -494,18 +494,18 @@
     },
     {
       "type": "CustomPalettePresetLayoutGroup",
-      "fileName": "630b04243f9843e8b6090d893d60c159338e58605b59536919868fdc899a9662",
+      "fileName": "b5f89d6f5494dff05afab87226cbc7dbc6adb38aa38f6c1aff08f28f422316e3",
       "fileSize": 12288,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/CustomPalettePresetLayoutGroup/630b04243f9843e8b6090d893d60c159338e58605b59536919868fdc899a9662",
-      "cryptoKeySha256": "9e1ccbfd2fc243a1f689022af8c2f9cdae6393ad65fb450cab49cd44d2d7b8c7",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/CustomPalettePresetLayoutGroup/b5f89d6f5494dff05afab87226cbc7dbc6adb38aa38f6c1aff08f28f422316e3",
+      "cryptoKeySha256": "1bb49fc92c180f2d5772bd6ea25ea2556d4d48ddd9f0f7550ee6c818c19f6d9c",
       "cryptoKeyLength": 64
     },
     {
       "type": "Emblem",
-      "fileName": "3ec3e922cb252fb51e99b89e2fc4f234255acebfa62057dc17c489ad2024135b",
-      "fileSize": 462848,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/Emblem/3ec3e922cb252fb51e99b89e2fc4f234255acebfa62057dc17c489ad2024135b",
-      "cryptoKeySha256": "28a34105a5315830cbf944bf96fe94c5d4cd9be3683db466b635948d9051bf26",
+      "fileName": "6bde964260de81e529216a98d5cb5df24156aa77f6e83000125ccc6924b1c8b1",
+      "fileSize": 475136,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/Emblem/6bde964260de81e529216a98d5cb5df24156aa77f6e83000125ccc6924b1c8b1",
+      "cryptoKeySha256": "bd8a3db2283423c7e5aec5762e86416b1deb051332efdb4f65de019246ab4761",
       "cryptoKeyLength": 64
     },
     {
@@ -526,26 +526,26 @@
     },
     {
       "type": "ExchangeBooth",
-      "fileName": "b4ddfdecbc935ef48b69719f63154a7ffcb30f915aa0cd06b0456f8aeea8ac14",
+      "fileName": "9b2bc3d5841619e529c80326f1890ca1fea656d09956c861cccf6dbd3981218d",
       "fileSize": 69632,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/ExchangeBooth/b4ddfdecbc935ef48b69719f63154a7ffcb30f915aa0cd06b0456f8aeea8ac14",
-      "cryptoKeySha256": "1df1640b336e02b87026ee3f14f15ee03e2387f506b17000bb4b203dc7d4c831",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/ExchangeBooth/9b2bc3d5841619e529c80326f1890ca1fea656d09956c861cccf6dbd3981218d",
+      "cryptoKeySha256": "fd85f963ab9bffda585f0938c52949bc37e1b48f04b5d94cf1b8d41b4fa2de72",
       "cryptoKeyLength": 64
     },
     {
       "type": "ExchangeBoothFixedItem",
-      "fileName": "c8f5cf5c5a66a8c793b3d580e29ba208d2b8f2f8bb880e9492108eeea9babec0",
-      "fileSize": 634880,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/ExchangeBoothFixedItem/c8f5cf5c5a66a8c793b3d580e29ba208d2b8f2f8bb880e9492108eeea9babec0",
-      "cryptoKeySha256": "bf9d7fa43aa210ea5bd6294d38d041e5017e9bf98713a16a8802223a0bad954d",
+      "fileName": "511889f21ec9c966ae71ddb0fd8bbd27e1c8c833f2db43b2e3fdd37b25b89367",
+      "fileSize": 692224,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/ExchangeBoothFixedItem/511889f21ec9c966ae71ddb0fd8bbd27e1c8c833f2db43b2e3fdd37b25b89367",
+      "cryptoKeySha256": "0b0db3996c907c6d943a442e69436438f06cf29d01f6ec0313c1ed19546de4b8",
       "cryptoKeyLength": 64
     },
     {
       "type": "ExchangeBoothGroup",
-      "fileName": "5b6420024dbc9004587749ec5fbec5f3ab1b6630b6f30027897dc14ed9758bab",
+      "fileName": "d04fbf11db53f4951e68cf882be32178c01f9abca521c11007bf23bf7e5973b3",
       "fileSize": 32768,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/ExchangeBoothGroup/5b6420024dbc9004587749ec5fbec5f3ab1b6630b6f30027897dc14ed9758bab",
-      "cryptoKeySha256": "c87aea59bbd80512d9d61a9f49e8236e1aeb29a57c870a5852725751509d498e",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/ExchangeBoothGroup/d04fbf11db53f4951e68cf882be32178c01f9abca521c11007bf23bf7e5973b3",
+      "cryptoKeySha256": "bda95ed3439fb8abdbff77c729445e7ecda2589be52d352d90a0cb2ab861d563",
       "cryptoKeyLength": 64
     },
     {
@@ -566,10 +566,10 @@
     },
     {
       "type": "FacilityLevel",
-      "fileName": "7efe578e55355b24cc99860a187da79fe820b41853b12be3a26db5363853762d",
+      "fileName": "6cbdfc976a922382edb36cdf200ec3ffc82ae98c8983038eade62dd7faf18a13",
       "fileSize": 24576,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/FacilityLevel/7efe578e55355b24cc99860a187da79fe820b41853b12be3a26db5363853762d",
-      "cryptoKeySha256": "8430fde8f31b508655a8a54cce8a1e3c7a936ab616e567e53ce999ac611a7a16",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/FacilityLevel/6cbdfc976a922382edb36cdf200ec3ffc82ae98c8983038eade62dd7faf18a13",
+      "cryptoKeySha256": "15be5f4570db15bd1d566df29b5e378eb11a2c14ca9991849002100c74c1a580",
       "cryptoKeyLength": 64
     },
     {
@@ -582,10 +582,10 @@
     },
     {
       "type": "FeatureLock",
-      "fileName": "4a062dbc644a996daefceb22bd9d6a46fc644c302227cef2ad2059d725418cdf",
+      "fileName": "25cb027651320902015f7572a2f38b7a14ef8e64d81f5e37fd503fdd68c0eb1a",
       "fileSize": 16384,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/FeatureLock/4a062dbc644a996daefceb22bd9d6a46fc644c302227cef2ad2059d725418cdf",
-      "cryptoKeySha256": "46a5ce8569e166bb30423474ce6a2de5e0479698b94be418e0806ad3002be488",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/FeatureLock/25cb027651320902015f7572a2f38b7a14ef8e64d81f5e37fd503fdd68c0eb1a",
+      "cryptoKeySha256": "50db66f6444d4c791dd6c0e4a2e9494d88649a2186c1033deb4e889477f9072c",
       "cryptoKeyLength": 64
     },
     {
@@ -598,10 +598,10 @@
     },
     {
       "type": "Gacha",
-      "fileName": "db3fb31c99f897ea3a100468780eb862884d8848a21f22ca67a9c7b447df2610",
+      "fileName": "eb0db9a8d9dd8bf4937d71828d3c4aabb153a10082e6c934e123d5f3a3ddbd1c",
       "fileSize": 12288,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/Gacha/db3fb31c99f897ea3a100468780eb862884d8848a21f22ca67a9c7b447df2610",
-      "cryptoKeySha256": "9dc5a7525f07d1b29cf71aa3b2ba45fdc145a6bb9302bb285c65f21677e29ea1",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/Gacha/eb0db9a8d9dd8bf4937d71828d3c4aabb153a10082e6c934e123d5f3a3ddbd1c",
+      "cryptoKeySha256": "5fb3632ffac7a646eb6d1395d50478b1c7aedadc47b51e90515405fa5f3510b0",
       "cryptoKeyLength": 64
     },
     {
@@ -638,18 +638,18 @@
     },
     {
       "type": "GachaButton",
-      "fileName": "8e71b98f567f6c6afde21e72f504ea2982c162f2131d5babea681b88e05df0c5",
+      "fileName": "f5c3b834438e5a61b6d57d0bc182b182b1ddc2daf47f826782084d92bb36b5cc",
       "fileSize": 36864,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/GachaButton/8e71b98f567f6c6afde21e72f504ea2982c162f2131d5babea681b88e05df0c5",
-      "cryptoKeySha256": "4f7b35e51d6e81a4c4566f3fd049f9b425166ba2f7c4e193e46ba829149e379f",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/GachaButton/f5c3b834438e5a61b6d57d0bc182b182b1ddc2daf47f826782084d92bb36b5cc",
+      "cryptoKeySha256": "f1587d07cf5324381d6486851dfd45b5456f0c44d16c4be475cd40bdd1339503",
       "cryptoKeyLength": 64
     },
     {
       "type": "GachaPoint",
-      "fileName": "63827d95578df698b7acbe261b7fee115435e14055ab9c3f19c24b6ccfe7eab6",
+      "fileName": "005dbcae769480f0034898a9d304603695c64d5865be0c80c93a4c3c2efed061",
       "fileSize": 12288,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/GachaPoint/63827d95578df698b7acbe261b7fee115435e14055ab9c3f19c24b6ccfe7eab6",
-      "cryptoKeySha256": "f5fbf73c91c9c1c3c158d882723f53bdf568dd37cee8777d0504e89e70d800a5",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/GachaPoint/005dbcae769480f0034898a9d304603695c64d5865be0c80c93a4c3c2efed061",
+      "cryptoKeySha256": "0ecbe670f444863053fd8eae6302caaa43868b06f9dfd76db8956ee4ecd74822",
       "cryptoKeyLength": 64
     },
     {
@@ -670,10 +670,10 @@
     },
     {
       "type": "HelpContent",
-      "fileName": "52b41067e5bc3ee690a429e662e93a10889a49f14aa11d8523017229ce744674",
+      "fileName": "c950cd0cc17b7e678c58abd22e2ef002a0060b5189ca201c0e3e50c8da523925",
       "fileSize": 45056,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/HelpContent/52b41067e5bc3ee690a429e662e93a10889a49f14aa11d8523017229ce744674",
-      "cryptoKeySha256": "6922d1b467e0c0f116c872cc268a8dea78d94f5a724689bfc2e5bdb3439c0b78",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/HelpContent/c950cd0cc17b7e678c58abd22e2ef002a0060b5189ca201c0e3e50c8da523925",
+      "cryptoKeySha256": "13c885634db95a7ce7a8a5e930242802672da80ade43b00a9e25c5e37d29dc60",
       "cryptoKeyLength": 64
     },
     {
@@ -694,10 +694,10 @@
     },
     {
       "type": "Item",
-      "fileName": "c952c0c04c74687677a8ec288b398c0e7231fcd60c2ff256be8b12ea59700fc3",
+      "fileName": "368deb8730946637336d8c8a03381eec0471a93641ed810e8eea89763ac59d1c",
       "fileSize": 69632,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/Item/c952c0c04c74687677a8ec288b398c0e7231fcd60c2ff256be8b12ea59700fc3",
-      "cryptoKeySha256": "0052b0144334395cd79b723b2deec130cc4dfc290a4c673cd8002ebdef9d6a8e",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/Item/368deb8730946637336d8c8a03381eec0471a93641ed810e8eea89763ac59d1c",
+      "cryptoKeySha256": "1350b8ca7246ae72090ad200382703ddb77d1368e8b6af130dbc0ca27c7ac3ad",
       "cryptoKeyLength": 64
     },
     {
@@ -710,10 +710,10 @@
     },
     {
       "type": "ItemSelectableRewardBox",
-      "fileName": "365c71d32f750aa08cdd5fdc72d5ac027d01b5cc0f780e6385d8c8cfecaef52d",
-      "fileSize": 32768,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/ItemSelectableRewardBox/365c71d32f750aa08cdd5fdc72d5ac027d01b5cc0f780e6385d8c8cfecaef52d",
-      "cryptoKeySha256": "788bae62be33901fa5f316f4c9469a9cc32ae56824067db9214872d6a1245326",
+      "fileName": "afa478f7159bd106f732e8d20d8edd35f72ff2f0eb0d4c9e6c07a061d452da3b",
+      "fileSize": 45056,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/ItemSelectableRewardBox/afa478f7159bd106f732e8d20d8edd35f72ff2f0eb0d4c9e6c07a061d452da3b",
+      "cryptoKeySha256": "e2e8e55c8e54d1adb88975fe33921f3a8297cf7917bf361111ac6f268a28b84c",
       "cryptoKeyLength": 64
     },
     {
@@ -838,10 +838,10 @@
     },
     {
       "type": "LangCard_Eng",
-      "fileName": "1543f1072316ae27ac27ac698ee3dae6df5847858fa71f36e33f2b8c2841f04a",
+      "fileName": "9e6b7f36e4fb94ad563ac2446b7ddbdc2c3c2c8fc3850039237fcc659c13516e",
       "fileSize": 49152,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangCard_Eng/1543f1072316ae27ac27ac698ee3dae6df5847858fa71f36e33f2b8c2841f04a",
-      "cryptoKeySha256": "0c0699bd0a63ab2341ed7398716d6ebf5b4cf8b2fb1a9bb072705e69a08b667e",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangCard_Eng/9e6b7f36e4fb94ad563ac2446b7ddbdc2c3c2c8fc3850039237fcc659c13516e",
+      "cryptoKeySha256": "f3985db3a15bc5f1389583dcc49f7434385d9b3cce7a96b5459ab77db069cf3b",
       "cryptoKeyLength": 64
     },
     {
@@ -886,10 +886,10 @@
     },
     {
       "type": "LangCharacterVoice_Eng",
-      "fileName": "4543aa13af1f79912e869c0ca280e2af0f1251016eb4ec1a6fb75e3ab9f96e17",
-      "fileSize": 6090752,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangCharacterVoice_Eng/4543aa13af1f79912e869c0ca280e2af0f1251016eb4ec1a6fb75e3ab9f96e17",
-      "cryptoKeySha256": "4606ee4172b47e37706bafd0a0c79b5bc94d46501e33f8d30a7f1d6c7b642253",
+      "fileName": "34d040691a46620446ad910131b2cebad5b7f2a8564aa10ca1d69d9a877be11a",
+      "fileSize": 6119424,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangCharacterVoice_Eng/34d040691a46620446ad910131b2cebad5b7f2a8564aa10ca1d69d9a877be11a",
+      "cryptoKeySha256": "f96a2364109b43b170e76b48b205faaea1ae47fb9cef9d029cf731ae27738176",
       "cryptoKeyLength": 64
     },
     {
@@ -918,10 +918,10 @@
     },
     {
       "type": "LangClientCommon_Eng",
-      "fileName": "2ecd9c2e50ef9592fffae23bc73c85bdcbfd4a9c8260efc0b6c53293b1712760",
-      "fileSize": 167936,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangClientCommon_Eng/2ecd9c2e50ef9592fffae23bc73c85bdcbfd4a9c8260efc0b6c53293b1712760",
-      "cryptoKeySha256": "faa172889fd83ecb10749c5847835f56676bec62fce0bbd1816b6b114dd3ebf1",
+      "fileName": "26348354afb7431ff2e477ec40b8ea9c44e8bea4b052a446aa44190a4d7e86aa",
+      "fileSize": 176128,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangClientCommon_Eng/26348354afb7431ff2e477ec40b8ea9c44e8bea4b052a446aa44190a4d7e86aa",
+      "cryptoKeySha256": "7201de0e56dd69f24b44169688ffb2ec207441fac9a1ec21e863a81fa190eb9e",
       "cryptoKeyLength": 64
     },
     {
@@ -942,10 +942,10 @@
     },
     {
       "type": "LangCondition_Eng",
-      "fileName": "782e907aaca80800a2bc5ab93e4c2ba4d0adc65c60868a001092176779122ace",
+      "fileName": "c6d63989dad9314568c6842bd76decfff65d687174217eb2c90dab886e9ae8f8",
       "fileSize": 36864,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangCondition_Eng/782e907aaca80800a2bc5ab93e4c2ba4d0adc65c60868a001092176779122ace",
-      "cryptoKeySha256": "73b16ff0489efde823e8f97a7fd4eec5d049220d88506e9fcaf1b594085cd10d",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangCondition_Eng/c6d63989dad9314568c6842bd76decfff65d687174217eb2c90dab886e9ae8f8",
+      "cryptoKeySha256": "ece0333d252937351112459b9b15520b4a43068f35556a1d9c91239068d222fb",
       "cryptoKeyLength": 64
     },
     {
@@ -974,10 +974,10 @@
     },
     {
       "type": "LangCostume_Eng",
-      "fileName": "ae787a8e2ae84e520737d9e064172906ff68e2f41ea7a567ac755441a1668416",
+      "fileName": "6f79cca089ca82cc80c7a080fd62b6750c54b88ac818e8f41c4fc4a2c6159865",
       "fileSize": 40960,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangCostume_Eng/ae787a8e2ae84e520737d9e064172906ff68e2f41ea7a567ac755441a1668416",
-      "cryptoKeySha256": "0d923f0b2f0b1f31743c29e401ec24116a0a812eb731307604e7096c32765379",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangCostume_Eng/6f79cca089ca82cc80c7a080fd62b6750c54b88ac818e8f41c4fc4a2c6159865",
+      "cryptoKeySha256": "84eefb90e3e3cfb9f143bd908e8097c133e95556023ea76d5410c2150ec4d119",
       "cryptoKeyLength": 64
     },
     {
@@ -997,19 +997,11 @@
       "cryptoKeyLength": 64
     },
     {
-      "type": "LangCustomPalettePresetLayoutGroup_Eng",
-      "fileName": "cbd686271e2cc126c8e10b23e93a2d8c885f0f696e47dcbbf26c38f7fbde643d",
-      "fileSize": 12288,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangCustomPalettePresetLayoutGroup_Eng/cbd686271e2cc126c8e10b23e93a2d8c885f0f696e47dcbbf26c38f7fbde643d",
-      "cryptoKeySha256": "93f6f439cb0c1d42157e5e4d9b284ca7260d1550aec315d624453405ba904f6f",
-      "cryptoKeyLength": 64
-    },
-    {
       "type": "LangEmblem_Eng",
-      "fileName": "3e634d11fcf66c0cccae30e14744e16db6903aa285f66ccaa943b36edc4edef2",
-      "fileSize": 348160,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangEmblem_Eng/3e634d11fcf66c0cccae30e14744e16db6903aa285f66ccaa943b36edc4edef2",
-      "cryptoKeySha256": "7e43d065d77b97e54a40331491322269c26c4fa5bdce7f1cb6e6506d88fe2ddc",
+      "fileName": "6414346ade04015b93af266ec4d396704f0dc61569f5f7df2cb985da3ccc6e40",
+      "fileSize": 352256,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangEmblem_Eng/6414346ade04015b93af266ec4d396704f0dc61569f5f7df2cb985da3ccc6e40",
+      "cryptoKeySha256": "91e7eca88c02eccb14d2b82ecf4701b4686c68aaf3407728b7f8f297385bc838",
       "cryptoKeyLength": 64
     },
     {
@@ -1062,18 +1054,18 @@
     },
     {
       "type": "LangFeatureLock_Eng",
-      "fileName": "ed5545c543bbc22f82ade1a92f0d9f756cf38d0dff0187f30b004a9c97dcdd9f",
+      "fileName": "023f03040c38225658e3d7cbcf347106c508d1a046b972aab5b0e68b5783aa4a",
       "fileSize": 20480,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangFeatureLock_Eng/ed5545c543bbc22f82ade1a92f0d9f756cf38d0dff0187f30b004a9c97dcdd9f",
-      "cryptoKeySha256": "60fbf6357f2cb705e92466dfb8bbdf8d0b8a52ddf5881ee802331bfa877c94d0",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangFeatureLock_Eng/023f03040c38225658e3d7cbcf347106c508d1a046b972aab5b0e68b5783aa4a",
+      "cryptoKeySha256": "b47cf1182e8dec59f3a3545a1d2036946e7019b7f00a8c01941ab7b16dc07830",
       "cryptoKeyLength": 64
     },
     {
       "type": "LangGachaPoint_Eng",
-      "fileName": "08f45018edb96b36829c5e8bf4a1c9bdebd482456fce0f0322c1e4acc7779e6f",
+      "fileName": "b39a0bdf419571950b30a654c71f3e1c28c2e34a36db46071e17912a91e44319",
       "fileSize": 12288,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangGachaPoint_Eng/08f45018edb96b36829c5e8bf4a1c9bdebd482456fce0f0322c1e4acc7779e6f",
-      "cryptoKeySha256": "9f71f15f150119664e87af0440f5440d9fc60876023a5f01256ce5ed7d65c93f",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangGachaPoint_Eng/b39a0bdf419571950b30a654c71f3e1c28c2e34a36db46071e17912a91e44319",
+      "cryptoKeySha256": "4243f51300b3467f72d7c6db1570dc7512b9d9b2c0de09fa1993fd871ca3ed7b",
       "cryptoKeyLength": 64
     },
     {
@@ -1086,34 +1078,34 @@
     },
     {
       "type": "LangGeneratedLiveActiveSkillLevel_Eng",
-      "fileName": "5c65a86b9fd699e13b0d0c6bd08a9039364f297a96d74e7888ee62167a63cc78",
+      "fileName": "6ec3ccf9e5e447c0c119bda54a8d86bdc76d7491b1e3f3b524e22fdf157b7339",
       "fileSize": 172032,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangGeneratedLiveActiveSkillLevel_Eng/5c65a86b9fd699e13b0d0c6bd08a9039364f297a96d74e7888ee62167a63cc78",
-      "cryptoKeySha256": "01b5dac7a88cd7ecde5ac6ec67c2ca6005e81a2242f08af553de31511651bc4b",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangGeneratedLiveActiveSkillLevel_Eng/6ec3ccf9e5e447c0c119bda54a8d86bdc76d7491b1e3f3b524e22fdf157b7339",
+      "cryptoKeySha256": "347aef128693479846ae6da848d2977e9ef566cad4c2ba97037a0e966001e448",
       "cryptoKeyLength": 64
     },
     {
       "type": "LangGeneratedLiveLeaderSkill_Eng",
-      "fileName": "3debefa1c8f3b203690141df9ccf5ed022639915e96301c1726b33dc3189ea34",
+      "fileName": "2e8b30010d3d3f73f027165365de1ad2f1e5d5e7aa2c836719145385de26e7d8",
       "fileSize": 86016,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangGeneratedLiveLeaderSkill_Eng/3debefa1c8f3b203690141df9ccf5ed022639915e96301c1726b33dc3189ea34",
-      "cryptoKeySha256": "f9926f0c358382e43c2739debc95b0aaf4f8c739f436a2007527b6466b3ae4d8",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangGeneratedLiveLeaderSkill_Eng/2e8b30010d3d3f73f027165365de1ad2f1e5d5e7aa2c836719145385de26e7d8",
+      "cryptoKeySha256": "fa693e66847295895131105941f06a1f4f01671ffa85b127dd306c48c25be4c2",
       "cryptoKeyLength": 64
     },
     {
       "type": "LangGeneratedLivePassiveSkillEffect_Eng",
-      "fileName": "a5abb7e9c413e69a4536b9935a020600dce506687f8c76ffd3acafd1bbbe1daf",
-      "fileSize": 131072,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangGeneratedLivePassiveSkillEffect_Eng/a5abb7e9c413e69a4536b9935a020600dce506687f8c76ffd3acafd1bbbe1daf",
-      "cryptoKeySha256": "bca32b2a85304b6f2253249086d971bb63807986aa011413dae516036db7d0a1",
+      "fileName": "319e49ddab459c1867ffa78b250e2129837aa94409813c75ff5a1b1356e3b6a5",
+      "fileSize": 135168,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangGeneratedLivePassiveSkillEffect_Eng/319e49ddab459c1867ffa78b250e2129837aa94409813c75ff5a1b1356e3b6a5",
+      "cryptoKeySha256": "5f53df4d45216718ab47278101dfdc1d7a9948dc92618cda2e227cdcc4b480cd",
       "cryptoKeyLength": 64
     },
     {
       "type": "LangGeneratedLivePassiveSkillLevel_Eng",
-      "fileName": "01a9776058f6def21279b2b3094f321ddcc2c196f1269919cdba94761b57a580",
+      "fileName": "383bcf4f6bdb0a1c43b7abd4b92b2d21ec0109d2918f397ad366c52505c62a4e",
       "fileSize": 176128,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangGeneratedLivePassiveSkillLevel_Eng/01a9776058f6def21279b2b3094f321ddcc2c196f1269919cdba94761b57a580",
-      "cryptoKeySha256": "3317fc074354b864f73ac37cdfca32f9769756c5156b6323a2055b905ce99b96",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangGeneratedLivePassiveSkillLevel_Eng/383bcf4f6bdb0a1c43b7abd4b92b2d21ec0109d2918f397ad366c52505c62a4e",
+      "cryptoKeySha256": "e466d8260ae0e344e3903d4fe0d2bf56d51fe27d169b31ddcb78d278291d5720",
       "cryptoKeyLength": 64
     },
     {
@@ -1134,10 +1126,10 @@
     },
     {
       "type": "LangGeneratedLiveSpecialSkillLevel_Eng",
-      "fileName": "925efba898c481d66a9d3a662e0cb807930df9087d8e523ae48192f920f0c40a",
+      "fileName": "2ff2dbadea9d3f6c5a1b72ba74b4924eb0acc64cba7f25e1de9bea77bf2d4344",
       "fileSize": 163840,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangGeneratedLiveSpecialSkillLevel_Eng/925efba898c481d66a9d3a662e0cb807930df9087d8e523ae48192f920f0c40a",
-      "cryptoKeySha256": "c0504be664ca078bb3f40cb05676955673daf1ad0c50c0882d9f32517b018cfc",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangGeneratedLiveSpecialSkillLevel_Eng/2ff2dbadea9d3f6c5a1b72ba74b4924eb0acc64cba7f25e1de9bea77bf2d4344",
+      "cryptoKeySha256": "6f3a23cb8e4bc3d63bf08beb0af2bf91a53633abefa1e14d535d2ef81d2c8395",
       "cryptoKeyLength": 64
     },
     {
@@ -1182,10 +1174,10 @@
     },
     {
       "type": "LangHelpContent_Eng",
-      "fileName": "adcc7fd5ca5fa2fe7fd37dbfc8e241653e7a661dbb1c6b5dfb11c0297cf6b676",
-      "fileSize": 122880,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangHelpContent_Eng/adcc7fd5ca5fa2fe7fd37dbfc8e241653e7a661dbb1c6b5dfb11c0297cf6b676",
-      "cryptoKeySha256": "edb47077c0fdbd173ee1db5701f41e211094fb18331dc8566cdac6961ccf1c44",
+      "fileName": "349418c8c214e2c53c1027c9e25337cdbe60da4d3eede4611222c2f8c9783c37",
+      "fileSize": 135168,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangHelpContent_Eng/349418c8c214e2c53c1027c9e25337cdbe60da4d3eede4611222c2f8c9783c37",
+      "cryptoKeySha256": "e3b4d6a8e641fdb7ceb149223b62cd3bdf9bfe2e57af85c9bad1a9a041f96737",
       "cryptoKeyLength": 64
     },
     {
@@ -1214,10 +1206,10 @@
     },
     {
       "type": "LangItem_Eng",
-      "fileName": "07de614fd99b9d9e51f7f0990210499d74fa2b9c55a1f41e8f8165acd2a3b122",
+      "fileName": "554247634372c3df6e55ca7b09e7b56fec60d45c974a7010cf7f9b03cec41b13",
       "fileSize": 86016,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangItem_Eng/07de614fd99b9d9e51f7f0990210499d74fa2b9c55a1f41e8f8165acd2a3b122",
-      "cryptoKeySha256": "0c029b6b8692dc58c43426173671971cd62b08b7e918504bdca91d0395d84e86",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangItem_Eng/554247634372c3df6e55ca7b09e7b56fec60d45c974a7010cf7f9b03cec41b13",
+      "cryptoKeySha256": "c050ca2086979d42fdba8ce596d2207c354a64e7dfa02693dde47f663180f3e5",
       "cryptoKeyLength": 64
     },
     {
@@ -1254,10 +1246,10 @@
     },
     {
       "type": "LangLiveDialogueVoice_Eng",
-      "fileName": "34b4f5b0ed439a4e2eb86079f47e5f5f55a896282ab60635aaf77f38eee5a204",
-      "fileSize": 819200,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangLiveDialogueVoice_Eng/34b4f5b0ed439a4e2eb86079f47e5f5f55a896282ab60635aaf77f38eee5a204",
-      "cryptoKeySha256": "50f6c2117ddc8db06099ed63ab569def3b81895373807b427ed852f8326a50d6",
+      "fileName": "b7869ee5322a59aceaaec8eb2d55c82cdb4ac96e4091e4ac9db13cd7b14c7c07",
+      "fileSize": 823296,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangLiveDialogueVoice_Eng/b7869ee5322a59aceaaec8eb2d55c82cdb4ac96e4091e4ac9db13cd7b14c7c07",
+      "cryptoKeySha256": "de0355b28421211365c0a491149ca3a07c0230e1671e64bba01bad735ea57646",
       "cryptoKeyLength": 64
     },
     {
@@ -1406,18 +1398,18 @@
     },
     {
       "type": "LangMissionGroup_Eng",
-      "fileName": "6dcf96663340236afd45c73a397355b8a6e1ba51cabdfff71f3eebd016fe761d",
+      "fileName": "72568f1a184e2b45456edb61447fad50963f77e04c19c819269d22513758c674",
       "fileSize": 20480,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangMissionGroup_Eng/6dcf96663340236afd45c73a397355b8a6e1ba51cabdfff71f3eebd016fe761d",
-      "cryptoKeySha256": "cb46923e42e42d85d581e06871ad5708a761978a81b8bd87428e2bbb1a95c040",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangMissionGroup_Eng/72568f1a184e2b45456edb61447fad50963f77e04c19c819269d22513758c674",
+      "cryptoKeySha256": "7a902bd0860851a1aae5e62900b5327a8ad1bfde8f27cbf8d827d87d9d9dc935",
       "cryptoKeyLength": 64
     },
     {
       "type": "LangMission_Eng",
-      "fileName": "cddbbeb2b12ec5c128b5a0f2a5adadda8350437e25ca0e6157e7eccf30c91f41",
-      "fileSize": 581632,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangMission_Eng/cddbbeb2b12ec5c128b5a0f2a5adadda8350437e25ca0e6157e7eccf30c91f41",
-      "cryptoKeySha256": "e77da0e2640b9c8c9142f448d85022e29c9ee3ca7b9648e05f41801f0c0dceb4",
+      "fileName": "358b92e4171e4daefd61cee1686e3a872225dfe1c58d3e1d8b8f4e5c1caa5d47",
+      "fileSize": 593920,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangMission_Eng/358b92e4171e4daefd61cee1686e3a872225dfe1c58d3e1d8b8f4e5c1caa5d47",
+      "cryptoKeySha256": "c800ba7aa3f42be65debff84c38fa34f3b7bfe502b37572180f1928bac2ae15c",
       "cryptoKeyLength": 64
     },
     {
@@ -1438,18 +1430,18 @@
     },
     {
       "type": "LangMusicMv_Eng",
-      "fileName": "3ebd6c60156d3ffb58e4ee27914c841d9263a8ffdd0b1546fa5105f2ca6e0d9a",
+      "fileName": "21a5b542d6820dbe1e945c11ecd7e9e48f3c6ea9569c5526b7e5f8130fd7c8c3",
       "fileSize": 45056,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangMusicMv_Eng/3ebd6c60156d3ffb58e4ee27914c841d9263a8ffdd0b1546fa5105f2ca6e0d9a",
-      "cryptoKeySha256": "4ed484d7d7f5bca947a996174d0a1918e86ca3529e6a0f5d1c9e7adc57682300",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangMusicMv_Eng/21a5b542d6820dbe1e945c11ecd7e9e48f3c6ea9569c5526b7e5f8130fd7c8c3",
+      "cryptoKeySha256": "cf98582df63005848f3053001605a0dd710d84f90002d340814795ae137b79f6",
       "cryptoKeyLength": 64
     },
     {
       "type": "LangMusic_Eng",
-      "fileName": "8f3e9b0d263abacb5734c3f57d2dcb46e7f1f4ef5f684d6bd9a26ba52f5834bc",
-      "fileSize": 307200,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangMusic_Eng/8f3e9b0d263abacb5734c3f57d2dcb46e7f1f4ef5f684d6bd9a26ba52f5834bc",
-      "cryptoKeySha256": "75c943741d55605efb317bb0df84709e20c8b271ffdd0a66745f2959fcac0569",
+      "fileName": "a4756528b97e3766223dbcbfd1f366b095418ba9c87eb85bea1b2daf7bb0a86d",
+      "fileSize": 311296,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangMusic_Eng/a4756528b97e3766223dbcbfd1f366b095418ba9c87eb85bea1b2daf7bb0a86d",
+      "cryptoKeySha256": "dced27cea8d6e23970a666b3d4c9cba88ff5e6db5bbc5cd5160bcdf0f111023f",
       "cryptoKeyLength": 64
     },
     {
@@ -1462,10 +1454,10 @@
     },
     {
       "type": "LangParkEmotion_Eng",
-      "fileName": "a0b334aef1a03c73c1de53a8fec78649fa9379bae550748347bf1b049c8b0147",
-      "fileSize": 167936,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangParkEmotion_Eng/a0b334aef1a03c73c1de53a8fec78649fa9379bae550748347bf1b049c8b0147",
-      "cryptoKeySha256": "3c23b710f196d5d9b3ebd6eada9e95b6157288b47ae3344199105954218fa16a",
+      "fileName": "320af383661944d902a2c27158a5fb5f10864e240f9784af6e8ad40b3e23831c",
+      "fileSize": 180224,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangParkEmotion_Eng/320af383661944d902a2c27158a5fb5f10864e240f9784af6e8ad40b3e23831c",
+      "cryptoKeySha256": "4392422a3fc6eb25ea2063435b8f3341128474a1650abe7e43ab8af895b17c26",
       "cryptoKeyLength": 64
     },
     {
@@ -1590,10 +1582,10 @@
     },
     {
       "type": "LangPoster_Eng",
-      "fileName": "9670eea56e28e36bb71ab23aaf6bed411d4cba3fe3f7ecbacd35414cd5764282",
+      "fileName": "dfaa0b58c1271007b17a553d7a776b3e6137cb9a11be0963f3f6bf2f9d1e1fe7",
       "fileSize": 20480,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangPoster_Eng/9670eea56e28e36bb71ab23aaf6bed411d4cba3fe3f7ecbacd35414cd5764282",
-      "cryptoKeySha256": "ad351be0e0ba7209e96d8a97cf057f72096af0f8609801cb3f33ffd993b953a0",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangPoster_Eng/dfaa0b58c1271007b17a553d7a776b3e6137cb9a11be0963f3f6bf2f9d1e1fe7",
+      "cryptoKeySha256": "607696eb4c7f4ebf2795bf085630110b241da15f86aa5d629c92829c8cfb566b",
       "cryptoKeyLength": 64
     },
     {
@@ -1606,10 +1598,10 @@
     },
     {
       "type": "LangResourceObtainmentRoute_Eng",
-      "fileName": "8e06c98f23960cdba121936f43e5801f589f96504fc67ac16b216095119402a5",
+      "fileName": "b303117b03055231e35dec24b119ed7c46b38e2afd1698d66ca2edcec438a966",
       "fileSize": 32768,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangResourceObtainmentRoute_Eng/8e06c98f23960cdba121936f43e5801f589f96504fc67ac16b216095119402a5",
-      "cryptoKeySha256": "3f87e45761afa45487c8fe8b7f26a6b98c3dbe8672cbaf2fdb22c8ce5b559c68",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangResourceObtainmentRoute_Eng/b303117b03055231e35dec24b119ed7c46b38e2afd1698d66ca2edcec438a966",
+      "cryptoKeySha256": "f1c134156e852be02f3bb0b5176e972be75ee14b0856bcaab593de1327e2d308",
       "cryptoKeyLength": 64
     },
     {
@@ -1630,18 +1622,18 @@
     },
     {
       "type": "LangSdCostumeHairAccessory_Eng",
-      "fileName": "492ff41df0ff2f775ef3cf327deea3195d20711bfadbe1727025a2f292937dfe",
-      "fileSize": 114688,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangSdCostumeHairAccessory_Eng/492ff41df0ff2f775ef3cf327deea3195d20711bfadbe1727025a2f292937dfe",
-      "cryptoKeySha256": "eb9e9fe8b5b912e2863008299167b50f026e9672df6c07780c74d9a488a98f8b",
+      "fileName": "c97566a52499b1a7fa03ee971cf613d8506d3de49829dad3cdcd05c1191cd4c0",
+      "fileSize": 126976,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangSdCostumeHairAccessory_Eng/c97566a52499b1a7fa03ee971cf613d8506d3de49829dad3cdcd05c1191cd4c0",
+      "cryptoKeySha256": "000c718491605dbdb25032a6311812e462cbcb99102749828a82db4203314227",
       "cryptoKeyLength": 64
     },
     {
       "type": "LangSdCostume_Eng",
-      "fileName": "85b15fc64cfd85b27f152b0be1e8d3f68396efcfb800ed67b2d50d23cafccebe",
+      "fileName": "17ef8b04474af3060aa381e517b56ac30193504470b190c2bd0d7b655e39019c",
       "fileSize": 53248,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangSdCostume_Eng/85b15fc64cfd85b27f152b0be1e8d3f68396efcfb800ed67b2d50d23cafccebe",
-      "cryptoKeySha256": "85f72d291ee7d7f2c39d043d844b3e39a86550f8bee1308b9a4705b20844ed77",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangSdCostume_Eng/17ef8b04474af3060aa381e517b56ac30193504470b190c2bd0d7b655e39019c",
+      "cryptoKeySha256": "874709164dee963892a5ccff335733213432b9c14441f00095c2f26c669c0926",
       "cryptoKeyLength": 64
     },
     {
@@ -1734,18 +1726,18 @@
     },
     {
       "type": "LangTipsDetail_Eng",
-      "fileName": "0f63fc2fc4af8382320344683c67d27b6db971f8b279cde228a2c9e2340ab166",
-      "fileSize": 147456,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangTipsDetail_Eng/0f63fc2fc4af8382320344683c67d27b6db971f8b279cde228a2c9e2340ab166",
-      "cryptoKeySha256": "3df297b824226919696c539787547db1956c1bdf3c5ba7f825bf6cf8d85c5cb6",
+      "fileName": "9ed1338740fb3b005d872060fe3063559d46e0fccff69cdf14c65626d2f24eb1",
+      "fileSize": 155648,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangTipsDetail_Eng/9ed1338740fb3b005d872060fe3063559d46e0fccff69cdf14c65626d2f24eb1",
+      "cryptoKeySha256": "14c50cf95ca56ca8b51954e91a6ba3131f65119545ec9161a150113c5f87eceb",
       "cryptoKeyLength": 64
     },
     {
       "type": "LangTips_Eng",
-      "fileName": "c46201145348bf003e614f27103391829bcbc52f1ac764d5581bb417edf44b04",
-      "fileSize": 45056,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangTips_Eng/c46201145348bf003e614f27103391829bcbc52f1ac764d5581bb417edf44b04",
-      "cryptoKeySha256": "ca3cda415165ec0c44a51fc1e5228dce766479c7c6e168904df416c59c0357a5",
+      "fileName": "f7b663eb66ea23e546d3be1082467a47a87495caa046841708b2ad781960ed06",
+      "fileSize": 49152,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LangTips_Eng/f7b663eb66ea23e546d3be1082467a47a87495caa046841708b2ad781960ed06",
+      "cryptoKeySha256": "8fe94d5b5fac6450034df44863f8400857e9b2612421ad67addba4c9778c93e3",
       "cryptoKeyLength": 64
     },
     {
@@ -1782,10 +1774,10 @@
     },
     {
       "type": "LiveActiveSkill",
-      "fileName": "9d18f82c1546f856523d31b4f4891f12d56ceebc794dd8c99e8b6dc11d21a84d",
+      "fileName": "4762d2f869d774172e32ab66bae7c10f781b3efe9e1b9854b21bb96399fcc230",
       "fileSize": 49152,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LiveActiveSkill/9d18f82c1546f856523d31b4f4891f12d56ceebc794dd8c99e8b6dc11d21a84d",
-      "cryptoKeySha256": "309ed2ff00895372c4d3e80425b736a3408c8b33883563308637f6ca8523a495",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LiveActiveSkill/4762d2f869d774172e32ab66bae7c10f781b3efe9e1b9854b21bb96399fcc230",
+      "cryptoKeySha256": "3d6484b26888cdd833673945924b34ba96a22d3761c2058a4714df4296e96b90",
       "cryptoKeyLength": 64
     },
     {
@@ -1798,10 +1790,10 @@
     },
     {
       "type": "LiveActiveSkillLevel",
-      "fileName": "0f420fefb21a736d4fa9af49c02313de4c4f5cd03ad6bc7a6a0295836de81f05",
-      "fileSize": 163840,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LiveActiveSkillLevel/0f420fefb21a736d4fa9af49c02313de4c4f5cd03ad6bc7a6a0295836de81f05",
-      "cryptoKeySha256": "2c4a1cc31e7f04534c0cb0496ed2d46351bfd13395b7cc6beda4cb833ec65da7",
+      "fileName": "97c790a657954a5c9d5ac6437f72bb4fce0bb4410e14b12a5105ea0a39f3eef4",
+      "fileSize": 167936,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LiveActiveSkillLevel/97c790a657954a5c9d5ac6437f72bb4fce0bb4410e14b12a5105ea0a39f3eef4",
+      "cryptoKeySha256": "9167c49bd954f7522fb666146e2ceb3a48804cb2e7fd069924fad560380af438",
       "cryptoKeyLength": 64
     },
     {
@@ -1846,26 +1838,26 @@
     },
     {
       "type": "LiveDialogueVoice",
-      "fileName": "b150abebad4f37a2ef0562e338d1fb99ff55835b20628c4ff8d2b5fca293e8cc",
-      "fileSize": 1200128,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LiveDialogueVoice/b150abebad4f37a2ef0562e338d1fb99ff55835b20628c4ff8d2b5fca293e8cc",
-      "cryptoKeySha256": "cb5eab15c480c5e748f7b3366bae8a0b971c1941b7eeb2a3dc264b03e4fcde2a",
+      "fileName": "0a442a2f05c0f5c85a940b4cbc7ad9d0582f1de858ad0473e17f64b116fb0290",
+      "fileSize": 1204224,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LiveDialogueVoice/0a442a2f05c0f5c85a940b4cbc7ad9d0582f1de858ad0473e17f64b116fb0290",
+      "cryptoKeySha256": "a7c801f82df77036c6f247f0df26061c5f7d586f58249214881911f9c9d73675",
       "cryptoKeyLength": 64
     },
     {
       "type": "LiveDialogueVoiceCharacter",
-      "fileName": "d66e5b676ab1b4a9ef53839bf364e7ce5e0e71f6c0fbf7ca32ee5944dfc48c24",
-      "fileSize": 1523712,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LiveDialogueVoiceCharacter/d66e5b676ab1b4a9ef53839bf364e7ce5e0e71f6c0fbf7ca32ee5944dfc48c24",
-      "cryptoKeySha256": "00b288dffa03b5ab1d553803faa7d4b6f919a40d2ef118f90b6e732a517334b4",
+      "fileName": "06c03f4b6ea970d77517275a9b517fa09f31465543d46f87ec5b9df9fde462ed",
+      "fileSize": 1531904,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LiveDialogueVoiceCharacter/06c03f4b6ea970d77517275a9b517fa09f31465543d46f87ec5b9df9fde462ed",
+      "cryptoKeySha256": "3b670a541e5e6106201e5f4240aa1e8f06e2b7fa315ee26c3a2713dcba882989",
       "cryptoKeyLength": 64
     },
     {
       "type": "LiveLeaderSkill",
-      "fileName": "ecaa472b43e369e019f79370daa164ff200aa4ef32cc81fa5a747c2095a3e980",
+      "fileName": "11cd942fcad826479e210e3e223009afaa6f4e7e455fbcd813b9b0b5558089a0",
       "fileSize": 98304,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LiveLeaderSkill/ecaa472b43e369e019f79370daa164ff200aa4ef32cc81fa5a747c2095a3e980",
-      "cryptoKeySha256": "a6652dded83ff6b813f8feac165631947f88b805a1564f3b7743652697f5d6ca",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LiveLeaderSkill/11cd942fcad826479e210e3e223009afaa6f4e7e455fbcd813b9b0b5558089a0",
+      "cryptoKeySha256": "e18517ca2c2ffc1a3a7c407572f00f4e0ddb9c9b86d1c4f897966c463dbc17b2",
       "cryptoKeyLength": 64
     },
     {
@@ -1926,26 +1918,26 @@
     },
     {
       "type": "LivePassiveSkill",
-      "fileName": "c8412d5fefd5c78cb24fee733485ef37e09767f15a554fea05c5bc0992969eb6",
+      "fileName": "977f594b47fd5c5f6f2453b359ebc2d5a9f5537bb8fa3e910561f354e862c995",
       "fileSize": 49152,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LivePassiveSkill/c8412d5fefd5c78cb24fee733485ef37e09767f15a554fea05c5bc0992969eb6",
-      "cryptoKeySha256": "6a9fc7a0edc692d7c9d3b3017dcdc807bc8b9c4e3da1ec9beae176c0b23391fa",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LivePassiveSkill/977f594b47fd5c5f6f2453b359ebc2d5a9f5537bb8fa3e910561f354e862c995",
+      "cryptoKeySha256": "d683e34e590cb42b246b2a1df1c3859d8a5e23631f22caccb25e48931013a2e6",
       "cryptoKeyLength": 64
     },
     {
       "type": "LivePassiveSkillEffect",
-      "fileName": "4fc086600049bcf190b6eb2f63f83922b533c02ff061440afa608a48c3ce0974",
-      "fileSize": 143360,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LivePassiveSkillEffect/4fc086600049bcf190b6eb2f63f83922b533c02ff061440afa608a48c3ce0974",
-      "cryptoKeySha256": "73b099037464043f28fabef5ac01c05c1764afa0f5c84cc77f0fcbea88e7a0a8",
+      "fileName": "701c12e12d1424a1980fb2b8f3a3538b5927fb74757f361cfc8491011aad8c2c",
+      "fileSize": 147456,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LivePassiveSkillEffect/701c12e12d1424a1980fb2b8f3a3538b5927fb74757f361cfc8491011aad8c2c",
+      "cryptoKeySha256": "618d1b1cc203c004093f9a02bc013781acc139fadbe0b4dd83bdb58ceeb04d1b",
       "cryptoKeyLength": 64
     },
     {
       "type": "LivePassiveSkillLevel",
-      "fileName": "7483ceacb46ce64aef0a1514d0da8e5191c3c930822001b3c2f25da5d60d58de",
+      "fileName": "2585a0ae912031834a15932b9af8ac6803fd3433fd9e62da33d8882c24f08879",
       "fileSize": 188416,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LivePassiveSkillLevel/7483ceacb46ce64aef0a1514d0da8e5191c3c930822001b3c2f25da5d60d58de",
-      "cryptoKeySha256": "0883a375caff1e21e7353e929b3797e2506241925e72ddcb8122fb65ca4ce5d4",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LivePassiveSkillLevel/2585a0ae912031834a15932b9af8ac6803fd3433fd9e62da33d8882c24f08879",
+      "cryptoKeySha256": "7af034515972af2c148e102fa278867da44c349b384f64369cab5a104c4257f7",
       "cryptoKeyLength": 64
     },
     {
@@ -2022,34 +2014,34 @@
     },
     {
       "type": "LiveSpecialCardDialogue",
-      "fileName": "22d616acaa10e3f92802903153506f378c51b2c4b5589f73dc14c793e334c673",
-      "fileSize": 106496,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LiveSpecialCardDialogue/22d616acaa10e3f92802903153506f378c51b2c4b5589f73dc14c793e334c673",
-      "cryptoKeySha256": "cfae2506e480097e6c9677e51a517242875e6a652d89887839a024de751f29a1",
+      "fileName": "a7c7eb00b78a263b205be0528e6ccaf905742c63b98361badaa7afa1bd612912",
+      "fileSize": 110592,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LiveSpecialCardDialogue/a7c7eb00b78a263b205be0528e6ccaf905742c63b98361badaa7afa1bd612912",
+      "cryptoKeySha256": "d5438a68e07e059ba70c370b1781d56369f58311be2df5f4ceb2bddf0cad5c51",
       "cryptoKeyLength": 64
     },
     {
       "type": "LiveSpecialCostumeDialogue",
-      "fileName": "90be4c7d4d49b57050c34cbdff38c1d1e6df7c39bfaf4f9583486acd3c28e758",
-      "fileSize": 98304,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LiveSpecialCostumeDialogue/90be4c7d4d49b57050c34cbdff38c1d1e6df7c39bfaf4f9583486acd3c28e758",
-      "cryptoKeySha256": "66dd3f6365a83a2e8076546c3d39a808e4b1c292ef535baf5e408bc6605a91c7",
+      "fileName": "c5fbc51732ab8f7a8692a5f9d34412c71e78e92c84a6103ec7ecdd54174c1814",
+      "fileSize": 102400,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LiveSpecialCostumeDialogue/c5fbc51732ab8f7a8692a5f9d34412c71e78e92c84a6103ec7ecdd54174c1814",
+      "cryptoKeySha256": "2b3ec90f72c9566a0bf6e510aa5ef4f2a028c6d79505b93b2bcbb92cd2f8e8d6",
       "cryptoKeyLength": 64
     },
     {
       "type": "LiveSpecialSkill",
-      "fileName": "514b53d6277df85e3ebbe5f93e5f0154b50e7b55f2894bf084ddd51a672385cb",
+      "fileName": "1f3f92b6265b7e96449cbe2716be91202b07880ed27f504c55638340424c68ff",
       "fileSize": 49152,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LiveSpecialSkill/514b53d6277df85e3ebbe5f93e5f0154b50e7b55f2894bf084ddd51a672385cb",
-      "cryptoKeySha256": "bcdf68ceb648143aa8fb97e08a1184d4b49092c048f509a4ffa4b6633979d168",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LiveSpecialSkill/1f3f92b6265b7e96449cbe2716be91202b07880ed27f504c55638340424c68ff",
+      "cryptoKeySha256": "7daa30a70b84d677a5cf00b74195b38db05e0b2652cdb8f582bc35d92ab76fef",
       "cryptoKeyLength": 64
     },
     {
       "type": "LiveSpecialSkillLevel",
-      "fileName": "eaea102617f4d9671739c044605ee82603ba889cc5083a630b5d2225db7fed52",
+      "fileName": "5f9b926894f060c3176e5940fade3d65489223694b9d79c02ba482de132af0cd",
       "fileSize": 172032,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/LiveSpecialSkillLevel/eaea102617f4d9671739c044605ee82603ba889cc5083a630b5d2225db7fed52",
-      "cryptoKeySha256": "199c717211ebe530768a4a052c8d600bc328780fcc9a5a5ec3b3c25950cfcb05",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LiveSpecialSkillLevel/5f9b926894f060c3176e5940fade3d65489223694b9d79c02ba482de132af0cd",
+      "cryptoKeySha256": "b68e1122f44c1cc972156f626001b2b48c2d52379acfd69db651184448c96b34",
       "cryptoKeyLength": 64
     },
     {
@@ -2058,6 +2050,22 @@
       "fileSize": 12288,
       "downloadUrl": "https://static.game-hololive-dreams.com/master/LiveTower/9d2ae81dbdc48bad59a003719b922e1ba631e9ee287bcdbf554ec979c6cb1526",
       "cryptoKeySha256": "731c221644f106cd77d976c6bcc43797f637f948d03e41915205dc06a9980130",
+      "cryptoKeyLength": 64
+    },
+    {
+      "type": "LiveTowerExtraStage",
+      "fileName": "9376062157c7f1df2d2bbb682a3267cff5d5b1d50ff025110e91e3d15b03e1a3",
+      "fileSize": 12288,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LiveTowerExtraStage/9376062157c7f1df2d2bbb682a3267cff5d5b1d50ff025110e91e3d15b03e1a3",
+      "cryptoKeySha256": "ca8fa0b991e4cb1f6f16c796ab7e02607bd135114bbc4f6d0f15235889bbb70e",
+      "cryptoKeyLength": 64
+    },
+    {
+      "type": "LiveTowerExtraStageRotation",
+      "fileName": "ca17a85a5ef69d0e02de2aaec8db1745bc2754cd94251de84598eef90d727a7d",
+      "fileSize": 12288,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/LiveTowerExtraStageRotation/ca17a85a5ef69d0e02de2aaec8db1745bc2754cd94251de84598eef90d727a7d",
+      "cryptoKeySha256": "dcbf9f7ac5724e7884f70acb6fd72cb9a6784b0418d95356a66e375508996db3",
       "cryptoKeyLength": 64
     },
     {
@@ -2182,66 +2190,66 @@
     },
     {
       "type": "Mission",
-      "fileName": "fd4918c5eba2e079601d6a10e54faf260c082aa4206515902b71554b6da6b71c",
-      "fileSize": 950272,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/Mission/fd4918c5eba2e079601d6a10e54faf260c082aa4206515902b71554b6da6b71c",
-      "cryptoKeySha256": "b150d5ad0652db36a0130253fb94cc8fa1ee9e2868b919c5848680bee65ca27c",
+      "fileName": "7950a3927b0e751b268393fcdbcdf018f9e6b3495d0cbacccd408e875713bca8",
+      "fileSize": 970752,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/Mission/7950a3927b0e751b268393fcdbcdf018f9e6b3495d0cbacccd408e875713bca8",
+      "cryptoKeySha256": "6adc4c01bee31eac5e5a311e4d2603578407df105ff6316d53b5886223b4524a",
       "cryptoKeyLength": 64
     },
     {
       "type": "MissionGroup",
-      "fileName": "6128686f6112072af01a82fc02f6d44cedfb138218e42b35263fb7c1a0840b45",
+      "fileName": "ee2b29c81f7e3f41270970884f4c15598b057e48556317be0d1dfe8a5f6f8a45",
       "fileSize": 24576,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/MissionGroup/6128686f6112072af01a82fc02f6d44cedfb138218e42b35263fb7c1a0840b45",
-      "cryptoKeySha256": "ca88771a0ec86a9e29495a4f8954757bfa75969e2f12c3c4c30ef6254e1b1b6a",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/MissionGroup/ee2b29c81f7e3f41270970884f4c15598b057e48556317be0d1dfe8a5f6f8a45",
+      "cryptoKeySha256": "60f9d9a73e09936c4daad97ef6cef1ce950b2798e8c33f15b33ec25aedc7539b",
       "cryptoKeyLength": 64
     },
     {
       "type": "MissionPass",
-      "fileName": "c0b4f0c25de70e3af103b3151a278c5687c59b7c124da700644254e18da45e28",
-      "fileSize": 53248,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/MissionPass/c0b4f0c25de70e3af103b3151a278c5687c59b7c124da700644254e18da45e28",
-      "cryptoKeySha256": "8a324c96d8aa4a79ad6ef2423eb897c2fadb5531229023933ac756a4ac42e26d",
+      "fileName": "703e150efb7c0062ea424c55eaee6a89449a8e3a1648fd482ed137fd14604271",
+      "fileSize": 61440,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/MissionPass/703e150efb7c0062ea424c55eaee6a89449a8e3a1648fd482ed137fd14604271",
+      "cryptoKeySha256": "3be9002f86d2499ebe33fd98ba17032c4b5ac6a580f52076cdaba75ba3939642",
       "cryptoKeyLength": 64
     },
     {
       "type": "MissionPassLevel",
-      "fileName": "c0ae28c2450ee1bf74e18ed00c9bbbb4115b0bd1a75379f6a72b82e652250061",
-      "fileSize": 90112,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/MissionPassLevel/c0ae28c2450ee1bf74e18ed00c9bbbb4115b0bd1a75379f6a72b82e652250061",
-      "cryptoKeySha256": "b00e5a25c612ecfe4f48529018697dea3aabf28ec597a01a0affc419db3a0bc0",
+      "fileName": "3fc9464a05f9c9326e038ff35606c37e54c83ce3cf8149d41f896203277b28e9",
+      "fileSize": 106496,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/MissionPassLevel/3fc9464a05f9c9326e038ff35606c37e54c83ce3cf8149d41f896203277b28e9",
+      "cryptoKeySha256": "4a022dc1de9aa971e74c2745c462192b3c826a81446ca04a02c5d316e3375f6e",
       "cryptoKeyLength": 64
     },
     {
       "type": "MissionPassPoint",
-      "fileName": "a6394d73b8b229d39f45d42e3751f7fa50df570fc83b68b67d26b3bdcd6e9c0a",
+      "fileName": "95edc3badce2e277771f65e969d9bb23b96a9fbc495913465c0acda1bdb5cbd5",
       "fileSize": 12288,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/MissionPassPoint/a6394d73b8b229d39f45d42e3751f7fa50df570fc83b68b67d26b3bdcd6e9c0a",
-      "cryptoKeySha256": "5e849540c5a6ae20308fce1531c9967fec8f43b1363ca26fd2577207d789edc6",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/MissionPassPoint/95edc3badce2e277771f65e969d9bb23b96a9fbc495913465c0acda1bdb5cbd5",
+      "cryptoKeySha256": "6fefd846e755354bccd4c4e269c0ab0de4f2d0bbb5ec07eb2c45e5b031ec0ce9",
       "cryptoKeyLength": 64
     },
     {
       "type": "MissionProgress",
-      "fileName": "c7c0b5934eca7ae9c58cec24cc0d3b63885c6af739fbc0b6d87f262d4f68f990",
-      "fileSize": 3276800,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/MissionProgress/c7c0b5934eca7ae9c58cec24cc0d3b63885c6af739fbc0b6d87f262d4f68f990",
-      "cryptoKeySha256": "58dc0b04ee16b4271e4e8a69b7f1f02a3ac883fc3433e8b51da2ac5f868ba6e0",
+      "fileName": "8a9c7eda8b856e178bb89a38774100f2605429ddf2a3e0b4e5ea357de1ba467d",
+      "fileSize": 3325952,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/MissionProgress/8a9c7eda8b856e178bb89a38774100f2605429ddf2a3e0b4e5ea357de1ba467d",
+      "cryptoKeySha256": "e52e56596dec1e6e8b533b93624868239a38f8090b656318cad301fa53ae3a80",
       "cryptoKeyLength": 64
     },
     {
       "type": "MissionTypeDefaultNavigation",
-      "fileName": "eed971978af9d9e50a9733a32b9cd5fc75687df696c9336b41824a07adbb9219",
+      "fileName": "21cb4a81d22e0431bda1518ddb711af09cdb590bca4f84305c6a12abda1cc727",
       "fileSize": 8192,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/MissionTypeDefaultNavigation/eed971978af9d9e50a9733a32b9cd5fc75687df696c9336b41824a07adbb9219",
-      "cryptoKeySha256": "0c1ac5a3a9cd50403767f985832de04af9bdc251a9f6a947093b9d8f5f92dc24",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/MissionTypeDefaultNavigation/21cb4a81d22e0431bda1518ddb711af09cdb590bca4f84305c6a12abda1cc727",
+      "cryptoKeySha256": "4f0be42bd9a9c186d9d71837d58d4a4b4b252ab5852ce6fedb54f10aff6d6765",
       "cryptoKeyLength": 64
     },
     {
       "type": "Music",
-      "fileName": "2eb9ed4e2148456871a01f26ab2330dd120ab7b1e9d1bf1f94ca5c9edc71c6fa",
+      "fileName": "13282117e85ff6d442d5fd08c719144366ae0585a12a014246b0190fbc7c1cf3",
       "fileSize": 151552,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/Music/2eb9ed4e2148456871a01f26ab2330dd120ab7b1e9d1bf1f94ca5c9edc71c6fa",
-      "cryptoKeySha256": "eb76f14ad8bc84c0ffa18ce1b6debb99331a146acaddc5662c8427a308ed6c8f",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/Music/13282117e85ff6d442d5fd08c719144366ae0585a12a014246b0190fbc7c1cf3",
+      "cryptoKeySha256": "a1e94d18d968f0084f735e73ea99cd580ab4d971ae91de19a51affa0f82852a7",
       "cryptoKeyLength": 64
     },
     {
@@ -2254,18 +2262,18 @@
     },
     {
       "type": "MusicDifficulty",
-      "fileName": "cf6584fe7bb63b186409b919925e46a1fd77ba97f7522fad07b819aef8029bde",
+      "fileName": "bf83633c729482a619cd63de0de8acedef94925f3d121fba08856d362714f9a8",
       "fileSize": 77824,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/MusicDifficulty/cf6584fe7bb63b186409b919925e46a1fd77ba97f7522fad07b819aef8029bde",
-      "cryptoKeySha256": "31dd1bbaa32db8e8f7392fe424de477a17e1e8842bce3c171b273c5f9b316751",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/MusicDifficulty/bf83633c729482a619cd63de0de8acedef94925f3d121fba08856d362714f9a8",
+      "cryptoKeySha256": "85b50b1824efb142dee54385b6741acc5d141ccf6d565150dd4eb3ea28f84b48",
       "cryptoKeyLength": 64
     },
     {
       "type": "MusicDifficultyChart",
-      "fileName": "fc89ddbf72d60d1864dc57c7edb36132615f123a7aa50bd305948225ad3bfbbe",
+      "fileName": "4714991498c40bae454e174a97977436fbd605bcc080b1f8c89b6609391e95e4",
       "fileSize": 65536,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/MusicDifficultyChart/fc89ddbf72d60d1864dc57c7edb36132615f123a7aa50bd305948225ad3bfbbe",
-      "cryptoKeySha256": "675f70ee626831ea8b1eada0c95659ece5991c44f39417c6a47ae09e1c73810a",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/MusicDifficultyChart/4714991498c40bae454e174a97977436fbd605bcc080b1f8c89b6609391e95e4",
+      "cryptoKeySha256": "affe54f052653314baf9ce005583870f82d1569c08376593a2407c574c5e994f",
       "cryptoKeyLength": 64
     },
     {
@@ -2286,10 +2294,10 @@
     },
     {
       "type": "MusicMv",
-      "fileName": "ae49b65fb66c9ec4acba24146e79b53886ae2c6f590d2a7afa45a2583424984e",
+      "fileName": "14309ae1e8867ff3251ca46a58857d764cc1542ea1d959054afb86ce944f213a",
       "fileSize": 81920,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/MusicMv/ae49b65fb66c9ec4acba24146e79b53886ae2c6f590d2a7afa45a2583424984e",
-      "cryptoKeySha256": "7d1902ada6901f2267bcea8742ae53fda06645b224ceb9ca627371c170e4e20f",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/MusicMv/14309ae1e8867ff3251ca46a58857d764cc1542ea1d959054afb86ce944f213a",
+      "cryptoKeySha256": "621c263c6188a989ac40c3d6d0dde21d02e8edbe2ffb619e6904ec321d4140f3",
       "cryptoKeyLength": 64
     },
     {
@@ -2302,10 +2310,10 @@
     },
     {
       "type": "MusicStartupNotification",
-      "fileName": "c646f875dba87ef38c843245afcf11e01d77ab72fc9f08bfea758a8cedc26481",
-      "fileSize": 32768,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/MusicStartupNotification/c646f875dba87ef38c843245afcf11e01d77ab72fc9f08bfea758a8cedc26481",
-      "cryptoKeySha256": "8aa5ccb33c4dee9f8ebdb10f11a659c2fa8ae9fe627327c26055523e1a8483c1",
+      "fileName": "b89e8b84f2b6c7322934ebd58294f286ed9340c17ce8a320ca5a30937a237eca",
+      "fileSize": 36864,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/MusicStartupNotification/b89e8b84f2b6c7322934ebd58294f286ed9340c17ce8a320ca5a30937a237eca",
+      "cryptoKeySha256": "0509a92d87acd06477dab5303f97beb2e4573450f4632c7eeea1ef0b1518f309",
       "cryptoKeyLength": 64
     },
     {
@@ -2342,10 +2350,10 @@
     },
     {
       "type": "ParkEmotion",
-      "fileName": "25f8cdccaa2c4e2bc47c39d0b2a822f32a77136c563d56150a88bfb433231c7e",
-      "fileSize": 339968,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/ParkEmotion/25f8cdccaa2c4e2bc47c39d0b2a822f32a77136c563d56150a88bfb433231c7e",
-      "cryptoKeySha256": "c64c05a3205c3348d68ca4984aed9660fbb235be74b595c8b855cedf050c3516",
+      "fileName": "94d102fabf4f9187de132a692bd228e2500606a27a5455514269b926b4d51d96",
+      "fileSize": 360448,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/ParkEmotion/94d102fabf4f9187de132a692bd228e2500606a27a5455514269b926b4d51d96",
+      "cryptoKeySha256": "cf7a56574d6d0a7a4e27ceef9358a892cf9be8d75ecf1ca9bde1aa157aabd987",
       "cryptoKeyLength": 64
     },
     {
@@ -2454,10 +2462,10 @@
     },
     {
       "type": "ParkHighLow",
-      "fileName": "f86529957dddb365dea2d1adc793ad2673cf3e001658402479e672fb7b2cbc42",
+      "fileName": "3ca1cae5a8c0f694bae436371a47255b0393d3cfd7a2e5100374085444693d2b",
       "fileSize": 12288,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/ParkHighLow/f86529957dddb365dea2d1adc793ad2673cf3e001658402479e672fb7b2cbc42",
-      "cryptoKeySha256": "e11a0ce446467886adedef010d27746a4eaf87dfcfe2dfaf7d4bd5bcdc2ec885",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/ParkHighLow/3ca1cae5a8c0f694bae436371a47255b0393d3cfd7a2e5100374085444693d2b",
+      "cryptoKeySha256": "e0a8d5ebdcbdf9b5dfb53bdcaeb2263fa7829f93d6daf57d9cfb965099ea9e0a",
       "cryptoKeyLength": 64
     },
     {
@@ -2518,10 +2526,10 @@
     },
     {
       "type": "ParkPermanenceAction",
-      "fileName": "67c570c19bf7b49e04df96b6de114295156b6a10d6064385b55853172b97bffe",
-      "fileSize": 45056,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/ParkPermanenceAction/67c570c19bf7b49e04df96b6de114295156b6a10d6064385b55853172b97bffe",
-      "cryptoKeySha256": "12b0bd55356bdcb731525ebb39b647d7524b5d10ab191bf40b1033be27c69d46",
+      "fileName": "89e7edd36a7d444cf86c43bb7b697e84dd77aabe114262b5e95c914573fcd0e7",
+      "fileSize": 40960,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/ParkPermanenceAction/89e7edd36a7d444cf86c43bb7b697e84dd77aabe114262b5e95c914573fcd0e7",
+      "cryptoKeySha256": "15543780de6da900a68525f56a8baec971b1de37db70ec59a72d2cb995233812",
       "cryptoKeyLength": 64
     },
     {
@@ -2622,10 +2630,10 @@
     },
     {
       "type": "ParkQuestLive",
-      "fileName": "d48a41a49350052a363588ee2a7456cf3f3850a05f0655182be41b0d95c2566b",
+      "fileName": "57e2b88bd92d554957e25088694df84fb182b9282e2c79a234d28ade9bcec9a2",
       "fileSize": 40960,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/ParkQuestLive/d48a41a49350052a363588ee2a7456cf3f3850a05f0655182be41b0d95c2566b",
-      "cryptoKeySha256": "d0384229e38a99e6f1be1c65f1d184856176be7c342939ee34068d6a2ca50c7b",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/ParkQuestLive/57e2b88bd92d554957e25088694df84fb182b9282e2c79a234d28ade9bcec9a2",
+      "cryptoKeySha256": "9c2758559075a72d863f985842588ee6f0cb6084ed755a521fb69fb05c6db19b",
       "cryptoKeyLength": 64
     },
     {
@@ -2710,10 +2718,10 @@
     },
     {
       "type": "ParkTalkFreeGrouping",
-      "fileName": "2458cc73955c9e3270705911b58172017d4238bf8df1710684aab3eeb7c0a772",
+      "fileName": "fe8413f97151393821c98e480aacdb42c518975248d00ffe4c88698473f71b49",
       "fileSize": 65536,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/ParkTalkFreeGrouping/2458cc73955c9e3270705911b58172017d4238bf8df1710684aab3eeb7c0a772",
-      "cryptoKeySha256": "01ca3af5638170d326fab8f2169ade6489adff8fc3c2fc9a084a3b79a7e8ff0e",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/ParkTalkFreeGrouping/fe8413f97151393821c98e480aacdb42c518975248d00ffe4c88698473f71b49",
+      "cryptoKeySha256": "54db76cb1fb983798a6e8ecf6fd9d1e3625c284286c84143ca2f520fe0abd07b",
       "cryptoKeyLength": 64
     },
     {
@@ -2758,10 +2766,10 @@
     },
     {
       "type": "Poster",
-      "fileName": "c9c8dd341f02ece475dd2ed7bba31c2e63ed9b216a3423043b8ff7bd63b9fa6f",
+      "fileName": "406eac43aa91f78169d8de90f17034b47d5891fcb0eeac6fd7953ae419b1356b",
       "fileSize": 24576,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/Poster/c9c8dd341f02ece475dd2ed7bba31c2e63ed9b216a3423043b8ff7bd63b9fa6f",
-      "cryptoKeySha256": "d76872f4fda76ca1230ab6c6af62da9d8402e2af8473ebeb988ae75ca9190be1",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/Poster/406eac43aa91f78169d8de90f17034b47d5891fcb0eeac6fd7953ae419b1356b",
+      "cryptoKeySha256": "5db063af5a4d5dd4f114994e3ee41d02840c732100882d0f6d6300a0a3f396ee",
       "cryptoKeyLength": 64
     },
     {
@@ -2782,10 +2790,10 @@
     },
     {
       "type": "ResourceObtainmentRoute",
-      "fileName": "f76cfc9d97cf10c360e977f4e876612c7a8c0bc1a8110d7be6f5c2972718b1c9",
+      "fileName": "e2c1064b6d248ed2a76cc8c5dc8dc528d645e49b3e56f97b8896a7d9216f2726",
       "fileSize": 73728,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/ResourceObtainmentRoute/f76cfc9d97cf10c360e977f4e876612c7a8c0bc1a8110d7be6f5c2972718b1c9",
-      "cryptoKeySha256": "ae76b27bad07acb3d2a8e74901c5614a8038409611030c771065c44098f88076",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/ResourceObtainmentRoute/e2c1064b6d248ed2a76cc8c5dc8dc528d645e49b3e56f97b8896a7d9216f2726",
+      "cryptoKeySha256": "8299778efd7193a615950821cea2967b5500a1d3bf791d1df9f82e72c6162df2",
       "cryptoKeyLength": 64
     },
     {
@@ -2806,18 +2814,18 @@
     },
     {
       "type": "SdCostume",
-      "fileName": "710446025fd3046d36ab091396acf0402936611d31583d2813c6fa8a43b8754a",
-      "fileSize": 102400,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/SdCostume/710446025fd3046d36ab091396acf0402936611d31583d2813c6fa8a43b8754a",
-      "cryptoKeySha256": "fa1e2d3d9cd273452b5dfe92e4cb71b07ba999c599be4df5c4aa9d5aa4563d33",
+      "fileName": "b91914d7e402ffab2399e1c7d40eaf11660a58a33b2e877fca00eca2b15e2072",
+      "fileSize": 106496,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/SdCostume/b91914d7e402ffab2399e1c7d40eaf11660a58a33b2e877fca00eca2b15e2072",
+      "cryptoKeySha256": "9ccf98db0ac90f7e1b3b0acb9b6498287bcecf26683432e686b562729ef41575",
       "cryptoKeyLength": 64
     },
     {
       "type": "SdCostumeHairAccessory",
-      "fileName": "40292cc42c49d7bde2da25205a884a5a5c615e476cd36590054c0734cf5fd682",
-      "fileSize": 180224,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/SdCostumeHairAccessory/40292cc42c49d7bde2da25205a884a5a5c615e476cd36590054c0734cf5fd682",
-      "cryptoKeySha256": "1cfe8b94e072f593c6ef6ad0577d87a407ad416dba263adbbbf6536285d457b0",
+      "fileName": "4e5fea114d501433363118d7c2e05571ed19b9694a793d67d86d57b10af1caa2",
+      "fileSize": 200704,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/SdCostumeHairAccessory/4e5fea114d501433363118d7c2e05571ed19b9694a793d67d86d57b10af1caa2",
+      "cryptoKeySha256": "e6c989054221e1e3c7561b5348b12dc6aa57855199dcc38f17725be2c614403d",
       "cryptoKeyLength": 64
     },
     {
@@ -2830,10 +2838,10 @@
     },
     {
       "type": "Setting",
-      "fileName": "10121b8bdb4877777e73db0635e7b85d4ada7dbf7468c3d9fd13276d6b2aa907",
+      "fileName": "979962b040ec1bc7629863dd04920474ead0602db502b093fd274dc48b7d00dc",
       "fileSize": 12288,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/Setting/10121b8bdb4877777e73db0635e7b85d4ada7dbf7468c3d9fd13276d6b2aa907",
-      "cryptoKeySha256": "ca163bfb27c1c92c1c45ecaad177f92cf5c215b0ed715885853dd5dc49402aa1",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/Setting/979962b040ec1bc7629863dd04920474ead0602db502b093fd274dc48b7d00dc",
+      "cryptoKeySha256": "6803dc4ae43822ad43df6360cac95ef4e7fb6802e9c3678efb2a7f0fc54688c1",
       "cryptoKeyLength": 64
     },
     {
@@ -2902,10 +2910,10 @@
     },
     {
       "type": "ShopChargeItemProduct",
-      "fileName": "bf7f561eccbd4e96e7b557ddb61347dc7935ecc175b19e7ec24ce92e98c0d729",
+      "fileName": "a97116735e6e4964ba845dd87b168dedce22f4652bd37df960c90e61535ba941",
       "fileSize": 61440,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/ShopChargeItemProduct_US/bf7f561eccbd4e96e7b557ddb61347dc7935ecc175b19e7ec24ce92e98c0d729",
-      "cryptoKeySha256": "73663027309f70598f12df7016c322f8955a523d411d03c351c9391677b68339",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/ShopChargeItemProduct_US/a97116735e6e4964ba845dd87b168dedce22f4652bd37df960c90e61535ba941",
+      "cryptoKeySha256": "f7ca881c5cbae12600573c1310b135bb3984871915cc5e5d1ab7ff47e331f723",
       "cryptoKeyLength": 64
     },
     {
@@ -3054,10 +3062,10 @@
     },
     {
       "type": "StartupNotification",
-      "fileName": "af65bd17fa82f3a945efee9232c338287e48cd7769e128e6b34c2640774c9068",
-      "fileSize": 20480,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/StartupNotification/af65bd17fa82f3a945efee9232c338287e48cd7769e128e6b34c2640774c9068",
-      "cryptoKeySha256": "a55e766a5c7ef3f3e7e1418c9eb9c44c166080f7f4397053b4f962c008504049",
+      "fileName": "6be058d577155b8f95f639564c3e97d638cfe259ac5666f675ec4510a3f8b287",
+      "fileSize": 24576,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/StartupNotification/6be058d577155b8f95f639564c3e97d638cfe259ac5666f675ec4510a3f8b287",
+      "cryptoKeySha256": "d794f8f41e6db688f3ead56e8fbe5fa95747b369a1c26c4230a0fb9480a71ba7",
       "cryptoKeyLength": 64
     },
     {
@@ -3070,10 +3078,10 @@
     },
     {
       "type": "SystemSound",
-      "fileName": "268af5d1f8f64c5a60085a2db806af13e89f7c85043da2bab91baf20434efe01",
+      "fileName": "be8495a30191a632ddcc5a73c96088999b1611498ba47e2c34cf77fa58583d82",
       "fileSize": 28672,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/SystemSound/268af5d1f8f64c5a60085a2db806af13e89f7c85043da2bab91baf20434efe01",
-      "cryptoKeySha256": "50e49280746b850b3db9553a9b7b488e949814b33f6191b27b2788260222bf9c",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/SystemSound/be8495a30191a632ddcc5a73c96088999b1611498ba47e2c34cf77fa58583d82",
+      "cryptoKeySha256": "fb71e270aff585228a2ab6ec9b14f18e5e312f426d58e9b253b52528060290d3",
       "cryptoKeyLength": 64
     },
     {
@@ -3086,26 +3094,26 @@
     },
     {
       "type": "Tips",
-      "fileName": "696ff141e193f009631a74e3497010a4844c77e84c43189f67c179dd3456966e",
-      "fileSize": 45056,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/Tips/696ff141e193f009631a74e3497010a4844c77e84c43189f67c179dd3456966e",
-      "cryptoKeySha256": "016c4af62e78055b2eb9f000961557c7346c6087ebd1c938928d8860dde8f41a",
+      "fileName": "20ad9479d1bf24ec444241d0b90f352df5492d77ed3a16a5e43ddfc8d90c17be",
+      "fileSize": 53248,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/Tips/20ad9479d1bf24ec444241d0b90f352df5492d77ed3a16a5e43ddfc8d90c17be",
+      "cryptoKeySha256": "cbb2d2c4fd38515182e4f701b55d6abb8391599999522af22b436da59844e5cf",
       "cryptoKeyLength": 64
     },
     {
       "type": "TipsDetail",
-      "fileName": "342fafb3ec9fc446cb59fbffec43cdcf1870e1de48cbf66cb74da238e37780ec",
-      "fileSize": 90112,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/TipsDetail/342fafb3ec9fc446cb59fbffec43cdcf1870e1de48cbf66cb74da238e37780ec",
-      "cryptoKeySha256": "87477c25b0b9c72d8625a6f77fe8049957f61c0b11196289e3ea36d37dd9e229",
+      "fileName": "0a57ef740633beae7032d5160c98545ef5f1ae9a982fadf89355d2743f1a5c29",
+      "fileSize": 94208,
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/TipsDetail/0a57ef740633beae7032d5160c98545ef5f1ae9a982fadf89355d2743f1a5c29",
+      "cryptoKeySha256": "87eda1704ba81ef6e3988b18925a695a04732c6e9149dd6cf2947ecaca13e357",
       "cryptoKeyLength": 64
     },
     {
       "type": "Tutorial",
-      "fileName": "027a699de811e6881cafdf8479161f8e86487a0c6758f9abd1978598c188841e",
+      "fileName": "ebce20859f2a1a374240dcfe44eeb35411aa5f46ed982302977473bf95cebaba",
       "fileSize": 20480,
-      "downloadUrl": "https://static.game-hololive-dreams.com/master/Tutorial/027a699de811e6881cafdf8479161f8e86487a0c6758f9abd1978598c188841e",
-      "cryptoKeySha256": "b9ee965336e207abbfe4100d71ee5ec8c73d6c0f59ae99c6de22d64f391d869b",
+      "downloadUrl": "https://static.game-hololive-dreams.com/master/Tutorial/ebce20859f2a1a374240dcfe44eeb35411aa5f46ed982302977473bf95cebaba",
+      "cryptoKeySha256": "c0ca27b4e45e11f07c774b32998543d892ee0aaebe34ff77ba34d16ac672393a",
       "cryptoKeyLength": 64
     },
     {

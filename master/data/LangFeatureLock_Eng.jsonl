@@ -14,10 +14,12 @@
 {"id":"la-feature_lock-friend-title","data":{"id":"la-feature_lock-friend-title","text":"Friends"}}
 {"id":"la-feature_lock-gacha-title","data":{"id":"la-feature_lock-gacha-title","text":"Gacha"}}
 {"id":"la-feature_lock-jump_rope-title","data":{"id":"la-feature_lock-jump_rope-title","text":"Hoppin' Rope"}}
+{"id":"la-feature_lock-live-negative-scroll-speed","data":{"id":"la-feature_lock-live-negative-scroll-speed","text":"Unlock Requirement: 12/26 11:00 a.m."}}
 {"id":"la-feature_lock-live-title","data":{"id":"la-feature_lock-live-title","text":"Live"}}
 {"id":"la-feature_lock-live_tower-description","data":{"id":"la-feature_lock-live_tower-description","text":"Unlock Requirement: Clear Area Quest \"To the Stage of Dreams! Mission Start.\""}}
 {"id":"la-feature_lock-live_tower-title","data":{"id":"la-feature_lock-live_tower-title","text":"Challenge Live"}}
 {"id":"la-feature_lock-menu-title","data":{"id":"la-feature_lock-menu-title","text":"Menu"}}
+{"id":"la-feature_lock-mini-game-trial-play","data":{"id":"la-feature_lock-mini-game-trial-play","text":"Unlock Requirement: Complete Main Quest Episode 4."}}
 {"id":"la-feature_lock-mini_game_convert_reward_up_stamina_to_bet_coin-title","data":{"id":"la-feature_lock-mini_game_convert_reward_up_stamina_to_bet_coin-title","text":"Mega Sphere Coin Exchange"}}
 {"id":"la-feature_lock-mission_pass-description","data":{"id":"la-feature_lock-mission_pass-description","text":"Unlock requirement: Complete Main Quest ep. 5."}}
 {"id":"la-feature_lock-mission_pass-title","data":{"id":"la-feature_lock-mission_pass-title","text":"Mission Pass"}}
@@ -59,5 +61,11 @@
 {"id":"la-feature_lock-splash_ball","data":{"id":"la-feature_lock-splash_ball","text":"Splash Ball"}}
 {"id":"la-feature_lock-story-title","data":{"id":"la-feature_lock-story-title","text":"Theater"}}
 {"id":"la-feature_lock-work-title","data":{"id":"la-feature_lock-work-title","text":"Holowork"}}
+{"id":"la-feature_lock_desc-chase","data":{"id":"la-feature_lock_desc-chase","text":"Unlock Requirement: Clear the Area Quest \"Shadow Feast, Fiery Chase\" in Chapter 1."}}
+{"id":"la-feature_lock_desc-circuit","data":{"id":"la-feature_lock_desc-circuit","text":"Unlock Requirement: Complete Main Quest Chapter 2, Episode 2."}}
+{"id":"la-feature_lock_desc-combo_card_game","data":{"id":"la-feature_lock_desc-combo_card_game","text":"Unlock Requirement: Complete Main Quest Chapter 2, Episode 8."}}
+{"id":"la-feature_lock_desc-cooking_puzzle","data":{"id":"la-feature_lock_desc-cooking_puzzle","text":"Unlock Requirement: Complete Main Quest Chapter 1, Episode 11."}}
+{"id":"la-feature_lock_desc-shogi","data":{"id":"la-feature_lock_desc-shogi","text":"Unlock Requirement: Clear Area Quest \"Float On Up and Let's Fight!\" in Chapter 3."}}
+{"id":"la-feature_lock_desc-splash_ball","data":{"id":"la-feature_lock_desc-splash_ball","text":"Unlock Requirement: Complete Main Quest Chapter 3, Episode 8."}}
 {"id":"la-tips-exchange-area02-training-item-title","data":{"id":"la-tips-exchange-area02-training-item-title","text":"Material Exchange Shop"}}
 {"id":"la-tips-park-character-shop-area02-hair-accessory-title","data":{"id":"la-tips-park-character-shop-area02-hair-accessory-title","text":"Silk Hat Shop"}}

@@ -109,3 +109,9 @@
 {"id":"music_startup_notification-m0418","data":{"id":"music_startup_notification-m0418","type":"Music","musicId":"m0418","startTime":1797591600000,"endTime":1798919999000,"order":738782652}}
 {"id":"music_startup_notification-m0553","data":{"id":"music_startup_notification-m0553","type":"Music","musicId":"m0553","startTime":1797422400000,"endTime":1798747199000,"order":738784630}}
 {"id":"music_startup_notification-m0727","data":{"id":"music_startup_notification-m0727","type":"Music","musicId":"m0727","startTime":1797940800000,"endTime":1799265599000,"order":738778631}}
+{"id":"music_startup_notification-m0379","data":{"id":"music_startup_notification-m0379","type":"Music","musicId":"m0379","startTime":1798254000000,"endTime":1799611199000,"order":738774201}}
+{"id":"music_startup_notification-m0380","data":{"id":"music_startup_notification-m0380","type":"Music","musicId":"m0380","startTime":1798254000000,"endTime":1799611199000,"order":738774601}}
+{"id":"music_startup_notification-m0381","data":{"id":"music_startup_notification-m0381","type":"Music","musicId":"m0381","startTime":1798254000000,"endTime":1799611199000,"order":738774603}}
+{"id":"music_startup_notification-m0382","data":{"id":"music_startup_notification-m0382","type":"Music","musicId":"m0382","startTime":1798254000000,"endTime":1799611199000,"order":738774633}}
+{"id":"music_startup_notification_mv-m0304","data":{"id":"music_startup_notification_mv-m0304","type":"MusicMv","musicId":"m0304","musicMvNumbers":[1],"startTime":1798164000000,"endTime":1799524799000,"order":738775643}}
+{"id":"music_startup_notification_mv-m0330","data":{"id":"music_startup_notification_mv-m0330","type":"MusicMv","musicId":"m0330","musicMvNumbers":[1],"startTime":1798164000000,"endTime":1799524799000,"order":738775642}}

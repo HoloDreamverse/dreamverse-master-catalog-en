@@ -144,6 +144,8 @@
 {"id":"la-item-event_badge-marathon_event-normal-010-chapter-01-name","data":{"id":"la-item-event_badge-marathon_event-normal-010-chapter-01-name","text":"Event Badge"}}
 {"id":"la-item-event_badge-marathon_event-normal-011-chapter-01-description","data":{"id":"la-item-event_badge-marathon_event-normal-011-chapter-01-description","text":"A Badge used to exchange for items in the Event Exchange.\nAfter the deadline, they are converted into Hologold."}}
 {"id":"la-item-event_badge-marathon_event-normal-011-chapter-01-name","data":{"id":"la-item-event_badge-marathon_event-normal-011-chapter-01-name","text":"Event Badge"}}
+{"id":"la-item-event_badge-marathon_event-normal-012-chapter-01-description","data":{"id":"la-item-event_badge-marathon_event-normal-012-chapter-01-description","text":"A Badge used to exchange for items in the Event Exchange.\nAfter the deadline, they are converted into Hologold."}}
+{"id":"la-item-event_badge-marathon_event-normal-012-chapter-01-name","data":{"id":"la-item-event_badge-marathon_event-normal-012-chapter-01-name","text":"Event Badge"}}
 {"id":"la-item-event_badge-marathon_event-relay-001-all-description","data":{"id":"la-item-event_badge-marathon_event-relay-001-all-description","text":"A Badge used to exchange for items in the Event Exchange (Common).\nAfter the deadline, they are converted into Hologold."}}
 {"id":"la-item-event_badge-marathon_event-relay-001-all-name","data":{"id":"la-item-event_badge-marathon_event-relay-001-all-name","text":"Event Badge (Common)"}}
 {"id":"la-item-event_badge-marathon_event-relay-001-chapter-01-description","data":{"id":"la-item-event_badge-marathon_event-relay-001-chapter-01-description","text":"A Badge used to exchange for items in the Event Exchange (Calliope).\nAfter the deadline, they are converted into Hologold."}}
@@ -198,6 +200,8 @@
 {"id":"la-item-event_badge-marathon_event-relay-005-chapter-03-name","data":{"id":"la-item-event_badge-marathon_event-relay-005-chapter-03-name","text":"Event Badge (Polka)"}}
 {"id":"la-item-event_badge-marathon_event-relay-005-chapter-04-description","data":{"id":"la-item-event_badge-marathon_event-relay-005-chapter-04-description","text":"A Badge used to exchange for items in the Event Exchange (Ririka).\nAfter the deadline, they are converted into Hologold."}}
 {"id":"la-item-event_badge-marathon_event-relay-005-chapter-04-name","data":{"id":"la-item-event_badge-marathon_event-relay-005-chapter-04-name","text":"Event Badge (Ririka)"}}
+{"id":"la-item-exchange-anniv_half_comingup-description","data":{"id":"la-item-exchange-anniv_half_comingup-description","text":"An item used to exchange for Half Anniversary Soon! tab items.\nAfter the deadline, they are converted into Hologold."}}
+{"id":"la-item-exchange-anniv_half_comingup-name","data":{"id":"la-item-exchange-anniv_half_comingup-name","text":"Half-Anniversary Soon! Cake"}}
 {"id":"la-item-exchange-holomedal-description","data":{"id":"la-item-exchange-holomedal-description","text":"An item used to exchange for items at the Park Shops."}}
 {"id":"la-item-exchange-holomedal-name","data":{"id":"la-item-exchange-holomedal-name","text":"Holomedal"}}
 {"id":"la-item-facility-area_a01-000-cmn-description","data":{"id":"la-item-facility-area_a01-000-cmn-description","text":"An item used for Building, Upgrading facilities, and more."}}
@@ -290,6 +294,12 @@
 {"id":"la-item-selectable_reward_box-item-card_limit_break-attribute_2-100-name","data":{"id":"la-item-selectable_reward_box-item-card_limit_break-attribute_2-100-name","text":"A Jar of Crystals M"}}
 {"id":"la-item-selectable_reward_box-item-card_limit_break-attribute_2-300-description","data":{"id":"la-item-selectable_reward_box-item-card_limit_break-attribute_2-300-description","text":"An item exchangeable for a selected Crystal x300."}}
 {"id":"la-item-selectable_reward_box-item-card_limit_break-attribute_2-300-name","data":{"id":"la-item-selectable_reward_box-item-card_limit_break-attribute_2-300-name","text":"A Jar of Crystals L"}}
+{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_a-description","data":{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_a-description","text":"Half-Anniversary Soon!\nA box that gives players Membership Medals of their choice"}}
+{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_a-name","data":{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_a-name","text":"Membership Medal Box A"}}
+{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_b-description","data":{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_b-description","text":"Half-Anniversary Soon!\nA box that gives players Membership Medals of their choice"}}
+{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_b-name","data":{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_b-name","text":"Membership Medal Box B"}}
+{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_c-description","data":{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_c-description","text":"Half-Anniversary Soon!\nA box that gives players Membership Medals of their choice"}}
+{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_c-name","data":{"id":"la-item-selectable_reward_box-membership_medal-anniv_half_some_c-name","text":"Membership Medal Box C"}}
 {"id":"la-item-selectable_reward_membership_medal","data":{"id":"la-item-selectable_reward_membership_medal","text":"Release Celebration Present"}}
 {"id":"la-item-selectable_reward_membership_medal-description","data":{"id":"la-item-selectable_reward_membership_medal-description","text":"A box that gives a selected Menshi Medal."}}
 {"id":"la-item-skill_tree_allmember-1-description","data":{"id":"la-item-skill_tree_allmember-1-description","text":"An item used to unlock Nodes on the Holomem Board."}}

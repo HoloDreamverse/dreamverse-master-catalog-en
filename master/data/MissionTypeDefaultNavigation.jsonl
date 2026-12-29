@@ -116,4 +116,5 @@
 {"mission_type":1053,"data":{"missionType":"AbsoluteShogiPieceTakeCount","transitionType":"ParkMiniGameList","transitionId":"SHOGI"}}
 {"mission_type":1054,"data":{"missionType":"AbsoluteShogiPieceTakenCount","transitionType":"ParkMiniGameList","transitionId":"SHOGI"}}
 {"mission_type":1055,"data":{"missionType":"AbsoluteLiveTowerStageClearCount","transitionType":"LiveTower","transitionId":"live_tower-default-001"}}
+{"mission_type":1056,"data":{"missionType":"AbsoluteLiveTowerExtraStageClearLevel"}}
 {"mission_type":2000,"data":{"missionType":"ConditionSatisfy"}}
