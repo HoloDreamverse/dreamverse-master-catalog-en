@@ -208,17 +208,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-news-music-release-261216",
-     "title": "Song added: Heart＆Peace",
-     "type": 5,
-     "type_name": "music_update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/4ee7879eaa89b5dc1fe5732c7847c8713bed3ddfc7d90b3ddd7741a14edeaa5f/index.html",
-     "banner_asset_id": "img_banner_full_music-release-m0553",
-     "start_time": 1797422400000,
-     "start_time_utc": "2026-12-16T12:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-minigame-shogi-261125",
      "title": "The new Minigame \"Puka Puka Fight\" begins!",
      "type": 3,
@@ -335,6 +324,17 @@
      "type_name": "update",
      "detail_url": "https://static.game-hololive-dreams.com/html/notice/fdb32de71e4b3b403c80f7fea276ce4cfd8cbe0f55247021aac0ccdedd65dcf0/index.html",
      "banner_asset_id": "img_banner_full_minigame-chase-260828",
+     "start_time": 1787882400000,
+     "start_time_utc": "2026-08-28T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-update-260828",
+     "title": "Ver.1.1.0 Update Notice",
+     "type": 3,
+     "type_name": "update",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/2a1d151ddab70af7f537d12de5fdeaec69e492c4aed242391607500381ad1a6d/index.html",
+     "banner_asset_id": "img_banner_full_update-info",
      "start_time": 1787882400000,
      "start_time_utc": "2026-08-28T02:00:00Z",
      "external_url": ""
