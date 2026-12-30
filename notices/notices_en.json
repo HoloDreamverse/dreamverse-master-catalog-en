@@ -219,17 +219,6 @@
      "external_url": ""
     },
     {
-     "id": "notice-marathon_event-relay-005",
-     "title": "Spotlight Event \"Frosty Breaths, Winter Dreams\" is now underway!",
-     "type": 2,
-     "type_name": "event",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/612cdb14079688903840182203acbbcd7a7e23b77c945e5e7ddfca2f26e87a3d/index.html",
-     "banner_asset_id": "img_banner_full_marathon_event-relay-005",
-     "start_time": 1797418800000,
-     "start_time_utc": "2026-12-16T11:00:00Z",
-     "external_url": ""
-    },
-    {
      "id": "notice-news-minigame-shogi-261125",
      "title": "The new Minigame \"Puka Puka Fight\" begins!",
      "type": 3,
@@ -337,6 +326,17 @@
      "banner_asset_id": "img_banner_full_update-info",
      "start_time": 1788919200000,
      "start_time_utc": "2026-09-09T02:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-update-chase",
+     "title": "The new Minigame \"Shadowbound Chase\" begins!",
+     "type": 3,
+     "type_name": "update",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/fdb32de71e4b3b403c80f7fea276ce4cfd8cbe0f55247021aac0ccdedd65dcf0/index.html",
+     "banner_asset_id": "img_banner_full_minigame-chase-260828",
+     "start_time": 1787882400000,
+     "start_time_utc": "2026-08-28T02:00:00Z",
      "external_url": ""
     }
    ]
