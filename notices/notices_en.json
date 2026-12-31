@@ -10,6 +10,50 @@
    "display_type_name": "normal",
    "notices": [
     {
+     "id": "notice-news-login_bonus-event-270101",
+     "title": "Special New Year Login Bonus now underway!",
+     "type": 6,
+     "type_name": "campaign",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/36e0d37e2b8c6d8b8d8a75f9048109fb19d98dcd4979434fbc25f5c646707f01/index.html",
+     "banner_asset_id": "img_banner_full_login-bonus-event-270101",
+     "start_time": 1798729200000,
+     "start_time_utc": "2026-12-31T15:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-gacha-rockon-270101",
+     "title": "\"Happy New Year! One ★5 Member Guaranteed Lock-On Gacha\" now underway!",
+     "type": 1,
+     "type_name": "gacha",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/7464e8b580b21ba326e4db8eb020ec26d587566d3589a3343b7c4b4c6258e4e1/index.html",
+     "banner_asset_id": "img_banner_full_gacha-rockon-270101",
+     "start_time": 1798729200000,
+     "start_time_utc": "2026-12-31T15:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-info-music-campaign-270101",
+     "title": "New Year Song Campaign now underway!",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/59225ed3d97ef7eec078eede83f4dec62915fa285286057b87166ef10439e323/index.html",
+     "banner_asset_id": "img_banner_full_info-music-campaign-270101",
+     "start_time": 1798729200000,
+     "start_time_utc": "2026-12-31T15:00:00Z",
+     "external_url": ""
+    },
+    {
+     "id": "notice-news-shop-pack-new_year-270101",
+     "title": "Special New Year Packs Are Here for a Limited Time!",
+     "type": 4,
+     "type_name": "information",
+     "detail_url": "https://static.game-hololive-dreams.com/html/notice/2f5cd07fca2ca8e828ac08701276da906ebb1cf472095a26d44ce844c07ed559/index.html",
+     "banner_asset_id": "img_banner_full_shop-pack-new-year-270101",
+     "start_time": 1798729200000,
+     "start_time_utc": "2026-12-31T15:00:00Z",
+     "external_url": ""
+    },
+    {
      "id": "notice-news-gacha-pickup-261226",
      "title": "\"Starlet's Idol Dreams Gacha\" now underway!",
      "type": 1,
@@ -293,50 +337,6 @@
      "banner_asset_id": "img_banner_full_area-a03",
      "start_time": 1790647200000,
      "start_time_utc": "2026-09-29T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-260929",
-     "title": "Ver.1.2.0 Update",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/37500eef8147b8f81e667f46106a1490da4486f731fba3f33c625fecbffda573/index.html",
-     "banner_asset_id": "img_banner_full_update-area03",
-     "start_time": 1790647200000,
-     "start_time_utc": "2026-09-29T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-260909",
-     "title": "Ver.1.1.1 Update Announcement",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/d6b259a0bfde08f444ac9f20f5879b03fcf7111c03729bb0e1b2369fcb445019/index.html",
-     "banner_asset_id": "img_banner_full_update-info",
-     "start_time": 1788919200000,
-     "start_time_utc": "2026-09-09T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-chase",
-     "title": "The new Minigame \"Shadowbound Chase\" begins!",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/fdb32de71e4b3b403c80f7fea276ce4cfd8cbe0f55247021aac0ccdedd65dcf0/index.html",
-     "banner_asset_id": "img_banner_full_minigame-chase-260828",
-     "start_time": 1787882400000,
-     "start_time_utc": "2026-08-28T02:00:00Z",
-     "external_url": ""
-    },
-    {
-     "id": "notice-news-info-update-260828",
-     "title": "Ver.1.1.0 Update Notice",
-     "type": 3,
-     "type_name": "update",
-     "detail_url": "https://static.game-hololive-dreams.com/html/notice/2a1d151ddab70af7f537d12de5fdeaec69e492c4aed242391607500381ad1a6d/index.html",
-     "banner_asset_id": "img_banner_full_update-info",
-     "start_time": 1787882400000,
-     "start_time_utc": "2026-08-28T02:00:00Z",
      "external_url": ""
     }
    ]
